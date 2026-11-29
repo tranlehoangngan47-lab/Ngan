@@ -1,0 +1,5 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,7.0,7.0,7.0,7.0,700,2022-12-27,HSM,UPCoM,DNSE,True
+1672106400,7.0,7.0,7.0,7.0,1200,2022-12-27,HSM,UPCoM,DNSE,True
+1680825600,7.8,7.8,7.2,7.2,200,2023-04-07,HSM,UPCoM,DNSE,True
+1680832800,7.8,7.8,7.8,7.8,100,2023-04-07,HSM,UPCoM,DNSE,True

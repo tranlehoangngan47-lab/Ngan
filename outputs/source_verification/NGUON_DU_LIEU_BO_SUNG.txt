@@ -1,0 +1,46 @@
+NGUỒN DỮ LIỆU BỔ SUNG — KIỂM TRA NGÀY 21/11/2026
+
+1. WIFEED / WIGROUP
+Tài liệu: https://wifeed.vn/dashboard
+Sản phẩm: https://www.wigroup.vn/san-pham/wifeed
+Có tài liệu cho BCTC, chỉ số tài chính, lịch sự kiện, CPI, lãi suất, tỷ giá,
+giá hàng hóa, tin tức cổ phiếu và báo cáo phân tích.
+API BCTC yêu cầu apikey riêng. Chưa có khóa WiFeed trong tích hợp dự án.
+Không coi created_at/updated_at của nhà cung cấp là ngày công bố gốc.
+Cần xác minh lịch sử phiên bản báo cáo và ngày công bố trước khi backtest.
+
+2. VIETSTOCKFINANCE
+Hướng dẫn chính thức: https://static1.vietstock.vn/vietstock/2025/VSTF_Huong_dan_su_dung_2025.pdf
+Mục 2.8.2: xuất Excel BCTC/chỉ số tài chính nhiều mã, nhiều kỳ;
+chọn trạng thái hợp nhất, kiểm toán, kỳ và đơn vị.
+Có mục công bố thông tin và tài liệu cổ đông để đối chiếu báo cáo.
+Tài liệu đã kiểm tra; chưa xác minh quyền xuất BCTC của tài khoản hiện tại.
+
+3. VNSTOCK / FHSC
+Tài liệu: https://vnstocks.com/docs/vnstock/v6/bao-cao-tai-chinh-fundamental
+Nguồn và đăng ký: https://www.vnstocks.com/docs/vnstock/v6/tham-khao/nguon-du-lieu
+Hỗ trợ ba báo cáo và bảng chỉ số tài chính; dữ liệu tự doanh/khối ngoại ở lớp Market.
+Tài liệu phiên bản 6 ghi filing() chưa được hỗ trợ; không mặc định coi dữ liệu
+quý là dữ liệu có sẵn từ ngày cuối quý. Quyền truy cập phải theo nhà cung cấp.
+
+4. FIINPRO / FIINTRADE
+https://docs.fiinpro.com/huong-dan-chung/so-do-tinh-nang-chinh/cum-thi-truong
+https://fiinpro.com/upload/Fiinpro_Manual/FiinPro_User_Manual.pdf
+Tài liệu mô tả giao dịch nước ngoài, tự doanh và xuất Excel lịch sử.
+Chưa có phiên kết nối/quyền khai thác nguồn này trong dự án.
+
+5. CỤC THỐNG KÊ (NSO)
+https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/01/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iv-va-nam-2025/
+https://www.nso.gov.vn/su-kien/2024/06/thay-doi-thoi-gian-cong-bo-so-lieu-cpi-gdp-grdp/
+Thông cáo công khai có CPI/GDP và thông tin kinh tế; lưu bản công bố gốc,
+ngày xuất bản và phiên bản điều chỉnh. Không gán giá trị từ đầu kỳ báo cáo.
+
+ƯU TIÊN CHO DỰ ÁN
+T+2/1 tuần: lịch sử khối ngoại đang lấy được từ DNSE; bổ sung tự doanh nếu có quyền nguồn.
+1 tháng: thử dòng tiền kết hợp tăng trưởng doanh thu/lợi nhuận đã công bố.
+6/12 tháng: BCTC quý, chất lượng lợi nhuận, đòn bẩy và vĩ mô theo ngày công bố.
+P/E/P/B lịch sử cần giá và EPS/BVPS, cổ phiếu lưu hành đúng thời điểm;
+không dùng chỉ số hiện tại cho các năm quá khứ.
+
+Đã xác minh tài liệu và khả năng cung cấp mô tả. Chưa tải toàn bộ các nguồn mới,
+chưa chứng minh chất lượng point-in-time hoặc khả năng đạt Accuracy 85%.

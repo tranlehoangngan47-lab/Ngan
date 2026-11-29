@@ -1,0 +1,11 @@
+{
+  "input_rows": 3512178,
+  "output_rows": 3512178,
+  "symbols": 1515,
+  "strict_accepted_rows": 2602077,
+  "excluded_rows": 910101,
+  "invalid_or_zero_volume_rows": 819697,
+  "jump_or_gap_rows": 6085,
+  "cooldown_excluded_rows": 90404,
+  "policy": "No price adjustment inferred; unverified corporate-action jumps and 60-session windows excluded from research eligibility; raw source unchanged"
+}

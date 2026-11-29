@@ -1,0 +1,2105 @@
+{
+  "updated_utc": "2026-11-22T07:24:13.609990+00:00",
+  "requested": 522,
+  "stored_quotes": 1020,
+  "reference_session_safe": 1,
+  "auth_failure": false,
+  "rate_limit": true,
+  "rate_headers": {},
+  "board": "G1",
+  "results": [
+    {
+      "symbol": "PWA",
+      "state": "collected",
+      "statuses": {
+        "trade": 200,
+        "secdef": 429
+      }
+    },
+    {
+      "symbol": "PWS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "PXA",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "PXI",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "PXL",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "PXM",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "PXS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "PXT",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "QBS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "QCC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "QCG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "QHD",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "QHW",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "QNC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "QNP",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "QNS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "QNT",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "QNU",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "QNW",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "QPH",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "QSP",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "QST",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "QTC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "QTP",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "RAL",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "RAT",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "RBC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "RCC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "RCL",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "REE",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "RGG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "RIC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "RTB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "RYG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "S12",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "S4A",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "S55",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "S72",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "S74",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "S99",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SAB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SAC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SAF",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SAL",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SAM",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SAS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SAV",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SB1",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SBA",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SBB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SBD",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SBG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SBH",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SBL",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SBM",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SBR",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SBS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SBT",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SBV",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SC5",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SCC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SCD",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SCG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SCI",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SCJ",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SCL",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SCO",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SCR",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SCS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SD2",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SD3",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SD4",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SD5",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SD6",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SD7",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SD8",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SD9",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SDA",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SDC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SDD",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SDG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SDK",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SDN",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SDP",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SDT",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SDU",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SDV",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SDY",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SEA",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SEB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SED",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SEP",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SFC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SFG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SFI",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SFN",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SGB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SGC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SGD",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SGH",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SGI",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SGN",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SGP",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SGR",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SGS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SGT",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SHA",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SHB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SHC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SHE",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SHI",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SHN",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SHP",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SHS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SID",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SIG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SII",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SIP",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SIV",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SJ1",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SJD",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SJE",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SJF",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SJG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SJM",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SJS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SKG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SKH",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SKN",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SKV",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SLS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SMA",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SMB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SMC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SMN",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SMT",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SNC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SNZ",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SP2",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SPB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SPC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SPD",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SPH",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SPI",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SPM",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SPV",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SRA",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SRB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SRC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SRF",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SSB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SSC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SSG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SSH",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SSI",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SSM",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "ST8",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "STB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "STC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "STD",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "STG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "STH",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "STK",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "STP",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "STS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "STT",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "STW",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SVC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SVD",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SVG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SVH",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SVN",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SVT",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SWC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SZB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SZC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SZE",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SZG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "SZL",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TA6",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TA9",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TAB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TAH",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TAL",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TAR",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TAW",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TBC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TBD",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TBR",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TBW",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TCB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TCD",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TCH",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TCI",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TCJ",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TCK",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TCL",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TCM",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TCO",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TCR",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TCT",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TCW",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TCX",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TD6",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TDB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TDC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TDF",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TDG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TDH",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TDM",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TDP",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TDS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TDT",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TDW",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TED",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TEG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TET",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TFC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TGG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TGP",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TH1",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "THB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "THD",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "THG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "THM",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "THN",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "THP",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "THS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "THT",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "THU",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "THW",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TID",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TIE",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TIG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TIN",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TIP",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TIS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TIX",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TJC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TKA",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TKU",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TL4",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TLD",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TLG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TLH",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TLP",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TMB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TMC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TMG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TMP",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TMS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TMT",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TMX",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TN1",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TNA",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TNB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TNC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TNG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TNH",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TNI",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TNP",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TNS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TNT",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TNW",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TOP",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TOS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TOT",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TOW",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TPB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TPC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TPP",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TPS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TQW",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TR1",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TRA",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TRC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TRS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TRT",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TRV",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TS3",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TSA",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TSB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TSC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TSD",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TSG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TSJ",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TST",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TT6",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TTA",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TTB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TTC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TTD",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TTE",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TTF",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TTG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TTH",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TTL",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TTN",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TTS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TTT",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TTZ",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TUG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TV1",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TV2",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TV3",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TV4",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TV6",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TVA",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TVB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TVC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TVD",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TVG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TVH",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TVM",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TVN",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TVS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TVT",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TW3",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TXM",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "TYA",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "UCT",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "UDC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "UDJ",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "UDL",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "UEM",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "UIC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "ULG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "UMC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "UNI",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "UPC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "UPH",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "UPS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "USC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "USD",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "UTT",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "UXC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "V12",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "V21",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "V68",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VAB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VAF",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VAV",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VBB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VBC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VBG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VBH",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VBT",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VC1",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VC2",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VC3",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VC6",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VC7",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VC9",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VCA",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VCB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VCC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VCE",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VCF",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VCG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VCI",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VCK",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VCM",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VCP",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VCR",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VCS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VCT",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VCX",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VDB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VDG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VDL",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VDN",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VDP",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VDS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VDT",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VE1",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VE3",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VE4",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VE9",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VEA",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VEC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VEF",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VES",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VET",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VFC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VFG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VFR",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VFS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VGC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VGG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VGI",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VGL",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VGP",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VGR",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VGS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VGT",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VGV",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VHC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VHD",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VHE",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VHF",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VHG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VHH",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VHL",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VHM",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VIB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VIC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VID",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VIE",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VIF",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VIG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VIM",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VIN",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VIP",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VIR",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VIT",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VIW",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VIX",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VJC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VKC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VLA",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VLB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VLC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VLG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VLP",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VLS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VLW",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VMA",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VMC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VMD",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VMG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VMK",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VMS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VMT",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VNA",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VNB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VNC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VND",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VNE",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VNF",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VNG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VNH",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VNI",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VNL",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VNM",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VNP",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VNR",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VNS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VNT",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VNX",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VNY",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VNZ",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VOS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VPA",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VPB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VPC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VPD",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VPG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VPH",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VPI",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VPR",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VPS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VPW",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VPX",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VQC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VRC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VRE",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VRG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VSA",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VSC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VSE",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VSF",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VSG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VSH",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VSI",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VSM",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VSN",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VST",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VTA",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VTB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VTC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VTD",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VTE",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VTG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VTH",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VTI",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VTJ",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VTK",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VTM",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VTO",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VTP",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VTQ",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VTR",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VTV",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VTX",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VTZ",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VUA",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VUG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VVN",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VVS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VW3",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VWS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VXB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VXP",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "VXT",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "WCS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "WSB",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "WSS",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "WTC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "X20",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "X26",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "X77",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "XDH",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "XHC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "XLV",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "XMC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "XMD",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "XMP",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "XPH",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "YBC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "YBM",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "YEG",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    },
+    {
+      "symbol": "YTC",
+      "state": "skipped_after_api_limit_or_auth_failure"
+    }
+  ],
+  "units": "Price, volume and turnover retained in native DNSE REST units; no assumed currency conversion."
+}

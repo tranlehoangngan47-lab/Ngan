@@ -1,0 +1,34 @@
+[
+  {
+    "horizon": "1w",
+    "rows": 1613118,
+    "latest_matured_label": "2026-11-20",
+    "prediction_date": "2026-11-20",
+    "predicted_symbols": 891,
+    "evaluation": "No accuracy measured on deployment training rows; future validation required"
+  },
+  {
+    "horizon": "1m",
+    "rows": 1658302,
+    "latest_matured_label": "2026-11-20",
+    "prediction_date": "2026-11-20",
+    "predicted_symbols": 891,
+    "evaluation": "No accuracy measured on deployment training rows; future validation required"
+  },
+  {
+    "horizon": "6m",
+    "rows": 1600678,
+    "latest_matured_label": "2026-11-20",
+    "prediction_date": "2026-11-20",
+    "predicted_symbols": 891,
+    "evaluation": "No accuracy measured on deployment training rows; future validation required"
+  },
+  {
+    "horizon": "12m",
+    "rows": 1490346,
+    "latest_matured_label": "2026-11-20",
+    "prediction_date": "2026-11-20",
+    "predicted_symbols": 891,
+    "evaluation": "No accuracy measured on deployment training rows; future validation required"
+  }
+]

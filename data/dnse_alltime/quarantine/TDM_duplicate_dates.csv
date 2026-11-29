@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,30.29,30.29,30.2,30.2,105100,2022-12-27,TDM,,DNSE,True
+1672106400,30.24,30.31,30.12,30.31,114700,2022-12-27,TDM,,DNSE,True

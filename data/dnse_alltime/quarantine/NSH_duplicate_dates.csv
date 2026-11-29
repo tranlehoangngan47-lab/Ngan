@@ -1,0 +1,5 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,4.1,4.1,4.1,4.1,20400,2022-12-27,NSH,,DNSE,True
+1672106400,4.1,4.1,4.1,4.1,53200,2022-12-27,NSH,,DNSE,True
+1680825600,4.7,4.7,4.5,4.5,7700,2023-04-07,NSH,,DNSE,True
+1680832800,4.7,4.7,4.7,4.7,1000,2023-04-07,NSH,,DNSE,True

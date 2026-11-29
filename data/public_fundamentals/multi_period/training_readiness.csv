@@ -1,0 +1,6 @@
+horizon,financial_observation_rows,matured_research_label_rows,unique_signal_dates,symbols,strict_training_eligible_rows,first_signal,last_signal
+t2,286,275,141,2,0,2026-04-28,2026-11-17
+1w,286,266,139,2,0,2026-04-28,2026-11-13
+1m,286,242,123,2,0,2026-04-28,2026-10-22
+6m,286,34,18,2,0,2026-04-28,2026-05-25
+12m,286,0,0,0,0,,

@@ -1,0 +1,25 @@
+BƯỚC 1–2: KIỂM TOÁN VÀ CHUẨN HÓA DỮ LIỆU
+
+Nguồn gốc: data/dnse_alltime/prices_daily_all.csv. Dữ liệu gốc được giữ nguyên.
+
+Quy tắc hiện hành:
+- Loại OHLCV không hợp lệ và volume bằng 0 tại chính phiên đó.
+- Đánh dấu biến động đóng cửa hoặc gap mở cửa từ 25% trở lên.
+- Chỉ tạo cửa sổ rà soát 60 phiên sau biến động chưa xác minh corporate action; không lan cửa sổ từ volume bằng 0.
+- Không tự suy hệ số điều chỉnh cổ tức/chia tách/quyền mua.
+
+Kết quả:
+- 3.512.178 dòng đầu vào, 1.515 mã.
+- 2.602.077 dòng strict_accepted_rows.
+- 910.101 dòng bị loại khỏi eligibility nghiên cứu.
+- 819.697 dòng lỗi/volume bằng 0.
+- 6.085 phiên biến động/gap cần rà soát; 90.404 dòng nằm trong cửa sổ rà soát 60 phiên.
+
+Đối chiếu EasyStock hiện có chỉ phủ 30 mã ban đầu. Đây là kiểm tra tham khảo, không đủ để cấp hệ số điều chỉnh cho toàn thị trường. Không phát hiện cú nhảy >25% trong phần giao nhau của 30 mã theo dữ liệu đã đối chiếu.
+
+Kết quả mô hình trên bộ strict riêng (không triển khai):
+1 tuần 56,16%; 1 tháng 53,19%; 6 tháng 54,76%; 1 năm 55,70%.
+
+Nhánh xếp hạng top-5 bị treo hiệu lực vì giá tương lai còn xuất hiện lợi suất cực đoan. Cần nguồn adjusted-price có tài liệu corporate action trước khi dùng đánh giá danh mục.
+
+Trạng thái: dữ liệu gốc và dashboard không thay đổi; bộ normalized chỉ dùng nghiên cứu.

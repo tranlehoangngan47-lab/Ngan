@@ -1,0 +1,395 @@
+{
+  "workspace": "D:\\Projects\\Ngan",
+  "items": [
+    {
+      "path": "D:\\Projects\\Ngan\\.deps",
+      "bytes": 94065218
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps",
+      "bytes": 375090679
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.pdf_deps",
+      "bytes": 1826021
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\catboost",
+      "bytes": 344487447
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\catboost-1.2.10.dist-info",
+      "bytes": 8169
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\raw",
+      "bytes": 12755
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\vnstock_guest_sample",
+      "bytes": 103246
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\dnse_probe",
+      "bytes": 2417
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\yahoo_adjusted_30",
+      "bytes": 12292899
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\ocr",
+      "bytes": 50413315
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\text",
+      "bytes": 4504222
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_03426822c88f6b37.pdf",
+      "bytes": 12991541
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_041c5a2ac49f0e8f.pdf",
+      "bytes": 16042174
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_0c0101d03c634e1b.pdf",
+      "bytes": 3557303
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_14bc3b271d7ff3ac.pdf",
+      "bytes": 541704
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_1b072b130816713f.pdf",
+      "bytes": 7417581
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_227c62ad6fbac959.pdf",
+      "bytes": 16835777
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_22a2dfa0c44bf52b.pdf",
+      "bytes": 10392327
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_2afa98d76d9f803f.pdf",
+      "bytes": 3786550
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_2c82d32cec954257.pdf",
+      "bytes": 9093516
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_2ddd85eb9ffcf971.pdf",
+      "bytes": 10004478
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_2f9096cf597f0ee3.pdf",
+      "bytes": 2787031
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_3091dc9b68a2bbfc.pdf",
+      "bytes": 22139404
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_315a9170f8e71083.pdf",
+      "bytes": 9794896
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_3262ac1795af8ac4.pdf",
+      "bytes": 29312653
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_3aaf8e42a8ed9fd5.pdf",
+      "bytes": 2953551
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_3cf9f21d81a27dbf.pdf",
+      "bytes": 8078727
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_3d1071bb9631ff13.pdf",
+      "bytes": 5486256
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_4303da0f758f9d34.pdf",
+      "bytes": 4436502
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_44f36b1b8c733acd.pdf",
+      "bytes": 7132330
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_45636554f28c7e6c.pdf",
+      "bytes": 9260382
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_48e2f8970215b5ae.pdf",
+      "bytes": 4394097
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_4c17b770d523c4e0.pdf",
+      "bytes": 5516152
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_4ca385fba37eb04d.pdf",
+      "bytes": 2396204
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_4d83af1989aec619.pdf",
+      "bytes": 9702955
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_53c79d3d34cace07.pdf",
+      "bytes": 2789637
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_592ac4ed7fc6363f.pdf",
+      "bytes": 2813180
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_5a7a4efbfb49ea55.pdf",
+      "bytes": 3488429
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_5adaee07d5aa1c5a.pdf",
+      "bytes": 2721355
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_5ba477e7d7fbf453.pdf",
+      "bytes": 2743172
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_5d83a6210cf9b21c.pdf",
+      "bytes": 18411738
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_5d9260dace57a7a3.pdf",
+      "bytes": 12386777
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_630f61f6ef9f07d5.pdf",
+      "bytes": 8039102
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_64d8044a2857534f.pdf",
+      "bytes": 8242133
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_6b1cc7db6a7585c5.pdf",
+      "bytes": 9749606
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_71999d9176cd52eb.pdf",
+      "bytes": 21535006
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_776f984e5d5df829.pdf",
+      "bytes": 16313836
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_79760ff6bac454c7.pdf",
+      "bytes": 16687698
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_813cbc779d44792a.pdf",
+      "bytes": 10447699
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_89a8eec383b0879d.pdf",
+      "bytes": 3868308
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_8c1ca1d22e46fa48.pdf",
+      "bytes": 12075885
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_8ee8e408145a3367.pdf",
+      "bytes": 15306193
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_92fe37939993cac3.pdf",
+      "bytes": 7704252
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_930d0d8de3a286af.pdf",
+      "bytes": 14037222
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_9449a7251d126b63.pdf",
+      "bytes": 12345876
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_95fe28c2ec83d7d7.pdf",
+      "bytes": 2797163
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_977aa2becd492a21.pdf",
+      "bytes": 3973274
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_9bb986877d12b6c8.pdf",
+      "bytes": 1665748
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_9cf81217a7de6045.pdf",
+      "bytes": 2449630
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_9ed4d35133a34db9.pdf",
+      "bytes": 2797616
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_9f0b6abb9be72441.pdf",
+      "bytes": 9122560
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_9faa0caa29c71548.pdf",
+      "bytes": 7551071
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_a30d67c5a8358c6f.pdf",
+      "bytes": 2786248
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_a31f8c606f37ef09.pdf",
+      "bytes": 5060325
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_a3de76e0ad3b9b35.pdf",
+      "bytes": 6045511
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_a5aa01df2225a062.pdf",
+      "bytes": 2658689
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_b5c6ad6fd881ac80.pdf",
+      "bytes": 5021139
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_b6ee73ead8411fc2.pdf",
+      "bytes": 3012559
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_b8a073bc788845d6.pdf",
+      "bytes": 3919889
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_b8a7e33c690dd850.pdf",
+      "bytes": 3940606
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_bd926b9e47e36bcb.pdf",
+      "bytes": 3280253
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_be05bcfee4047818.pdf",
+      "bytes": 2330342
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_bef8dfeddd5db282.pdf",
+      "bytes": 4862099
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_bf239cd8398e9b92.pdf",
+      "bytes": 9465518
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_c0221981a1241c83.pdf",
+      "bytes": 3449172
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_c24b3b89e5043882.pdf",
+      "bytes": 4738482
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_c5834ec83cb307ed.pdf",
+      "bytes": 11806235
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_c71af16445ee7e39.pdf",
+      "bytes": 5795870
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_c769c5d115a9d87e.pdf",
+      "bytes": 5906403
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_cc16c53436e0bed6.pdf",
+      "bytes": 10510288
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_d1a701a747ec8d44.pdf",
+      "bytes": 4314628
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_d2949368e6925a67.pdf",
+      "bytes": 2989965
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_dff26b7128a6cc80.pdf",
+      "bytes": 6712713
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_e055892e8e7fafb0.pdf",
+      "bytes": 1991212
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_e32a7edba4e40fd0.pdf",
+      "bytes": 3210883
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_e840b0c6aec6af70.pdf",
+      "bytes": 2792119
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_e8ae0c1555acc9a9.pdf",
+      "bytes": 3551896
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_ec29884f68be2993.pdf",
+      "bytes": 3285758
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_edb31579c8d2a11e.pdf",
+      "bytes": 6967373
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_f28e9326b3c944f0.pdf",
+      "bytes": 6001020
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_f7927e245c67ef1c.pdf",
+      "bytes": 4478734
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_f9bb9157341f2adb.pdf",
+      "bytes": 4581919
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\FPT_fe01af2c48c75482.pdf",
+      "bytes": 2785810
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\HPG_1f5c4b14f867d268.pdf",
+      "bytes": 10639850
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\HPG_22a4061c9816d111.pdf",
+      "bytes": 7200670
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\HPG_9a2881a88ac8ca4c.pdf",
+      "bytes": 22266273
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\public_fundamentals\\HPG_bdc4be63d66bd766.pdf",
+      "bytes": 7103254
+    }
+  ],
+  "total_bytes": 1524388350,
+  "scope": "Unused in current dashboard, scoring and expanded refresh pipeline; optional VNStock, Yahoo, PDF/OCR and CatBoost experiments need reinstallation or redownload."
+}

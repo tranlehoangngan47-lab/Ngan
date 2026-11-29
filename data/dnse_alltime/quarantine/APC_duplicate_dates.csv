@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,13.0,13.15,13.0,13.15,2700,2022-12-27,APC,,DNSE,True
+1672106400,13.15,13.85,13.1,13.85,6000,2022-12-27,APC,,DNSE,True

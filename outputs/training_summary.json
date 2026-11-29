@@ -1,0 +1,15 @@
+{
+  "selected_model": "random_forest",
+  "train_rows": 627544,
+  "validation_rows": 163725,
+  "test_rows": 243855,
+  "predicted_symbols": 870,
+  "label": "Next market session up/down, conditional on a non-flat close; unchanged closes excluded",
+  "limitations": [
+    "Price adjustment not independently verified",
+    "Current instrument universe may omit delisted companies",
+    "Probabilities conditional on non-flat target and not calibrated",
+    "Historical selection and quality filters constrain generalization",
+    "Theoretical simulation is not an executable Vietnamese cash-equity strategy"
+  ]
+}

@@ -1,0 +1,8 @@
+﻿symbol,metric,period,value,unit,source_page,document_url,source_listed_update_date,available_from_conservative,numeric_visual_reviewed,original_vintage_verified,training_eligible
+FPT,total_assets,2026-09-30,75329492718303,VND,4,https://fpt.com/api/media/20261028_FPT_BCTC_hop_nhat_Quy_3_nam_2026_5cc2369cdd.pdf,2026-10-28,2026-10-29,True,False,False
+FPT,total_liabilities,2026-09-30,31290111378462,VND,5,https://fpt.com/api/media/20261028_FPT_BCTC_hop_nhat_Quy_3_nam_2026_5cc2369cdd.pdf,2026-10-28,2026-10-29,True,False,False
+FPT,equity,2026-09-30,44039381339841,VND,6,https://fpt.com/api/media/20261028_FPT_BCTC_hop_nhat_Quy_3_nam_2026_5cc2369cdd.pdf,2026-10-28,2026-10-29,True,False,False
+FPT,net_revenue_9m,2026-9M,40022659671369,VND,7,https://fpt.com/api/media/20261028_FPT_BCTC_hop_nhat_Quy_3_nam_2026_5cc2369cdd.pdf,2026-10-28,2026-10-29,True,False,False
+FPT,profit_before_tax_9m,2026-9M,8770160739433,VND,7,https://fpt.com/api/media/20261028_FPT_BCTC_hop_nhat_Quy_3_nam_2026_5cc2369cdd.pdf,2026-10-28,2026-10-29,True,False,False
+FPT,net_income_9m,2026-9M,7776442470351,VND,7,https://fpt.com/api/media/20261028_FPT_BCTC_hop_nhat_Quy_3_nam_2026_5cc2369cdd.pdf,2026-10-28,2026-10-29,True,False,False
+FPT,basic_eps_9m,2026-9M,4142,VND_per_share,7,https://fpt.com/api/media/20261028_FPT_BCTC_hop_nhat_Quy_3_nam_2026_5cc2369cdd.pdf,2026-10-28,2026-10-29,True,False,False

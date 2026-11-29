@@ -1,0 +1,43 @@
+KẾT QUẢ HOÀN THIỆN BẢN MẪU CÔNG NGHỆ TÀI CHÍNH
+
+Đề tài: Ứng dụng Machine Learning và chỉ báo kỹ thuật dự báo xu hướng cổ phiếu Việt Nam.
+Phạm vi: danh mục DNSE hiện tại gồm 1.519 cổ phiếu HOSE, HNX, UPCoM.
+
+DỮ LIỆU NGHIÊN CỨU
+Thời gian: 02/01/2020–30/06/2026. Số mã có dữ liệu: 1501.
+Số dòng chuẩn hóa: 1,695,867; số dòng OHLCV không đạt: 1,357.
+2.196 nến trùng ngày được cách ly. Không nội suy dữ liệu. Cửa sổ đầu vào và ngày nhãn phải hợp lệ.
+
+THỰC NGHIỆM
+Huấn luyện: 627,544 dòng trước 2024; kiểm định: 163,725 dòng năm 2024.
+Kiểm tra: 243,855 dòng năm 2025–30/06/2026.
+So sánh Logistic Regression, HistGradientBoosting, Random Forest, XGBoost và mô hình chỉ dùng giá/khối lượng.
+Chọn mô hình bằng tập kiểm định: random_forest.
+Balanced Accuracy kiểm tra: 58.24%; Accuracy: 58.28%; ROC AUC: 0.6194.
+Đã bổ sung kiểm định cuốn chiếu các năm 2022, 2023, ma trận nhầm lẫn, đối chiếu xác suất,
+kết quả theo mã và năm, giải thích SHAP toàn cục/cục bộ và độ quan trọng hoán vị.
+
+MÔ PHỎNG
+Mua giá mở cửa phiên sau tín hiệu, bán cuối cùng phiên; danh mục đồng trọng số, từ tiền mặt.
+Ngưỡng cố định 55%; chi phí hai chiều giả định 0,1%, 0,3%, 0,5%.
+Kết quả tín hiệu sau phí đều âm trong mô phỏng này; không kết luận mô hình tạo lợi nhuận.
+Không mô hình hóa T+, hàng chờ lệnh, giới hạn giá, vốn, thuế/phí thực tế và tác động thị trường.
+Đây là mô phỏng lý thuyết, không phải chiến lược thực thi.
+
+CẬP NHẬT VÀ KẾT NỐI
+Đã tải REST sau nghiên cứu cho 1.519 mã, không có yêu cầu lỗi.
+Nến hoàn tất gần nhất: 2026-11-20; 908 mã đủ điều kiện dự báo.
+WebSocket đã xác thực và đăng ký toàn bộ danh mục. Chưa nhận sự kiện trong kiểm tra ngoài giờ.
+Dịch vụ giám sát kết nối và đối soát REST một lần sau 18 giờ mỗi ngày trong tuần khi đang chạy.
+Nếu tắt máy hoặc đóng tiến trình, dịch vụ dừng; đây không phải dịch vụ đám mây.
+
+ĐIỀU KIỆN CHƯA THỂ TỰ XÁC MINH
+Quy tắc điều chỉnh quyền, quyền sử dụng dữ liệu tại DSC và danh mục mã hủy niêm yết quá khứ.
+Các giới hạn này được hiển thị trong dashboard; bản mẫu chưa được công nhận là hệ thống vận hành đầu tư.
+
+KIỂM THỬ
+Đã kiểm tra cú pháp, không sử dụng tương lai trong đặc trưng, loại cửa sổ có dòng lỗi,
+không trùng mã/ngày, ranh giới thời gian nhãn, miền xác suất, lọc dashboard, tìm kiếm rỗng và chế độ cập nhật.
+
+MỞ DASHBOARD: chạy run_dashboard.cmd, mở http://127.0.0.1:8501
+DỊCH VỤ DỮ LIỆU: chạy run_data_service.cmd; Ctrl+C để dừng.

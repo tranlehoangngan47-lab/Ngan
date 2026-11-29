@@ -1,0 +1,11 @@
+{
+  "symbols_downloaded": 1519,
+  "symbols_with_bars": 1501,
+  "rows": 1695867,
+  "first_date": "2020-01-02",
+  "last_date": "2026-06-30",
+  "quality_failures": 1357,
+  "errors": [],
+  "price_adjustment": "Unverified; do not claim corporate-action adjustment has been established",
+  "universe": "Current DNSE instruments; survivorship and historical exchange changes unresolved"
+}

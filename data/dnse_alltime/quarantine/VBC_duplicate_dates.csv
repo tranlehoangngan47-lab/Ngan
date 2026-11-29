@@ -1,0 +1,5 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,13.1,13.1,13.1,13.1,2100,2022-12-27,VBC,,DNSE,True
+1672106400,13.1,14.38,13.1,14.38,4700,2022-12-27,VBC,,DNSE,True
+1680825600,14.52,14.52,13.67,14.17,400,2023-04-07,VBC,,DNSE,True
+1680832800,14.52,14.52,14.52,14.52,100,2023-04-07,VBC,,DNSE,True

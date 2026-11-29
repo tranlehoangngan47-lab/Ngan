@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,37.72,40.44,37.67,40.19,5600,2022-12-27,BMP,HOSE,DNSE,True
+1672106400,40.19,40.19,39.19,39.78,25400,2022-12-27,BMP,HOSE,DNSE,True

@@ -1,0 +1,30 @@
+{
+  "label": "Next-session open to T+2 close",
+  "train_label_cutoff": "2024-12-31",
+  "test_feature_start": "2025-01-02",
+  "test_target_end": "2026-06-30",
+  "features": 31,
+  "configs": [
+    {
+      "model": "all_history",
+      "train_rows": 100000,
+      "test_rows": 250812,
+      "accuracy": 0.5334314147648438,
+      "balanced_accuracy": 0.5371301480998427,
+      "auc": 0.5533815952564461,
+      "train_seconds": 3
+    },
+    {
+      "model": "recent_3y",
+      "train_rows": 100000,
+      "test_rows": 250812,
+      "accuracy": 0.5260115146005774,
+      "balanced_accuracy": 0.5158311010650207,
+      "auc": 0.5449917446601364,
+      "train_seconds": 3
+    }
+  ],
+  "selection": "No deployment selection; fixed parameters; 400k chronological sample cap",
+  "deployment_changed": false,
+  "target_accuracy": 0.85
+}

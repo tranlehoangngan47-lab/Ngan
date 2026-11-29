@@ -1,0 +1,23 @@
+[
+  {
+    "document": "HPG_22a4061c9816d111.pdf",
+    "pages_processed": 7,
+    "total_pages": 36,
+    "ocr_lines": 763,
+    "training_eligible": false
+  },
+  {
+    "document": "HPG_1f5c4b14f867d268.pdf",
+    "pages_processed": 7,
+    "total_pages": 37,
+    "ocr_lines": 759,
+    "training_eligible": false
+  },
+  {
+    "document": "HPG_bdc4be63d66bd766.pdf",
+    "pages_processed": 7,
+    "total_pages": 37,
+    "ocr_lines": 719,
+    "training_eligible": false
+  }
+]

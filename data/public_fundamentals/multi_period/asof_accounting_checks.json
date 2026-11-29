@@ -1,0 +1,47 @@
+[
+  {
+    "document": "FPT_5adaee07d5aa1c5a.pdf",
+    "check": "assets",
+    "difference_vnd": 0
+  },
+  {
+    "document": "FPT_5adaee07d5aa1c5a.pdf",
+    "check": "capital",
+    "difference_vnd": 0
+  },
+  {
+    "document": "FPT_5adaee07d5aa1c5a.pdf",
+    "check": "liabilities",
+    "difference_vnd": 0
+  },
+  {
+    "document": "FPT_a5aa01df2225a062.pdf",
+    "check": "assets",
+    "difference_vnd": 0
+  },
+  {
+    "document": "FPT_a5aa01df2225a062.pdf",
+    "check": "capital",
+    "difference_vnd": 0
+  },
+  {
+    "document": "FPT_a5aa01df2225a062.pdf",
+    "check": "liabilities",
+    "difference_vnd": 0
+  },
+  {
+    "document": "FPT_e32a7edba4e40fd0.pdf",
+    "check": "assets",
+    "difference_vnd": 0
+  },
+  {
+    "document": "FPT_e32a7edba4e40fd0.pdf",
+    "check": "capital",
+    "difference_vnd": 0
+  },
+  {
+    "document": "FPT_e32a7edba4e40fd0.pdf",
+    "check": "liabilities",
+    "difference_vnd": 0
+  }
+]

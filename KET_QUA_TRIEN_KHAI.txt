@@ -1,0 +1,43 @@
+BÁO CÁO TRIỂN KHAI BẢN MẪU NGHIÊN CỨU
+
+Phạm vi: cổ phiếu HOSE, HNX và UPCoM theo danh mục hiện tại DNSE.
+Thời gian dữ liệu nghiên cứu: 01/01/2020–30/06/2026.
+
+1. DỮ LIỆU
+Danh mục có 1.519 cổ phiếu. Đã truy vấn tất cả mã; 1.501 mã có nến và 18 mã trả rỗng.
+Sau cách ly 2.196 dòng có cùng ngày nhưng dữ liệu khác nhau, còn 1.695.867 dòng.
+Trong đó 1.357 dòng không đạt kiểm tra OHLCV; cột quality_ok ghi trạng thái.
+Không nội suy giá hay khối lượng. Sàn hiện tại không đại diện sàn trong quá khứ.
+Danh mục chưa đảm bảo bao quát mã đã hủy niêm yết. Giá điều chỉnh chưa xác minh độc lập.
+
+2. MÔ HÌNH
+Nhãn: giá đóng cửa phiên thị trường kế tiếp tăng hoặc giảm. Phiên bằng giá bị loại.
+Chỉ dùng cặp ngày liên tiếp theo lịch phiên quan sát của toàn bộ tập dữ liệu.
+Điều kiện: ít nhất 60 quan sát trước đó, đủ đặc trưng, chất lượng OHLCV đạt và trung vị khối lượng 20 phiên lớn hơn 0.
+Huấn luyện: 639.442 dòng trước 2024.
+Kiểm định: 163.725 dòng năm 2024.
+Kiểm tra: 243.860 dòng giai đoạn 2025–30/06/2026.
+So sánh Logistic Regression và HistGradientBoosting; chọn bằng Balanced Accuracy kiểm định.
+Mô hình chọn: HistGradientBoosting. Balanced Accuracy kiểm tra: 58,13%; ROC AUC: 0,6199.
+Mô hình giá và khối lượng không thêm các chỉ báo: Balanced Accuracy kiểm tra 57,13%.
+Dự báo luôn một lớp: Balanced Accuracy 50%.
+Chưa kiểm định ý nghĩa thống kê của chênh lệch, chưa chạy mô phỏng chiến lược có phí.
+
+3. DASHBOARD
+870 mã đủ điều kiện có bản dự báo minh họa từ ngày 30/06/2026.
+Dashboard cho tra cứu toàn bộ 1.501 mã có dữ liệu; chỉ các mã đủ điều kiện mới có xác suất.
+Đây là minh họa lịch sử cho phiên tiếp theo ngoài thời gian kiểm tra, không phải dự báo hiện tại.
+Gồm bảng tổng hợp, lọc sàn, biểu đồ nến và MA20, khối lượng và bảng đánh giá mô hình.
+Chạy bằng: python -m streamlit run dashboard.py
+Chưa tích hợp WebSocket hoặc tự động cập nhật dữ liệu trực tiếp; dữ liệu nghiên cứu được giữ cố định.
+
+4. KIỂM TRA ĐÃ CHẠY
+Kiểm tra cú pháp các script.
+Kiểm tra đặc trưng không thay đổi khi thêm quan sát tương lai: đạt.
+Kiểm thử Streamlit: tải ban đầu, chọn ACB, lọc HOSE: đạt, không có ngoại lệ.
+
+5. ĐIỀU KIỆN TRƯỚC KHI VẬN HÀNH
+Xác minh phương pháp điều chỉnh giá và quyền sử dụng nguồn tại DSC.
+Bổ sung danh mục lịch sử, đối chiếu nến xung đột và kiểm tra ngày giao dịch chính thức.
+Kiểm định cuốn chiếu, độ ổn định theo giai đoạn, xác suất và chi phí thực thi.
+Tích hợp cập nhật trực tiếp là bước phát triển vận hành sau khi xác minh dữ liệu.

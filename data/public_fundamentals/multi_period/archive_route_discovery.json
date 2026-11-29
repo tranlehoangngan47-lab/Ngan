@@ -1,0 +1,63 @@
+[
+  {
+    "source": "https://fpt.com/_next/static/chunks/3srfjz42u14tx.js",
+    "endpoints": [],
+    "archive_snippets": []
+  },
+  {
+    "source": "https://fpt.com/_next/static/chunks/1uj0plt22f_9g.js",
+    "endpoints": [],
+    "archive_snippets": []
+  },
+  {
+    "source": "https://fpt.com/_next/static/chunks/2oi9n3b4syua3.js",
+    "endpoints": [],
+    "archive_snippets": []
+  },
+  {
+    "source": "https://fpt.com/_next/static/chunks/turbopack-3-ry682tkyiqk.js",
+    "endpoints": [],
+    "archive_snippets": []
+  },
+  {
+    "source": "https://fpt.com/_next/static/chunks/0_jl14n00_v95.js",
+    "endpoints": [],
+    "archive_snippets": []
+  },
+  {
+    "source": "https://fpt.com/_next/static/chunks/29g6t9l6ud90p.js",
+    "endpoints": [
+      "/api/stock-prices?range=5d"
+    ],
+    "archive_snippets": [
+      "i-hoi-co-dong\":\"ir/general-meetings-of-shareholders\",\"nha-dau-tu/thong-tin-cong-bo\":\"ir/information-disclosures\",\"nha-dau-tu/bao-cao-thuong-nien\":\"ir/report\",\"nha-dau-tu/thong-tin-co-phieu\":\"ir/stock-information\",\"nha-dau-tu/quan-tri-cong-ty\":\"ir/governance\",\"tin-tuc\":\"n"
+    ]
+  },
+  {
+    "source": "https://fpt.com/_next/static/chunks/2myc9a5p6q730.js",
+    "endpoints": [
+      "/api/download?url=${encodeURIComponent(e.pdfUrl)}"
+    ],
+    "archive_snippets": []
+  },
+  {
+    "source": "https://fpt.com/_next/static/chunks/2cj-xapar5nz4.js",
+    "endpoints": [],
+    "archive_snippets": []
+  },
+  {
+    "source": "https://fpt.com/_next/static/chunks/0ha97cgdus53j.js",
+    "endpoints": [],
+    "archive_snippets": []
+  },
+  {
+    "source": "https://fpt.com/_next/static/chunks/0cz1d0mv5g_q7.js",
+    "endpoints": [],
+    "archive_snippets": []
+  },
+  {
+    "source": "https://fpt.com/_next/static/chunks/05wjci380js-5.js",
+    "endpoints": [],
+    "archive_snippets": []
+  }
+]

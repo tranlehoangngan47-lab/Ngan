@@ -1,0 +1,5 @@
+horizon,features,training_rows,test_rows,accuracy,balanced_accuracy,auc,previous_accuracy_same_rows,goal_85_met,evaluation,missing_indices,deployment_changed
+1w,85,1272221,271107,0.5563301574655025,0.5532469899437453,0.5788416405230012,0.5373044591249949,False,Exploratory previously examined 2025-June2026 historical period; no independent future claim,Native missing-value handling; no invented history,False
+1m,85,1306532,267799,0.4938255930754036,0.49876979941316213,0.4914370139536367,0.5385942441906056,False,Exploratory previously examined 2025-June2026 historical period; no independent future claim,Native missing-value handling; no invented history,False
+6m,85,1240670,190087,0.4358530567582212,0.4365002448292682,0.4083447471798609,0.49670940148458337,False,Exploratory previously examined 2025-June2026 historical period; no independent future claim,Native missing-value handling; no invented history,False
+12m,85,1131323,89312,0.524252060193479,0.5199641094695113,0.5200944168771121,0.5307685417413114,False,Exploratory previously examined 2025-June2026 historical period; no independent future claim,Native missing-value handling; no invented history,False

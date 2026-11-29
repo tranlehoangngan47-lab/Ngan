@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,5.93,6.02,5.93,5.95,135000,2022-12-27,AGR,HOSE,DNSE,True
+1672106400,5.95,6.25,5.93,6.25,350400,2022-12-27,AGR,HOSE,DNSE,True

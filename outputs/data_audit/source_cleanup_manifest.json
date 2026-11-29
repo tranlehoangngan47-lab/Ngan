@@ -1,0 +1,5364 @@
+{
+  "created": "2026-11-22T17:12:05.934518",
+  "workspace": "D:\\Projects\\Ngan",
+  "items": [
+    {
+      "path": "D:\\Projects\\Ngan\\.revert_backups",
+      "bytes": 449271993
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\outputs\\source_cleanup_backup",
+      "bytes": 759155
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.venv",
+      "bytes": 502144
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\dnse_alltime\\normalized\\features_clean.pkl",
+      "bytes": 797773897
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\data\\dnse_alltime\\normalized\\prices_for_features.csv",
+      "bytes": 323813360
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\outputs\\expanded\\features.pkl",
+      "bytes": 769672481
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\outputs\\long_horizon\\features.pkl",
+      "bytes": 305021198
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\outputs\\research_features.pkl",
+      "bytes": 199995153
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy-1.18.1-cp313-cp313-win_amd64.whl",
+      "bytes": 0
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\dateutil\\__pycache__",
+      "bytes": 112316
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\dateutil\\parser\\__pycache__",
+      "bytes": 79533
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\dateutil\\tz\\__pycache__",
+      "bytes": 131159
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\dateutil\\zoneinfo\\__pycache__",
+      "bytes": 11054
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\__pycache__",
+      "bytes": 93077
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\char\\__pycache__",
+      "bytes": 1264
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\core\\__pycache__",
+      "bytes": 15014
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\ctypeslib\\__pycache__",
+      "bytes": 22006
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\doc\\__pycache__",
+      "bytes": 5614
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\f2py\\__pycache__",
+      "bytes": 521511
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\f2py\\tests\\__pycache__",
+      "bytes": 322024
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\f2py\\_backends\\__pycache__",
+      "bytes": 16733
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\fft\\__pycache__",
+      "bytes": 76013
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\fft\\tests\\__pycache__",
+      "bytes": 57307
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\lib\\__pycache__",
+      "bytes": 915893
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\lib\\tests\\__pycache__",
+      "bytes": 1275345
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\linalg\\__pycache__",
+      "bytes": 120862
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\linalg\\tests\\__pycache__",
+      "bytes": 164733
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\ma\\__pycache__",
+      "bytes": 417836
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\ma\\tests\\__pycache__",
+      "bytes": 623175
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\matrixlib\\__pycache__",
+      "bytes": 32243
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\matrixlib\\tests\\__pycache__",
+      "bytes": 83483
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\polynomial\\__pycache__",
+      "bytes": 440312
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\polynomial\\tests\\__pycache__",
+      "bytes": 308716
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\random\\__pycache__",
+      "bytes": 10287
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\random\\tests\\__pycache__",
+      "bytes": 567970
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\random\\tests\\data\\__pycache__",
+      "bytes": 194
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\random\\_examples\\cffi\\__pycache__",
+      "bytes": 4022
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\random\\_examples\\numba\\__pycache__",
+      "bytes": 6528
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\rec\\__pycache__",
+      "bytes": 273
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\strings\\__pycache__",
+      "bytes": 277
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\testing\\__pycache__",
+      "bytes": 11685
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\testing\\tests\\__pycache__",
+      "bytes": 128991
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\testing\\_private\\__pycache__",
+      "bytes": 119631
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\tests\\__pycache__",
+      "bytes": 73729
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\typing\\__pycache__",
+      "bytes": 16228
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\typing\\tests\\__pycache__",
+      "bytes": 17677
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\typing\\tests\\data\\pass\\__pycache__",
+      "bytes": 214273
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\_core\\__pycache__",
+      "bytes": 972149
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\_core\\tests\\__pycache__",
+      "bytes": 4060343
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\_core\\tests\\examples\\cython\\__pycache__",
+      "bytes": 1245
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\_core\\tests\\examples\\limited_api\\__pycache__",
+      "bytes": 793
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\_pyinstaller\\__pycache__",
+      "bytes": 1106
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\_pyinstaller\\tests\\__pycache__",
+      "bytes": 5116
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\_typing\\__pycache__",
+      "bytes": 49922
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\numpy\\_utils\\__pycache__",
+      "bytes": 33297
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\__pycache__",
+      "bytes": 101369
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\api\\__pycache__",
+      "bytes": 3149
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\api\\executors\\__pycache__",
+      "bytes": 386
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\api\\extensions\\__pycache__",
+      "bytes": 778
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\api\\indexers\\__pycache__",
+      "bytes": 512
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\api\\interchange\\__pycache__",
+      "bytes": 459
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\api\\types\\__pycache__",
+      "bytes": 598
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\api\\typing\\__pycache__",
+      "bytes": 4879
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\arrays\\__pycache__",
+      "bytes": 679
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\compat\\__pycache__",
+      "bytes": 26162
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\compat\\numpy\\__pycache__",
+      "bytes": 12941
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\core\\__pycache__",
+      "bytes": 2095916
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\core\\arrays\\__pycache__",
+      "bytes": 918262
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\core\\arrays\\arrow\\__pycache__",
+      "bytes": 242421
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\core\\arrays\\sparse\\__pycache__",
+      "bytes": 139515
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\core\\array_algos\\__pycache__",
+      "bytes": 59663
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\core\\computation\\__pycache__",
+      "bytes": 161770
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\core\\dtypes\\__pycache__",
+      "bytes": 316066
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\core\\groupby\\__pycache__",
+      "bytes": 430758
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\core\\indexers\\__pycache__",
+      "bytes": 38435
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\core\\indexes\\__pycache__",
+      "bytes": 927072
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\core\\interchange\\__pycache__",
+      "bytes": 76201
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\core\\internals\\__pycache__",
+      "bytes": 253936
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\core\\methods\\__pycache__",
+      "bytes": 46980
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\core\\ops\\__pycache__",
+      "bytes": 47795
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\core\\reshape\\__pycache__",
+      "bytes": 325100
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\core\\sparse\\__pycache__",
+      "bytes": 536
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\core\\strings\\__pycache__",
+      "bytes": 186945
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\core\\tools\\__pycache__",
+      "bytes": 81906
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\core\\util\\__pycache__",
+      "bytes": 18702
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\core\\window\\__pycache__",
+      "bytes": 226685
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\core\\_numba\\__pycache__",
+      "bytes": 39154
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\core\\_numba\\kernels\\__pycache__",
+      "bytes": 25218
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\errors\\__pycache__",
+      "bytes": 40655
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\io\\__pycache__",
+      "bytes": 759765
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\io\\clipboard\\__pycache__",
+      "bytes": 29963
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\io\\excel\\__pycache__",
+      "bytes": 161883
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\io\\formats\\__pycache__",
+      "bytes": 559359
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\io\\json\\__pycache__",
+      "bytes": 106822
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\io\\parsers\\__pycache__",
+      "bytes": 276690
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\io\\sas\\__pycache__",
+      "bytes": 88345
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\plotting\\__pycache__",
+      "bytes": 111425
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\plotting\\_matplotlib\\__pycache__",
+      "bytes": 264943
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\__pycache__",
+      "bytes": 442427
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\api\\__pycache__",
+      "bytes": 21400
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\apply\\__pycache__",
+      "bytes": 247487
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\arithmetic\\__pycache__",
+      "bytes": 549822
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\arrays\\__pycache__",
+      "bytes": 204447
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\arrays\\arrow\\__pycache__",
+      "bytes": 336492
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\arrays\\boolean\\__pycache__",
+      "bytes": 60006
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\arrays\\categorical\\__pycache__",
+      "bytes": 263658
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\arrays\\datetimes\\__pycache__",
+      "bytes": 22570
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\arrays\\floating\\__pycache__",
+      "bytes": 68848
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\arrays\\integer\\__pycache__",
+      "bytes": 81853
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\arrays\\interval\\__pycache__",
+      "bytes": 37404
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\arrays\\masked\\__pycache__",
+      "bytes": 54894
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\arrays\\numpy_\\__pycache__",
+      "bytes": 23500
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\arrays\\period\\__pycache__",
+      "bytes": 30747
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\arrays\\sparse\\__pycache__",
+      "bytes": 369997
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\arrays\\string_\\__pycache__",
+      "bytes": 65186
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\arrays\\timedeltas\\__pycache__",
+      "bytes": 20431
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\base\\__pycache__",
+      "bytes": 89695
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\computation\\__pycache__",
+      "bytes": 131727
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\config\\__pycache__",
+      "bytes": 46685
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\construction\\__pycache__",
+      "bytes": 1285
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\copy_view\\__pycache__",
+      "bytes": 301531
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\copy_view\\index\\__pycache__",
+      "bytes": 32509
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\dtypes\\__pycache__",
+      "bytes": 327761
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\dtypes\\cast\\__pycache__",
+      "bytes": 75725
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\extension\\__pycache__",
+      "bytes": 195868
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\extension\\array_with_attr\\__pycache__",
+      "bytes": 7455
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\extension\\base\\__pycache__",
+      "bytes": 260250
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\extension\\date\\__pycache__",
+      "bytes": 11841
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\extension\\decimal\\__pycache__",
+      "bytes": 45393
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\extension\\json\\__pycache__",
+      "bytes": 42516
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\extension\\list\\__pycache__",
+      "bytes": 9399
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\extension\\uuid\\__pycache__",
+      "bytes": 8709
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\frame\\__pycache__",
+      "bytes": 1050411
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\frame\\constructors\\__pycache__",
+      "bytes": 53806
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\frame\\indexing\\__pycache__",
+      "bytes": 378724
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\frame\\methods\\__pycache__",
+      "bytes": 1618439
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\generic\\__pycache__",
+      "bytes": 141186
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\groupby\\__pycache__",
+      "bytes": 854385
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\groupby\\aggregate\\__pycache__",
+      "bytes": 204455
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\groupby\\methods\\__pycache__",
+      "bytes": 206874
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\groupby\\transform\\__pycache__",
+      "bytes": 113535
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\indexes\\__pycache__",
+      "bytes": 351574
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\indexes\\base_class\\__pycache__",
+      "bytes": 52584
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\indexes\\categorical\\__pycache__",
+      "bytes": 105610
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\indexes\\datetimelike_\\__pycache__",
+      "bytes": 45523
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\indexes\\datetimes\\__pycache__",
+      "bytes": 413216
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\indexes\\datetimes\\methods\\__pycache__",
+      "bytes": 191404
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\indexes\\interval\\__pycache__",
+      "bytes": 207925
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\indexes\\multi\\__pycache__",
+      "bytes": 454257
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\indexes\\numeric\\__pycache__",
+      "bytes": 118965
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\indexes\\object\\__pycache__",
+      "bytes": 12825
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\indexes\\period\\__pycache__",
+      "bytes": 193433
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\indexes\\period\\methods\\__pycache__",
+      "bytes": 50719
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\indexes\\ranges\\__pycache__",
+      "bytes": 126563
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\indexes\\string\\__pycache__",
+      "bytes": 13985
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\indexes\\timedeltas\\__pycache__",
+      "bytes": 113056
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\indexes\\timedeltas\\methods\\__pycache__",
+      "bytes": 32379
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\indexing\\__pycache__",
+      "bytes": 714633
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\indexing\\interval\\__pycache__",
+      "bytes": 27980
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\indexing\\multiindex\\__pycache__",
+      "bytes": 226503
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\interchange\\__pycache__",
+      "bytes": 55883
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\internals\\__pycache__",
+      "bytes": 104070
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\io\\__pycache__",
+      "bytes": 794666
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\io\\excel\\__pycache__",
+      "bytes": 259238
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\io\\formats\\__pycache__",
+      "bytes": 422507
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\io\\formats\\style\\__pycache__",
+      "bytes": 294011
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\io\\json\\__pycache__",
+      "bytes": 361282
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\io\\parser\\__pycache__",
+      "bytes": 587641
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\io\\parser\\common\\__pycache__",
+      "bytes": 152250
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\io\\parser\\dtypes\\__pycache__",
+      "bytes": 94620
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\io\\parser\\usecols\\__pycache__",
+      "bytes": 28739
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\io\\pytables\\__pycache__",
+      "bytes": 460399
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\io\\sas\\__pycache__",
+      "bytes": 74253
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\io\\xml\\__pycache__",
+      "bytes": 126800
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\libs\\__pycache__",
+      "bytes": 108847
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\plotting\\__pycache__",
+      "bytes": 470546
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\plotting\\frame\\__pycache__",
+      "bytes": 321577
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\reductions\\__pycache__",
+      "bytes": 135737
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\resample\\__pycache__",
+      "bytes": 359484
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\reshape\\__pycache__",
+      "bytes": 408685
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\reshape\\concat\\__pycache__",
+      "bytes": 288903
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\reshape\\merge\\__pycache__",
+      "bytes": 410338
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\scalar\\__pycache__",
+      "bytes": 47112
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\scalar\\interval\\__pycache__",
+      "bytes": 28987
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\scalar\\period\\__pycache__",
+      "bytes": 166096
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\scalar\\timedelta\\__pycache__",
+      "bytes": 218352
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\scalar\\timedelta\\methods\\__pycache__",
+      "bytes": 22195
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\scalar\\timestamp\\__pycache__",
+      "bytes": 206576
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\scalar\\timestamp\\methods\\__pycache__",
+      "bytes": 81577
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\series\\__pycache__",
+      "bytes": 424822
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\series\\accessors\\__pycache__",
+      "bytes": 98917
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\series\\indexing\\__pycache__",
+      "bytes": 270722
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\series\\methods\\__pycache__",
+      "bytes": 801157
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\strings\\__pycache__",
+      "bytes": 319962
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\tools\\__pycache__",
+      "bytes": 357103
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\tseries\\__pycache__",
+      "bytes": 191
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\tseries\\frequencies\\__pycache__",
+      "bytes": 36221
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\tseries\\holiday\\__pycache__",
+      "bytes": 33738
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\tseries\\offsets\\__pycache__",
+      "bytes": 389298
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\tslibs\\__pycache__",
+      "bytes": 167213
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\util\\__pycache__",
+      "bytes": 276415
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\window\\__pycache__",
+      "bytes": 558530
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tests\\window\\moments\\__pycache__",
+      "bytes": 30136
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\tseries\\__pycache__",
+      "bytes": 68839
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\util\\__pycache__",
+      "bytes": 63517
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\util\\version\\__pycache__",
+      "bytes": 18467
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\_config\\__pycache__",
+      "bytes": 45490
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\_libs\\__pycache__",
+      "bytes": 576
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\_libs\\tslibs\\__pycache__",
+      "bytes": 1989
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\_libs\\window\\__pycache__",
+      "bytes": 190
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\pandas\\_testing\\__pycache__",
+      "bytes": 104716
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\tzdata\\__pycache__",
+      "bytes": 238
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\tzdata\\zoneinfo\\__pycache__",
+      "bytes": 186
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\tzdata\\zoneinfo\\Africa\\__pycache__",
+      "bytes": 193
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\tzdata\\zoneinfo\\America\\__pycache__",
+      "bytes": 194
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\tzdata\\zoneinfo\\America\\Argentina\\__pycache__",
+      "bytes": 204
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\tzdata\\zoneinfo\\America\\Indiana\\__pycache__",
+      "bytes": 202
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\tzdata\\zoneinfo\\America\\Kentucky\\__pycache__",
+      "bytes": 203
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\tzdata\\zoneinfo\\America\\North_Dakota\\__pycache__",
+      "bytes": 207
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\tzdata\\zoneinfo\\Antarctica\\__pycache__",
+      "bytes": 197
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\tzdata\\zoneinfo\\Arctic\\__pycache__",
+      "bytes": 193
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\tzdata\\zoneinfo\\Asia\\__pycache__",
+      "bytes": 191
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\tzdata\\zoneinfo\\Atlantic\\__pycache__",
+      "bytes": 195
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\tzdata\\zoneinfo\\Australia\\__pycache__",
+      "bytes": 196
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\tzdata\\zoneinfo\\Brazil\\__pycache__",
+      "bytes": 193
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\tzdata\\zoneinfo\\Canada\\__pycache__",
+      "bytes": 193
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\tzdata\\zoneinfo\\Chile\\__pycache__",
+      "bytes": 192
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\tzdata\\zoneinfo\\Etc\\__pycache__",
+      "bytes": 190
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\tzdata\\zoneinfo\\Europe\\__pycache__",
+      "bytes": 193
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\tzdata\\zoneinfo\\Indian\\__pycache__",
+      "bytes": 193
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\tzdata\\zoneinfo\\Mexico\\__pycache__",
+      "bytes": 193
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\tzdata\\zoneinfo\\Pacific\\__pycache__",
+      "bytes": 194
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\tzdata\\zoneinfo\\US\\__pycache__",
+      "bytes": 189
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\vnstock\\__pycache__",
+      "bytes": 316762
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\vnstock\\api\\__pycache__",
+      "bytes": 83257
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\vnstock\\bot\\__pycache__",
+      "bytes": 2372
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\vnstock\\connector\\__pycache__",
+      "bytes": 9549
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\vnstock\\core\\__pycache__",
+      "bytes": 8399
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\vnstock\\core\\utils\\__pycache__",
+      "bytes": 3731
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\vnstock\\explorer\\__pycache__",
+      "bytes": 821
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\vnstock\\explorer\\asean\\__pycache__",
+      "bytes": 52683
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\vnstock\\explorer\\cafef\\__pycache__",
+      "bytes": 3913
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\vnstock\\explorer\\kbs\\__pycache__",
+      "bytes": 29890
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\vnstock\\explorer\\mas\\__pycache__",
+      "bytes": 12567
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\vnstock\\explorer\\misc\\__pycache__",
+      "bytes": 1912
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\vnstock\\explorer\\msn\\__pycache__",
+      "bytes": 4333
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\vnstock\\explorer\\vci\\__pycache__",
+      "bytes": 37026
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\vnstock\\tui\\__pycache__",
+      "bytes": 31617
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\vnstock\\ui\\__pycache__",
+      "bytes": 236638
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.deps\\vnstock\\utils\\__pycache__",
+      "bytes": 46814
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.dnse_deps\\broker-api\\__pycache__",
+      "bytes": 957
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.dnse_deps\\certifi\\__pycache__",
+      "bytes": 2987
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.dnse_deps\\certifi\\tests\\__pycache__",
+      "bytes": 1803
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.dnse_deps\\charset_normalizer\\__pycache__",
+      "bytes": 166558
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.dnse_deps\\charset_normalizer\\cli\\__pycache__",
+      "bytes": 14162
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.dnse_deps\\dnse\\__pycache__",
+      "bytes": 670
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.dnse_deps\\dnse\\api\\__pycache__",
+      "bytes": 25951
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.dnse_deps\\dnse\\websocket\\__pycache__",
+      "bytes": 88490
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.dnse_deps\\examples\\__pycache__",
+      "bytes": 65841
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.dnse_deps\\examples\\reference\\__pycache__",
+      "bytes": 14913
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.dnse_deps\\examples\\use-cases\\__pycache__",
+      "bytes": 43802
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.dnse_deps\\idna\\__pycache__",
+      "bytes": 175412
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.dnse_deps\\marketdata-api\\__pycache__",
+      "bytes": 13693
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.dnse_deps\\msgpack\\__pycache__",
+      "bytes": 55255
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.dnse_deps\\requests\\__pycache__",
+      "bytes": 242939
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.dnse_deps\\tests\\__pycache__",
+      "bytes": 4625
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.dnse_deps\\trading-api\\__pycache__",
+      "bytes": 27462
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.dnse_deps\\urllib3\\__pycache__",
+      "bytes": 247090
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.dnse_deps\\urllib3\\contrib\\__pycache__",
+      "bytes": 39074
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.dnse_deps\\urllib3\\contrib\\emscripten\\__pycache__",
+      "bytes": 54773
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.dnse_deps\\urllib3\\http2\\__pycache__",
+      "bytes": 22941
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.dnse_deps\\urllib3\\util\\__pycache__",
+      "bytes": 114086
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.dnse_deps\\websocket\\__pycache__",
+      "bytes": 155214
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.dnse_deps\\websocket\\tests\\__pycache__",
+      "bytes": 280504
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.dnse_deps\\websocket-marketdata\\__pycache__",
+      "bytes": 31650
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.dnse_deps\\websocket-trading\\__pycache__",
+      "bytes": 9969
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\__pycache__",
+      "bytes": 42378
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\catboost\\__pycache__",
+      "bytes": 428091
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\catboost\\eval\\__pycache__",
+      "bytes": 82574
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\catboost\\hnsw\\__pycache__",
+      "bytes": 24498
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\catboost\\widget\\__pycache__",
+      "bytes": 22524
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\cloudpickle\\__pycache__",
+      "bytes": 56408
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\contourpy\\__pycache__",
+      "bytes": 77882
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\contourpy\\util\\__pycache__",
+      "bytes": 65749
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\cycler\\__pycache__",
+      "bytes": 22373
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\dateutil\\__pycache__",
+      "bytes": 112316
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\dateutil\\parser\\__pycache__",
+      "bytes": 79533
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\dateutil\\tz\\__pycache__",
+      "bytes": 131159
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\dateutil\\zoneinfo\\__pycache__",
+      "bytes": 11054
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\__pycache__",
+      "bytes": 215748
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\cffLib\\__pycache__",
+      "bytes": 218248
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\colorLib\\__pycache__",
+      "bytes": 52621
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\config\\__pycache__",
+      "bytes": 3755
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\cu2qu\\__pycache__",
+      "bytes": 55632
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\designspaceLib\\__pycache__",
+      "bytes": 170588
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\diff\\__pycache__",
+      "bytes": 29297
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\encodings\\__pycache__",
+      "bytes": 10187
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\feaLib\\__pycache__",
+      "bytes": 369761
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\merge\\__pycache__",
+      "bytes": 79883
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\misc\\__pycache__",
+      "bytes": 421711
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\misc\\filesystem\\__pycache__",
+      "bytes": 58821
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\misc\\plistlib\\__pycache__",
+      "bytes": 26475
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\mtiLib\\__pycache__",
+      "bytes": 72388
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\otlLib\\__pycache__",
+      "bytes": 163329
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\otlLib\\optimize\\__pycache__",
+      "bytes": 21287
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\pens\\__pycache__",
+      "bytes": 265043
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\qu2cu\\__pycache__",
+      "bytes": 24456
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\subset\\__pycache__",
+      "bytes": 237895
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\svgLib\\__pycache__",
+      "bytes": 284
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\svgLib\\path\\__pycache__",
+      "bytes": 30789
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\t1Lib\\__pycache__",
+      "bytes": 27026
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\ttLib\\__pycache__",
+      "bytes": 341891
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\ttLib\\tables\\__pycache__",
+      "bytes": 1292037
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\ufoLib\\__pycache__",
+      "bytes": 248576
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\unicodedata\\__pycache__",
+      "bytes": 65546
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\varLib\\__pycache__",
+      "bytes": 500981
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\varLib\\avar\\__pycache__",
+      "bytes": 52978
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\varLib\\instancer\\__pycache__",
+      "bytes": 191190
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\fontTools\\voltLib\\__pycache__",
+      "bytes": 122787
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\graphviz\\__pycache__",
+      "bytes": 88226
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\graphviz\\backend\\__pycache__",
+      "bytes": 47622
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\graphviz\\parameters\\__pycache__",
+      "bytes": 15494
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\kiwisolver\\__pycache__",
+      "bytes": 2808
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\llvmlite\\__pycache__",
+      "bytes": 2802
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\llvmlite\\binding\\__pycache__",
+      "bytes": 221592
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\llvmlite\\ir\\__pycache__",
+      "bytes": 223002
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\llvmlite\\tests\\__pycache__",
+      "bytes": 428650
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\matplotlib\\__pycache__",
+      "bytes": 4164546
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\matplotlib\\axes\\__pycache__",
+      "bytes": 573549
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\matplotlib\\backends\\__pycache__",
+      "bytes": 823871
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\matplotlib\\backends\\qt_editor\\__pycache__",
+      "bytes": 45595
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\matplotlib\\projections\\__pycache__",
+      "bytes": 108327
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\matplotlib\\sphinxext\\__pycache__",
+      "bytes": 70537
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\matplotlib\\style\\__pycache__",
+      "bytes": 11573
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\matplotlib\\testing\\__pycache__",
+      "bytes": 78410
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\matplotlib\\testing\\jpl_units\\__pycache__",
+      "bytes": 36963
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\matplotlib\\tests\\__pycache__",
+      "bytes": 3283907
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\matplotlib\\tri\\__pycache__",
+      "bytes": 130038
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\matplotlib\\_api\\__pycache__",
+      "bytes": 45397
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\mpl_toolkits\\axes_grid1\\__pycache__",
+      "bytes": 138194
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\mpl_toolkits\\axes_grid1\\tests\\__pycache__",
+      "bytes": 47461
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\mpl_toolkits\\axisartist\\__pycache__",
+      "bytes": 158005
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\mpl_toolkits\\axisartist\\tests\\__pycache__",
+      "bytes": 45496
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\mpl_toolkits\\mplot3d\\__pycache__",
+      "bytes": 306018
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\mpl_toolkits\\mplot3d\\tests\\__pycache__",
+      "bytes": 202110
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\narwhals\\__pycache__",
+      "bytes": 1000669
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\narwhals\\stable\\__pycache__",
+      "bytes": 327
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\narwhals\\stable\\v1\\__pycache__",
+      "bytes": 67747
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\narwhals\\stable\\v2\\__pycache__",
+      "bytes": 62164
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\narwhals\\testing\\__pycache__",
+      "bytes": 416
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\narwhals\\testing\\asserts\\__pycache__",
+      "bytes": 27013
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\narwhals\\_arrow\\__pycache__",
+      "bytes": 253503
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\narwhals\\_compliant\\__pycache__",
+      "bytes": 206335
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\narwhals\\_dask\\__pycache__",
+      "bytes": 138215
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\narwhals\\_duckdb\\__pycache__",
+      "bytes": 122797
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\narwhals\\_ibis\\__pycache__",
+      "bytes": 110174
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\narwhals\\_interchange\\__pycache__",
+      "bytes": 11472
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\narwhals\\_pandas_like\\__pycache__",
+      "bytes": 286723
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\narwhals\\_polars\\__pycache__",
+      "bytes": 172331
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\narwhals\\_spark_like\\__pycache__",
+      "bytes": 130637
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\narwhals\\_sql\\__pycache__",
+      "bytes": 85667
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\__pycache__",
+      "bytes": 9164
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\cext\\__pycache__",
+      "bytes": 1284
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\cloudpickle\\__pycache__",
+      "bytes": 56685
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\core\\__pycache__",
+      "bytes": 2032229
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\core\\annotations\\__pycache__",
+      "bytes": 24571
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\core\\datamodel\\__pycache__",
+      "bytes": 105736
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\core\\rewrites\\__pycache__",
+      "bytes": 25950
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\core\\runtime\\__pycache__",
+      "bytes": 45419
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\core\\typeconv\\__pycache__",
+      "bytes": 18385
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\core\\types\\__pycache__",
+      "bytes": 217670
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\core\\typing\\__pycache__",
+      "bytes": 310797
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\core\\unsafe\\__pycache__",
+      "bytes": 10858
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\cpython\\__pycache__",
+      "bytes": 671191
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\cpython\\unsafe\\__pycache__",
+      "bytes": 7494
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\cuda\\__pycache__",
+      "bytes": 595085
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\cuda\\cudadrv\\__pycache__",
+      "bytes": 295050
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\cuda\\kernels\\__pycache__",
+      "bytes": 13520
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\cuda\\simulator\\__pycache__",
+      "bytes": 49713
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\cuda\\simulator\\cudadrv\\__pycache__",
+      "bytes": 35807
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\cuda\\tests\\__pycache__",
+      "bytes": 1745
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\cuda\\tests\\cudadrv\\__pycache__",
+      "bytes": 236509
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\cuda\\tests\\cudapy\\__pycache__",
+      "bytes": 975821
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\cuda\\tests\\cudasim\\__pycache__",
+      "bytes": 7565
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\cuda\\tests\\data\\__pycache__",
+      "bytes": 192
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\cuda\\tests\\doc_examples\\__pycache__",
+      "bytes": 43676
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\cuda\\tests\\doc_examples\\ffi\\__pycache__",
+      "bytes": 204
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\cuda\\tests\\nocuda\\__pycache__",
+      "bytes": 46198
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\experimental\\__pycache__",
+      "bytes": 32814
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\experimental\\jitclass\\__pycache__",
+      "bytes": 52092
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\misc\\__pycache__",
+      "bytes": 194465
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\misc\\help\\__pycache__",
+      "bytes": 19394
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\np\\__pycache__",
+      "bytes": 966686
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\np\\math\\__pycache__",
+      "bytes": 75353
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\np\\polynomial\\__pycache__",
+      "bytes": 31133
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\np\\random\\__pycache__",
+      "bytes": 229702
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\np\\types\\__pycache__",
+      "bytes": 26413
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\np\\ufunc\\__pycache__",
+      "bytes": 194689
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\np\\unsafe\\__pycache__",
+      "bytes": 4029
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\parfors\\__pycache__",
+      "bytes": 493417
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\pycc\\__pycache__",
+      "bytes": 53542
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\scripts\\__pycache__",
+      "bytes": 7944
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\stencils\\__pycache__",
+      "bytes": 86902
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\testing\\__pycache__",
+      "bytes": 60347
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\tests\\__pycache__",
+      "bytes": 6265729
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\tests\\doc_examples\\__pycache__",
+      "bytes": 87680
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\tests\\gdb\\__pycache__",
+      "bytes": 16743
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\tests\\npyufunc\\__pycache__",
+      "bytes": 218755
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\tests\\pycc_distutils_usecase\\__pycache__",
+      "bytes": 3535
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\tests\\pycc_distutils_usecase\\nested\\__pycache__",
+      "bytes": 1019
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\typed\\__pycache__",
+      "bytes": 234251
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numba\\types\\__pycache__",
+      "bytes": 384
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\__pycache__",
+      "bytes": 93084
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\char\\__pycache__",
+      "bytes": 1264
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\core\\__pycache__",
+      "bytes": 15014
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\ctypeslib\\__pycache__",
+      "bytes": 22006
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\doc\\__pycache__",
+      "bytes": 5614
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\f2py\\__pycache__",
+      "bytes": 521511
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\f2py\\tests\\__pycache__",
+      "bytes": 322024
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\f2py\\_backends\\__pycache__",
+      "bytes": 16733
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\fft\\__pycache__",
+      "bytes": 76013
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\fft\\tests\\__pycache__",
+      "bytes": 57307
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\lib\\__pycache__",
+      "bytes": 915862
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\lib\\tests\\__pycache__",
+      "bytes": 1277174
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\linalg\\__pycache__",
+      "bytes": 120862
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\linalg\\tests\\__pycache__",
+      "bytes": 164733
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\ma\\__pycache__",
+      "bytes": 417836
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\ma\\tests\\__pycache__",
+      "bytes": 623175
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\matrixlib\\__pycache__",
+      "bytes": 32243
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\matrixlib\\tests\\__pycache__",
+      "bytes": 83483
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\polynomial\\__pycache__",
+      "bytes": 440312
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\polynomial\\tests\\__pycache__",
+      "bytes": 308716
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\random\\__pycache__",
+      "bytes": 10287
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\random\\tests\\__pycache__",
+      "bytes": 570488
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\random\\tests\\data\\__pycache__",
+      "bytes": 194
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\random\\_examples\\cffi\\__pycache__",
+      "bytes": 4022
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\random\\_examples\\numba\\__pycache__",
+      "bytes": 6528
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\rec\\__pycache__",
+      "bytes": 273
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\strings\\__pycache__",
+      "bytes": 277
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\testing\\__pycache__",
+      "bytes": 11685
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\testing\\tests\\__pycache__",
+      "bytes": 128991
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\testing\\_private\\__pycache__",
+      "bytes": 119631
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\tests\\__pycache__",
+      "bytes": 73729
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\typing\\__pycache__",
+      "bytes": 16228
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\typing\\tests\\__pycache__",
+      "bytes": 17677
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\typing\\tests\\data\\pass\\__pycache__",
+      "bytes": 214273
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\_core\\__pycache__",
+      "bytes": 972209
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\_core\\tests\\__pycache__",
+      "bytes": 4080286
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\_core\\tests\\examples\\cython\\__pycache__",
+      "bytes": 1245
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\_core\\tests\\examples\\limited_api\\__pycache__",
+      "bytes": 793
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\_pyinstaller\\__pycache__",
+      "bytes": 1106
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\_pyinstaller\\tests\\__pycache__",
+      "bytes": 5116
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\_typing\\__pycache__",
+      "bytes": 49922
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\numpy\\_utils\\__pycache__",
+      "bytes": 33297
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\packaging\\__pycache__",
+      "bytes": 439282
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\packaging\\licenses\\__pycache__",
+      "bytes": 55823
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\__pycache__",
+      "bytes": 101369
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\api\\__pycache__",
+      "bytes": 3149
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\api\\executors\\__pycache__",
+      "bytes": 386
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\api\\extensions\\__pycache__",
+      "bytes": 778
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\api\\indexers\\__pycache__",
+      "bytes": 512
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\api\\interchange\\__pycache__",
+      "bytes": 459
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\api\\types\\__pycache__",
+      "bytes": 598
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\api\\typing\\__pycache__",
+      "bytes": 4879
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\arrays\\__pycache__",
+      "bytes": 679
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\compat\\__pycache__",
+      "bytes": 26162
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\compat\\numpy\\__pycache__",
+      "bytes": 12941
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\core\\__pycache__",
+      "bytes": 2095916
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\core\\arrays\\__pycache__",
+      "bytes": 918720
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\core\\arrays\\arrow\\__pycache__",
+      "bytes": 242500
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\core\\arrays\\sparse\\__pycache__",
+      "bytes": 139515
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\core\\array_algos\\__pycache__",
+      "bytes": 59663
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\core\\computation\\__pycache__",
+      "bytes": 161770
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\core\\dtypes\\__pycache__",
+      "bytes": 316066
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\core\\groupby\\__pycache__",
+      "bytes": 430758
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\core\\indexers\\__pycache__",
+      "bytes": 38435
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\core\\indexes\\__pycache__",
+      "bytes": 927072
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\core\\interchange\\__pycache__",
+      "bytes": 76201
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\core\\internals\\__pycache__",
+      "bytes": 253936
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\core\\methods\\__pycache__",
+      "bytes": 46980
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\core\\ops\\__pycache__",
+      "bytes": 47795
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\core\\reshape\\__pycache__",
+      "bytes": 325100
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\core\\sparse\\__pycache__",
+      "bytes": 536
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\core\\strings\\__pycache__",
+      "bytes": 186945
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\core\\tools\\__pycache__",
+      "bytes": 81906
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\core\\util\\__pycache__",
+      "bytes": 18702
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\core\\window\\__pycache__",
+      "bytes": 226685
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\core\\_numba\\__pycache__",
+      "bytes": 39154
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\core\\_numba\\kernels\\__pycache__",
+      "bytes": 25218
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\errors\\__pycache__",
+      "bytes": 40655
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\io\\__pycache__",
+      "bytes": 759829
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\io\\clipboard\\__pycache__",
+      "bytes": 29963
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\io\\excel\\__pycache__",
+      "bytes": 161883
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\io\\formats\\__pycache__",
+      "bytes": 559359
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\io\\json\\__pycache__",
+      "bytes": 106822
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\io\\parsers\\__pycache__",
+      "bytes": 276690
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\io\\sas\\__pycache__",
+      "bytes": 88345
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\plotting\\__pycache__",
+      "bytes": 111425
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\plotting\\_matplotlib\\__pycache__",
+      "bytes": 264943
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\__pycache__",
+      "bytes": 442427
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\api\\__pycache__",
+      "bytes": 21400
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\apply\\__pycache__",
+      "bytes": 247487
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\arithmetic\\__pycache__",
+      "bytes": 549822
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\arrays\\__pycache__",
+      "bytes": 204447
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\arrays\\arrow\\__pycache__",
+      "bytes": 336492
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\arrays\\boolean\\__pycache__",
+      "bytes": 60006
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\arrays\\categorical\\__pycache__",
+      "bytes": 263658
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\arrays\\datetimes\\__pycache__",
+      "bytes": 22570
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\arrays\\floating\\__pycache__",
+      "bytes": 68848
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\arrays\\integer\\__pycache__",
+      "bytes": 81853
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\arrays\\interval\\__pycache__",
+      "bytes": 37404
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\arrays\\masked\\__pycache__",
+      "bytes": 54894
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\arrays\\numpy_\\__pycache__",
+      "bytes": 23500
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\arrays\\period\\__pycache__",
+      "bytes": 30747
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\arrays\\sparse\\__pycache__",
+      "bytes": 369997
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\arrays\\string_\\__pycache__",
+      "bytes": 65186
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\arrays\\timedeltas\\__pycache__",
+      "bytes": 20431
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\base\\__pycache__",
+      "bytes": 89695
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\computation\\__pycache__",
+      "bytes": 131727
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\config\\__pycache__",
+      "bytes": 46685
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\construction\\__pycache__",
+      "bytes": 1285
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\copy_view\\__pycache__",
+      "bytes": 303559
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\copy_view\\index\\__pycache__",
+      "bytes": 32509
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\dtypes\\__pycache__",
+      "bytes": 327761
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\dtypes\\cast\\__pycache__",
+      "bytes": 75725
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\extension\\__pycache__",
+      "bytes": 195011
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\extension\\array_with_attr\\__pycache__",
+      "bytes": 7455
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\extension\\base\\__pycache__",
+      "bytes": 260250
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\extension\\date\\__pycache__",
+      "bytes": 11841
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\extension\\decimal\\__pycache__",
+      "bytes": 45393
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\extension\\json\\__pycache__",
+      "bytes": 42516
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\extension\\list\\__pycache__",
+      "bytes": 9399
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\extension\\uuid\\__pycache__",
+      "bytes": 8709
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\frame\\__pycache__",
+      "bytes": 1050411
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\frame\\constructors\\__pycache__",
+      "bytes": 53806
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\frame\\indexing\\__pycache__",
+      "bytes": 378724
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\frame\\methods\\__pycache__",
+      "bytes": 1618439
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\generic\\__pycache__",
+      "bytes": 141186
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\groupby\\__pycache__",
+      "bytes": 854385
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\groupby\\aggregate\\__pycache__",
+      "bytes": 204455
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\groupby\\methods\\__pycache__",
+      "bytes": 206874
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\groupby\\transform\\__pycache__",
+      "bytes": 113535
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\indexes\\__pycache__",
+      "bytes": 351574
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\indexes\\base_class\\__pycache__",
+      "bytes": 52584
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\indexes\\categorical\\__pycache__",
+      "bytes": 105610
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\indexes\\datetimelike_\\__pycache__",
+      "bytes": 45523
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\indexes\\datetimes\\__pycache__",
+      "bytes": 413216
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\indexes\\datetimes\\methods\\__pycache__",
+      "bytes": 191792
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\indexes\\interval\\__pycache__",
+      "bytes": 207925
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\indexes\\multi\\__pycache__",
+      "bytes": 454257
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\indexes\\numeric\\__pycache__",
+      "bytes": 118965
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\indexes\\object\\__pycache__",
+      "bytes": 12825
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\indexes\\period\\__pycache__",
+      "bytes": 193433
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\indexes\\period\\methods\\__pycache__",
+      "bytes": 50719
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\indexes\\ranges\\__pycache__",
+      "bytes": 126563
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\indexes\\string\\__pycache__",
+      "bytes": 13985
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\indexes\\timedeltas\\__pycache__",
+      "bytes": 113056
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\indexes\\timedeltas\\methods\\__pycache__",
+      "bytes": 32379
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\indexing\\__pycache__",
+      "bytes": 714633
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\indexing\\interval\\__pycache__",
+      "bytes": 27980
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\indexing\\multiindex\\__pycache__",
+      "bytes": 226503
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\interchange\\__pycache__",
+      "bytes": 55883
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\internals\\__pycache__",
+      "bytes": 104070
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\io\\__pycache__",
+      "bytes": 796017
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\io\\excel\\__pycache__",
+      "bytes": 259238
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\io\\formats\\__pycache__",
+      "bytes": 422507
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\io\\formats\\style\\__pycache__",
+      "bytes": 294011
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\io\\json\\__pycache__",
+      "bytes": 361282
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\io\\parser\\__pycache__",
+      "bytes": 587641
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\io\\parser\\common\\__pycache__",
+      "bytes": 152250
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\io\\parser\\dtypes\\__pycache__",
+      "bytes": 94620
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\io\\parser\\usecols\\__pycache__",
+      "bytes": 28739
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\io\\pytables\\__pycache__",
+      "bytes": 460399
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\io\\sas\\__pycache__",
+      "bytes": 74253
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\io\\xml\\__pycache__",
+      "bytes": 126800
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\libs\\__pycache__",
+      "bytes": 108847
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\plotting\\__pycache__",
+      "bytes": 470546
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\plotting\\frame\\__pycache__",
+      "bytes": 321577
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\reductions\\__pycache__",
+      "bytes": 135737
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\resample\\__pycache__",
+      "bytes": 359484
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\reshape\\__pycache__",
+      "bytes": 408685
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\reshape\\concat\\__pycache__",
+      "bytes": 288903
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\reshape\\merge\\__pycache__",
+      "bytes": 410338
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\scalar\\__pycache__",
+      "bytes": 47112
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\scalar\\interval\\__pycache__",
+      "bytes": 28987
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\scalar\\period\\__pycache__",
+      "bytes": 166096
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\scalar\\timedelta\\__pycache__",
+      "bytes": 218352
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\scalar\\timedelta\\methods\\__pycache__",
+      "bytes": 22195
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\scalar\\timestamp\\__pycache__",
+      "bytes": 206576
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\scalar\\timestamp\\methods\\__pycache__",
+      "bytes": 81577
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\series\\__pycache__",
+      "bytes": 424822
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\series\\accessors\\__pycache__",
+      "bytes": 98917
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\series\\indexing\\__pycache__",
+      "bytes": 270722
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\series\\methods\\__pycache__",
+      "bytes": 802927
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\strings\\__pycache__",
+      "bytes": 322285
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\tools\\__pycache__",
+      "bytes": 357103
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\tseries\\__pycache__",
+      "bytes": 191
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\tseries\\frequencies\\__pycache__",
+      "bytes": 36221
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\tseries\\holiday\\__pycache__",
+      "bytes": 33738
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\tseries\\offsets\\__pycache__",
+      "bytes": 389298
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\tslibs\\__pycache__",
+      "bytes": 172234
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\util\\__pycache__",
+      "bytes": 276415
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\window\\__pycache__",
+      "bytes": 558530
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tests\\window\\moments\\__pycache__",
+      "bytes": 30136
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\tseries\\__pycache__",
+      "bytes": 68839
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\util\\__pycache__",
+      "bytes": 63517
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\util\\version\\__pycache__",
+      "bytes": 18467
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\_config\\__pycache__",
+      "bytes": 45490
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\_libs\\__pycache__",
+      "bytes": 576
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\_libs\\tslibs\\__pycache__",
+      "bytes": 1989
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\_libs\\window\\__pycache__",
+      "bytes": 190
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pandas\\_testing\\__pycache__",
+      "bytes": 104716
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\PIL\\__pycache__",
+      "bytes": 1411131
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\__pycache__",
+      "bytes": 346431
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\api\\__pycache__",
+      "bytes": 181
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\colors\\__pycache__",
+      "bytes": 1307
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\data\\__pycache__",
+      "bytes": 14673
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\express\\__pycache__",
+      "bytes": 211965
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\express\\colors\\__pycache__",
+      "bytes": 1307
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\express\\data\\__pycache__",
+      "bytes": 447
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\express\\trendline_functions\\__pycache__",
+      "bytes": 7469
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\figure_factory\\__pycache__",
+      "bytes": 131508
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objects\\__pycache__",
+      "bytes": 8281
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\__pycache__",
+      "bytes": 4792289
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\bar\\__pycache__",
+      "bytes": 113547
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\bar\\hoverlabel\\__pycache__",
+      "bytes": 12431
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\bar\\legendgrouptitle\\__pycache__",
+      "bytes": 11831
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\bar\\marker\\__pycache__",
+      "bytes": 96088
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\bar\\marker\\colorbar\\__pycache__",
+      "bytes": 26329
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\bar\\marker\\colorbar\\title\\__pycache__",
+      "bytes": 11864
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\bar\\selected\\__pycache__",
+      "bytes": 8402
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\bar\\unselected\\__pycache__",
+      "bytes": 8836
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\barpolar\\__pycache__",
+      "bytes": 46626
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\barpolar\\hoverlabel\\__pycache__",
+      "bytes": 12466
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\barpolar\\legendgrouptitle\\__pycache__",
+      "bytes": 11867
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\barpolar\\marker\\__pycache__",
+      "bytes": 96283
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\barpolar\\marker\\colorbar\\__pycache__",
+      "bytes": 26436
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\barpolar\\marker\\colorbar\\title\\__pycache__",
+      "bytes": 11899
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\barpolar\\selected\\__pycache__",
+      "bytes": 8467
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\barpolar\\unselected\\__pycache__",
+      "bytes": 8901
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\box\\__pycache__",
+      "bytes": 40339
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\box\\hoverlabel\\__pycache__",
+      "bytes": 12431
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\box\\legendgrouptitle\\__pycache__",
+      "bytes": 11831
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\box\\marker\\__pycache__",
+      "bytes": 7687
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\box\\selected\\__pycache__",
+      "bytes": 5425
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\box\\unselected\\__pycache__",
+      "bytes": 5850
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\candlestick\\__pycache__",
+      "bytes": 29032
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\candlestick\\decreasing\\__pycache__",
+      "bytes": 4804
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\candlestick\\hoverlabel\\__pycache__",
+      "bytes": 12487
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\candlestick\\increasing\\__pycache__",
+      "bytes": 4804
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\candlestick\\legendgrouptitle\\__pycache__",
+      "bytes": 11888
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\carpet\\__pycache__",
+      "bytes": 139391
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\carpet\\aaxis\\__pycache__",
+      "bytes": 25822
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\carpet\\aaxis\\title\\__pycache__",
+      "bytes": 11808
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\carpet\\baxis\\__pycache__",
+      "bytes": 25822
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\carpet\\baxis\\title\\__pycache__",
+      "bytes": 11808
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\carpet\\legendgrouptitle\\__pycache__",
+      "bytes": 11852
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\choropleth\\__pycache__",
+      "bytes": 87822
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\choropleth\\colorbar\\__pycache__",
+      "bytes": 26329
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\choropleth\\colorbar\\title\\__pycache__",
+      "bytes": 11864
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\choropleth\\hoverlabel\\__pycache__",
+      "bytes": 12480
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\choropleth\\legendgrouptitle\\__pycache__",
+      "bytes": 11881
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\choropleth\\marker\\__pycache__",
+      "bytes": 5583
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\choropleth\\selected\\__pycache__",
+      "bytes": 3500
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\choropleth\\unselected\\__pycache__",
+      "bytes": 3650
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\choroplethmap\\__pycache__",
+      "bytes": 88039
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\choroplethmap\\colorbar\\__pycache__",
+      "bytes": 26393
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\choroplethmap\\colorbar\\title\\__pycache__",
+      "bytes": 11885
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\choroplethmap\\hoverlabel\\__pycache__",
+      "bytes": 12502
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\choroplethmap\\legendgrouptitle\\__pycache__",
+      "bytes": 11902
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\choroplethmap\\marker\\__pycache__",
+      "bytes": 5604
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\choroplethmap\\selected\\__pycache__",
+      "bytes": 3522
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\choroplethmap\\unselected\\__pycache__",
+      "bytes": 3672
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\cone\\__pycache__",
+      "bytes": 90121
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\cone\\colorbar\\__pycache__",
+      "bytes": 26202
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\cone\\colorbar\\title\\__pycache__",
+      "bytes": 11821
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\cone\\hoverlabel\\__pycache__",
+      "bytes": 12438
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\cone\\legendgrouptitle\\__pycache__",
+      "bytes": 11838
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\contour\\__pycache__",
+      "bytes": 110837
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\contour\\colorbar\\__pycache__",
+      "bytes": 26266
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\contour\\colorbar\\title\\__pycache__",
+      "bytes": 11842
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\contour\\contours\\__pycache__",
+      "bytes": 12046
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\contour\\hoverlabel\\__pycache__",
+      "bytes": 12459
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\contour\\legendgrouptitle\\__pycache__",
+      "bytes": 11860
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\contourcarpet\\__pycache__",
+      "bytes": 89400
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\contourcarpet\\colorbar\\__pycache__",
+      "bytes": 26393
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\contourcarpet\\colorbar\\title\\__pycache__",
+      "bytes": 11885
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\contourcarpet\\contours\\__pycache__",
+      "bytes": 12089
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\contourcarpet\\legendgrouptitle\\__pycache__",
+      "bytes": 11902
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\densitymap\\__pycache__",
+      "bytes": 77140
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\densitymap\\colorbar\\__pycache__",
+      "bytes": 26329
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\densitymap\\colorbar\\title\\__pycache__",
+      "bytes": 11864
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\densitymap\\hoverlabel\\__pycache__",
+      "bytes": 12480
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\densitymap\\legendgrouptitle\\__pycache__",
+      "bytes": 11881
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\funnel\\__pycache__",
+      "bytes": 78815
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\funnel\\connector\\__pycache__",
+      "bytes": 5949
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\funnel\\hoverlabel\\__pycache__",
+      "bytes": 12452
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\funnel\\legendgrouptitle\\__pycache__",
+      "bytes": 11852
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\funnel\\marker\\__pycache__",
+      "bytes": 83493
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\funnel\\marker\\colorbar\\__pycache__",
+      "bytes": 26393
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\funnel\\marker\\colorbar\\title\\__pycache__",
+      "bytes": 11885
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\funnelarea\\__pycache__",
+      "bytes": 54577
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\funnelarea\\hoverlabel\\__pycache__",
+      "bytes": 12480
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\funnelarea\\legendgrouptitle\\__pycache__",
+      "bytes": 11881
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\funnelarea\\marker\\__pycache__",
+      "bytes": 17831
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\funnelarea\\title\\__pycache__",
+      "bytes": 12441
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\heatmap\\__pycache__",
+      "bytes": 88388
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\heatmap\\colorbar\\__pycache__",
+      "bytes": 26266
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\heatmap\\colorbar\\title\\__pycache__",
+      "bytes": 11842
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\heatmap\\hoverlabel\\__pycache__",
+      "bytes": 12459
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\heatmap\\legendgrouptitle\\__pycache__",
+      "bytes": 11860
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\histogram\\__pycache__",
+      "bytes": 138738
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\histogram\\hoverlabel\\__pycache__",
+      "bytes": 12473
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\histogram\\legendgrouptitle\\__pycache__",
+      "bytes": 11874
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\histogram\\marker\\__pycache__",
+      "bytes": 96321
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\histogram\\marker\\colorbar\\__pycache__",
+      "bytes": 26457
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\histogram\\marker\\colorbar\\title\\__pycache__",
+      "bytes": 11906
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\histogram\\selected\\__pycache__",
+      "bytes": 8480
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\histogram\\unselected\\__pycache__",
+      "bytes": 8915
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\histogram2d\\__pycache__",
+      "bytes": 107948
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\histogram2d\\colorbar\\__pycache__",
+      "bytes": 26351
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\histogram2d\\colorbar\\title\\__pycache__",
+      "bytes": 11871
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\histogram2d\\hoverlabel\\__pycache__",
+      "bytes": 12487
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\histogram2d\\legendgrouptitle\\__pycache__",
+      "bytes": 11888
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\histogram2dcontour\\__pycache__",
+      "bytes": 130682
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\histogram2dcontour\\colorbar\\__pycache__",
+      "bytes": 26499
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\histogram2dcontour\\colorbar\\title\\__pycache__",
+      "bytes": 11920
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\histogram2dcontour\\contours\\__pycache__",
+      "bytes": 12124
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\histogram2dcontour\\hoverlabel\\__pycache__",
+      "bytes": 12537
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\histogram2dcontour\\legendgrouptitle\\__pycache__",
+      "bytes": 11937
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\icicle\\__pycache__",
+      "bytes": 98085
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\icicle\\hoverlabel\\__pycache__",
+      "bytes": 12452
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\icicle\\legendgrouptitle\\__pycache__",
+      "bytes": 11852
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\icicle\\marker\\__pycache__",
+      "bytes": 80463
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\icicle\\marker\\colorbar\\__pycache__",
+      "bytes": 26393
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\icicle\\marker\\colorbar\\title\\__pycache__",
+      "bytes": 11885
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\icicle\\pathbar\\__pycache__",
+      "bytes": 12533
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\image\\__pycache__",
+      "bytes": 14452
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\image\\hoverlabel\\__pycache__",
+      "bytes": 12445
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\image\\legendgrouptitle\\__pycache__",
+      "bytes": 11845
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\indicator\\__pycache__",
+      "bytes": 42445
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\indicator\\delta\\__pycache__",
+      "bytes": 20593
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\indicator\\gauge\\__pycache__",
+      "bytes": 61439
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\indicator\\gauge\\axis\\__pycache__",
+      "bytes": 21359
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\indicator\\gauge\\bar\\__pycache__",
+      "bytes": 4829
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\indicator\\gauge\\step\\__pycache__",
+      "bytes": 4836
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\indicator\\gauge\\threshold\\__pycache__",
+      "bytes": 4784
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\indicator\\legendgrouptitle\\__pycache__",
+      "bytes": 11874
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\indicator\\number\\__pycache__",
+      "bytes": 11807
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\indicator\\title\\__pycache__",
+      "bytes": 11798
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\isosurface\\__pycache__",
+      "bytes": 117861
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\isosurface\\caps\\__pycache__",
+      "bytes": 15020
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\isosurface\\colorbar\\__pycache__",
+      "bytes": 26329
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\isosurface\\colorbar\\title\\__pycache__",
+      "bytes": 11864
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\isosurface\\hoverlabel\\__pycache__",
+      "bytes": 12480
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\isosurface\\legendgrouptitle\\__pycache__",
+      "bytes": 11881
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\isosurface\\slices\\__pycache__",
+      "bytes": 16621
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\__pycache__",
+      "bytes": 766531
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\annotation\\__pycache__",
+      "bytes": 18661
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\annotation\\hoverlabel\\__pycache__",
+      "bytes": 11975
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\coloraxis\\__pycache__",
+      "bytes": 63200
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\coloraxis\\colorbar\\__pycache__",
+      "bytes": 26463
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\coloraxis\\colorbar\\title\\__pycache__",
+      "bytes": 11908
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\geo\\__pycache__",
+      "bytes": 42984
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\geo\\projection\\__pycache__",
+      "bytes": 5191
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\grid\\__pycache__",
+      "bytes": 5306
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\hoverlabel\\__pycache__",
+      "bytes": 23505
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\legend\\__pycache__",
+      "bytes": 29041
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\legend\\title\\__pycache__",
+      "bytes": 11881
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\map\\__pycache__",
+      "bytes": 41461
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\map\\layer\\__pycache__",
+      "bytes": 20452
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\map\\layer\\symbol\\__pycache__",
+      "bytes": 7837
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\newselection\\__pycache__",
+      "bytes": 6246
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\newshape\\__pycache__",
+      "bytes": 28339
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\newshape\\label\\__pycache__",
+      "bytes": 11839
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\newshape\\legendgrouptitle\\__pycache__",
+      "bytes": 11918
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\polar\\__pycache__",
+      "bytes": 150810
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\polar\\angularaxis\\__pycache__",
+      "bytes": 21398
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\polar\\radialaxis\\__pycache__",
+      "bytes": 32337
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\polar\\radialaxis\\title\\__pycache__",
+      "bytes": 11888
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\scene\\__pycache__",
+      "bytes": 294317
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\scene\\annotation\\__pycache__",
+      "bytes": 18752
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\scene\\annotation\\hoverlabel\\__pycache__",
+      "bytes": 12017
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\scene\\camera\\__pycache__",
+      "bytes": 15670
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\scene\\xaxis\\__pycache__",
+      "bytes": 32200
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\scene\\xaxis\\title\\__pycache__",
+      "bytes": 11853
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\scene\\yaxis\\__pycache__",
+      "bytes": 32200
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\scene\\yaxis\\title\\__pycache__",
+      "bytes": 11853
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\scene\\zaxis\\__pycache__",
+      "bytes": 32200
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\scene\\zaxis\\title\\__pycache__",
+      "bytes": 11853
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\selection\\__pycache__",
+      "bytes": 5951
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\shape\\__pycache__",
+      "bytes": 27899
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\shape\\label\\__pycache__",
+      "bytes": 11814
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\shape\\legendgrouptitle\\__pycache__",
+      "bytes": 11897
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\slider\\__pycache__",
+      "bytes": 41729
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\slider\\currentvalue\\__pycache__",
+      "bytes": 11886
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\smith\\__pycache__",
+      "bytes": 69388
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\smith\\imaginaryaxis\\__pycache__",
+      "bytes": 11960
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\smith\\realaxis\\__pycache__",
+      "bytes": 11925
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\template\\__pycache__",
+      "bytes": 49804
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\template\\data\\__pycache__",
+      "bytes": 15936
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\ternary\\__pycache__",
+      "bytes": 169933
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\ternary\\aaxis\\__pycache__",
+      "bytes": 25180
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\ternary\\aaxis\\title\\__pycache__",
+      "bytes": 11867
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\ternary\\baxis\\__pycache__",
+      "bytes": 25180
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\ternary\\baxis\\title\\__pycache__",
+      "bytes": 11867
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\ternary\\caxis\\__pycache__",
+      "bytes": 25180
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\ternary\\caxis\\title\\__pycache__",
+      "bytes": 11867
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\title\\__pycache__",
+      "bytes": 21014
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\title\\subtitle\\__pycache__",
+      "bytes": 11827
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\updatemenu\\__pycache__",
+      "bytes": 30535
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\xaxis\\__pycache__",
+      "bytes": 101309
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\xaxis\\rangeselector\\__pycache__",
+      "bytes": 23720
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\xaxis\\rangeslider\\__pycache__",
+      "bytes": 5234
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\xaxis\\title\\__pycache__",
+      "bytes": 11810
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\yaxis\\__pycache__",
+      "bytes": 73763
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\layout\\yaxis\\title\\__pycache__",
+      "bytes": 11810
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\mesh3d\\__pycache__",
+      "bytes": 95171
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\mesh3d\\colorbar\\__pycache__",
+      "bytes": 26245
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\mesh3d\\colorbar\\title\\__pycache__",
+      "bytes": 11835
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\mesh3d\\hoverlabel\\__pycache__",
+      "bytes": 12452
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\mesh3d\\legendgrouptitle\\__pycache__",
+      "bytes": 11852
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\ohlc\\__pycache__",
+      "bytes": 27028
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\ohlc\\decreasing\\__pycache__",
+      "bytes": 5942
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\ohlc\\hoverlabel\\__pycache__",
+      "bytes": 12438
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\ohlc\\increasing\\__pycache__",
+      "bytes": 5942
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\ohlc\\legendgrouptitle\\__pycache__",
+      "bytes": 11838
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\parcats\\__pycache__",
+      "bytes": 73673
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\parcats\\legendgrouptitle\\__pycache__",
+      "bytes": 11860
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\parcats\\line\\__pycache__",
+      "bytes": 63113
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\parcats\\line\\colorbar\\__pycache__",
+      "bytes": 26372
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\parcats\\line\\colorbar\\title\\__pycache__",
+      "bytes": 11878
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\parcoords\\__pycache__",
+      "bytes": 85983
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\parcoords\\legendgrouptitle\\__pycache__",
+      "bytes": 11874
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\parcoords\\line\\__pycache__",
+      "bytes": 63163
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\parcoords\\line\\colorbar\\__pycache__",
+      "bytes": 26415
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\parcoords\\line\\colorbar\\title\\__pycache__",
+      "bytes": 11892
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\parcoords\\unselected\\__pycache__",
+      "bytes": 5354
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\pie\\__pycache__",
+      "bytes": 66374
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\pie\\hoverlabel\\__pycache__",
+      "bytes": 12431
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\pie\\legendgrouptitle\\__pycache__",
+      "bytes": 11831
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\pie\\marker\\__pycache__",
+      "bytes": 17604
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\pie\\title\\__pycache__",
+      "bytes": 12389
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\quiver\\__pycache__",
+      "bytes": 57944
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\quiver\\hoverlabel\\__pycache__",
+      "bytes": 12452
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\quiver\\legendgrouptitle\\__pycache__",
+      "bytes": 11852
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\quiver\\marker\\__pycache__",
+      "bytes": 67465
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\quiver\\marker\\colorbar\\__pycache__",
+      "bytes": 26393
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\quiver\\marker\\colorbar\\title\\__pycache__",
+      "bytes": 11885
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\quiver\\selected\\__pycache__",
+      "bytes": 8858
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\quiver\\selected\\marker\\__pycache__",
+      "bytes": 3467
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\quiver\\unselected\\__pycache__",
+      "bytes": 9037
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\quiver\\unselected\\marker\\__pycache__",
+      "bytes": 3618
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\sankey\\__pycache__",
+      "bytes": 78939
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\sankey\\hoverlabel\\__pycache__",
+      "bytes": 12452
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\sankey\\legendgrouptitle\\__pycache__",
+      "bytes": 11852
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\sankey\\link\\__pycache__",
+      "bytes": 27438
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\sankey\\link\\hoverlabel\\__pycache__",
+      "bytes": 12487
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\sankey\\node\\__pycache__",
+      "bytes": 14965
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\sankey\\node\\hoverlabel\\__pycache__",
+      "bytes": 12487
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatter\\__pycache__",
+      "bytes": 135804
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatter\\hoverlabel\\__pycache__",
+      "bytes": 12459
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatter\\legendgrouptitle\\__pycache__",
+      "bytes": 11860
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatter\\marker\\__pycache__",
+      "bytes": 89693
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatter\\marker\\colorbar\\__pycache__",
+      "bytes": 26415
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatter\\marker\\colorbar\\title\\__pycache__",
+      "bytes": 11892
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatter\\selected\\__pycache__",
+      "bytes": 9128
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatter\\unselected\\__pycache__",
+      "bytes": 9701
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatter3d\\__pycache__",
+      "bytes": 122796
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatter3d\\hoverlabel\\__pycache__",
+      "bytes": 12473
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatter3d\\legendgrouptitle\\__pycache__",
+      "bytes": 11874
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatter3d\\line\\__pycache__",
+      "bytes": 63163
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatter3d\\line\\colorbar\\__pycache__",
+      "bytes": 26415
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatter3d\\line\\colorbar\\title\\__pycache__",
+      "bytes": 11892
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatter3d\\marker\\__pycache__",
+      "bytes": 83509
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatter3d\\marker\\colorbar\\__pycache__",
+      "bytes": 26457
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatter3d\\marker\\colorbar\\title\\__pycache__",
+      "bytes": 11906
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatter3d\\projection\\__pycache__",
+      "bytes": 13813
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattercarpet\\__pycache__",
+      "bytes": 82906
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattercarpet\\hoverlabel\\__pycache__",
+      "bytes": 12502
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattercarpet\\legendgrouptitle\\__pycache__",
+      "bytes": 11902
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattercarpet\\marker\\__pycache__",
+      "bytes": 89923
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattercarpet\\marker\\colorbar\\__pycache__",
+      "bytes": 26541
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattercarpet\\marker\\colorbar\\title\\__pycache__",
+      "bytes": 11934
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattercarpet\\selected\\__pycache__",
+      "bytes": 9208
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattercarpet\\unselected\\__pycache__",
+      "bytes": 9781
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattergeo\\__pycache__",
+      "bytes": 78503
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattergeo\\hoverlabel\\__pycache__",
+      "bytes": 12480
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattergeo\\legendgrouptitle\\__pycache__",
+      "bytes": 11881
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattergeo\\marker\\__pycache__",
+      "bytes": 89807
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattergeo\\marker\\colorbar\\__pycache__",
+      "bytes": 26478
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattergeo\\marker\\colorbar\\title\\__pycache__",
+      "bytes": 11913
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattergeo\\selected\\__pycache__",
+      "bytes": 9167
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattergeo\\unselected\\__pycache__",
+      "bytes": 9741
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattergl\\__pycache__",
+      "bytes": 100798
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattergl\\hoverlabel\\__pycache__",
+      "bytes": 12473
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattergl\\legendgrouptitle\\__pycache__",
+      "bytes": 11874
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattergl\\marker\\__pycache__",
+      "bytes": 83589
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattergl\\marker\\colorbar\\__pycache__",
+      "bytes": 26457
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattergl\\marker\\colorbar\\title\\__pycache__",
+      "bytes": 11906
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattergl\\selected\\__pycache__",
+      "bytes": 9154
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattergl\\unselected\\__pycache__",
+      "bytes": 9728
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattermap\\__pycache__",
+      "bytes": 69763
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattermap\\hoverlabel\\__pycache__",
+      "bytes": 12480
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattermap\\legendgrouptitle\\__pycache__",
+      "bytes": 11881
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattermap\\marker\\__pycache__",
+      "bytes": 63238
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattermap\\marker\\colorbar\\__pycache__",
+      "bytes": 26478
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattermap\\marker\\colorbar\\title\\__pycache__",
+      "bytes": 11913
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattermap\\selected\\__pycache__",
+      "bytes": 5474
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattermap\\unselected\\__pycache__",
+      "bytes": 5899
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatterpolar\\__pycache__",
+      "bytes": 82829
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatterpolar\\hoverlabel\\__pycache__",
+      "bytes": 12494
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatterpolar\\legendgrouptitle\\__pycache__",
+      "bytes": 11895
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatterpolar\\marker\\__pycache__",
+      "bytes": 89883
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatterpolar\\marker\\colorbar\\__pycache__",
+      "bytes": 26520
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatterpolar\\marker\\colorbar\\title\\__pycache__",
+      "bytes": 11927
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatterpolar\\selected\\__pycache__",
+      "bytes": 9194
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatterpolar\\unselected\\__pycache__",
+      "bytes": 9768
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatterpolargl\\__pycache__",
+      "bytes": 70718
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatterpolargl\\hoverlabel\\__pycache__",
+      "bytes": 12509
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatterpolargl\\legendgrouptitle\\__pycache__",
+      "bytes": 11909
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatterpolargl\\marker\\__pycache__",
+      "bytes": 83750
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatterpolargl\\marker\\colorbar\\__pycache__",
+      "bytes": 26562
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatterpolargl\\marker\\colorbar\\title\\__pycache__",
+      "bytes": 11941
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatterpolargl\\selected\\__pycache__",
+      "bytes": 9221
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatterpolargl\\unselected\\__pycache__",
+      "bytes": 9794
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattersmith\\__pycache__",
+      "bytes": 82829
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattersmith\\hoverlabel\\__pycache__",
+      "bytes": 12494
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattersmith\\legendgrouptitle\\__pycache__",
+      "bytes": 11895
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattersmith\\marker\\__pycache__",
+      "bytes": 89883
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattersmith\\marker\\colorbar\\__pycache__",
+      "bytes": 26520
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattersmith\\marker\\colorbar\\title\\__pycache__",
+      "bytes": 11927
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattersmith\\selected\\__pycache__",
+      "bytes": 9194
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scattersmith\\unselected\\__pycache__",
+      "bytes": 9768
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatterternary\\__pycache__",
+      "bytes": 82984
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatterternary\\hoverlabel\\__pycache__",
+      "bytes": 12509
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatterternary\\legendgrouptitle\\__pycache__",
+      "bytes": 11909
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatterternary\\marker\\__pycache__",
+      "bytes": 89961
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatterternary\\marker\\colorbar\\__pycache__",
+      "bytes": 26562
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatterternary\\marker\\colorbar\\title\\__pycache__",
+      "bytes": 11941
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatterternary\\selected\\__pycache__",
+      "bytes": 9221
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\scatterternary\\unselected\\__pycache__",
+      "bytes": 9794
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\splom\\__pycache__",
+      "bytes": 67897
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\splom\\dimension\\__pycache__",
+      "bytes": 4930
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\splom\\hoverlabel\\__pycache__",
+      "bytes": 12445
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\splom\\legendgrouptitle\\__pycache__",
+      "bytes": 11845
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\splom\\marker\\__pycache__",
+      "bytes": 83460
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\splom\\marker\\colorbar\\__pycache__",
+      "bytes": 26372
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\splom\\marker\\colorbar\\title\\__pycache__",
+      "bytes": 11878
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\splom\\selected\\__pycache__",
+      "bytes": 5439
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\splom\\unselected\\__pycache__",
+      "bytes": 5864
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\streamtube\\__pycache__",
+      "bytes": 94975
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\streamtube\\colorbar\\__pycache__",
+      "bytes": 26329
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\streamtube\\colorbar\\title\\__pycache__",
+      "bytes": 11864
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\streamtube\\hoverlabel\\__pycache__",
+      "bytes": 12480
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\streamtube\\legendgrouptitle\\__pycache__",
+      "bytes": 11881
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\sunburst\\__pycache__",
+      "bytes": 85597
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\sunburst\\hoverlabel\\__pycache__",
+      "bytes": 12466
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\sunburst\\legendgrouptitle\\__pycache__",
+      "bytes": 11867
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\sunburst\\marker\\__pycache__",
+      "bytes": 80537
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\sunburst\\marker\\colorbar\\__pycache__",
+      "bytes": 26436
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\sunburst\\marker\\colorbar\\title\\__pycache__",
+      "bytes": 11899
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\surface\\__pycache__",
+      "bytes": 93385
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\surface\\colorbar\\__pycache__",
+      "bytes": 26266
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\surface\\colorbar\\title\\__pycache__",
+      "bytes": 11842
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\surface\\contours\\__pycache__",
+      "bytes": 36744
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\surface\\contours\\x\\__pycache__",
+      "bytes": 6636
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\surface\\contours\\y\\__pycache__",
+      "bytes": 6636
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\surface\\contours\\z\\__pycache__",
+      "bytes": 6636
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\surface\\hoverlabel\\__pycache__",
+      "bytes": 12459
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\surface\\legendgrouptitle\\__pycache__",
+      "bytes": 11860
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\table\\__pycache__",
+      "bytes": 42272
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\table\\cells\\__pycache__",
+      "bytes": 20263
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\table\\header\\__pycache__",
+      "bytes": 20288
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\table\\hoverlabel\\__pycache__",
+      "bytes": 12445
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\table\\legendgrouptitle\\__pycache__",
+      "bytes": 11845
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\treemap\\__pycache__",
+      "bytes": 100268
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\treemap\\hoverlabel\\__pycache__",
+      "bytes": 12459
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\treemap\\legendgrouptitle\\__pycache__",
+      "bytes": 11860
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\treemap\\marker\\__pycache__",
+      "bytes": 85331
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\treemap\\marker\\colorbar\\__pycache__",
+      "bytes": 26415
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\treemap\\marker\\colorbar\\title\\__pycache__",
+      "bytes": 11892
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\treemap\\pathbar\\__pycache__",
+      "bytes": 12540
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\violin\\__pycache__",
+      "bytes": 52239
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\violin\\box\\__pycache__",
+      "bytes": 4693
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\violin\\hoverlabel\\__pycache__",
+      "bytes": 12452
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\violin\\legendgrouptitle\\__pycache__",
+      "bytes": 11852
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\violin\\marker\\__pycache__",
+      "bytes": 7711
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\violin\\selected\\__pycache__",
+      "bytes": 5446
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\violin\\unselected\\__pycache__",
+      "bytes": 5871
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\volume\\__pycache__",
+      "bytes": 117109
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\volume\\caps\\__pycache__",
+      "bytes": 14926
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\volume\\colorbar\\__pycache__",
+      "bytes": 26245
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\volume\\colorbar\\title\\__pycache__",
+      "bytes": 11835
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\volume\\hoverlabel\\__pycache__",
+      "bytes": 12452
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\volume\\legendgrouptitle\\__pycache__",
+      "bytes": 11852
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\volume\\slices\\__pycache__",
+      "bytes": 16536
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\waterfall\\__pycache__",
+      "bytes": 65633
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\waterfall\\connector\\__pycache__",
+      "bytes": 5970
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\waterfall\\decreasing\\__pycache__",
+      "bytes": 5135
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\waterfall\\decreasing\\marker\\__pycache__",
+      "bytes": 4822
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\waterfall\\hoverlabel\\__pycache__",
+      "bytes": 12473
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\waterfall\\increasing\\__pycache__",
+      "bytes": 5135
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\waterfall\\increasing\\marker\\__pycache__",
+      "bytes": 4822
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\waterfall\\legendgrouptitle\\__pycache__",
+      "bytes": 11874
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\waterfall\\totals\\__pycache__",
+      "bytes": 5158
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\graph_objs\\waterfall\\totals\\marker\\__pycache__",
+      "bytes": 4927
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\io\\__pycache__",
+      "bytes": 139680
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\matplotlylib\\__pycache__",
+      "bytes": 65262
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\matplotlylib\\mplexporter\\__pycache__",
+      "bytes": 34244
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\matplotlylib\\mplexporter\\renderers\\__pycache__",
+      "bytes": 30751
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\matplotlylib\\mplexporter\\tests\\__pycache__",
+      "bytes": 12835
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\matplotlylib\\tests\\__pycache__",
+      "bytes": 23950
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\plotly\\offline\\__pycache__",
+      "bytes": 27972
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pyparsing\\__pycache__",
+      "bytes": 495573
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pyparsing\\ai\\__pycache__",
+      "bytes": 183
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pyparsing\\ai\\show_best_practices\\__pycache__",
+      "bytes": 497
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pyparsing\\diagram\\__pycache__",
+      "bytes": 29960
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\pyparsing\\tools\\__pycache__",
+      "bytes": 8723
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\__pycache__",
+      "bytes": 38952
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\cluster\\__pycache__",
+      "bytes": 1126
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\cluster\\hierarchy\\__pycache__",
+      "bytes": 153315
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\cluster\\hierarchy\\tests\\__pycache__",
+      "bytes": 90246
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\cluster\\vq\\__pycache__",
+      "bytes": 33318
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\cluster\\vq\\tests\\__pycache__",
+      "bytes": 30421
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\constants\\__pycache__",
+      "bytes": 231926
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\constants\\tests\\__pycache__",
+      "bytes": 11283
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\datasets\\__pycache__",
+      "bytes": 16917
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\datasets\\tests\\__pycache__",
+      "bytes": 6445
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\differentiate\\__pycache__",
+      "bytes": 48687
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\differentiate\\tests\\__pycache__",
+      "bytes": 51290
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\fft\\__pycache__",
+      "bytes": 136463
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\fft\\tests\\__pycache__",
+      "bytes": 107566
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\fft\\_duccfft\\__pycache__",
+      "bytes": 23593
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\fft\\_duccfft\\tests\\__pycache__",
+      "bytes": 90486
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\fftpack\\__pycache__",
+      "bytes": 60145
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\fftpack\\tests\\__pycache__",
+      "bytes": 130461
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\integrate\\__pycache__",
+      "bytes": 497664
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\integrate\\tests\\__pycache__",
+      "bytes": 332296
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\integrate\\_ivp\\__pycache__",
+      "bytes": 164752
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\integrate\\_ivp\\tests\\__pycache__",
+      "bytes": 73212
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\integrate\\_rules\\__pycache__",
+      "bytes": 37589
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\interpolate\\__pycache__",
+      "bytes": 727006
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\interpolate\\tests\\__pycache__",
+      "bytes": 855502
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\io\\__pycache__",
+      "bytes": 162801
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\io\\arff\\__pycache__",
+      "bytes": 33598
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\io\\arff\\tests\\__pycache__",
+      "bytes": 21254
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\io\\matlab\\__pycache__",
+      "bytes": 116359
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\io\\matlab\\tests\\__pycache__",
+      "bytes": 102033
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\io\\tests\\__pycache__",
+      "bytes": 173481
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\io\\_fast_matrix_market\\__pycache__",
+      "bytes": 20595
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\io\\_harwell_boeing\\__pycache__",
+      "bytes": 39807
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\io\\_harwell_boeing\\tests\\__pycache__",
+      "bytes": 11141
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\linalg\\__pycache__",
+      "bytes": 541735
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\linalg\\tests\\__pycache__",
+      "bytes": 1124398
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\misc\\__pycache__",
+      "bytes": 1093
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\ndimage\\__pycache__",
+      "bytes": 332722
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\ndimage\\tests\\__pycache__",
+      "bytes": 528678
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\odr\\__pycache__",
+      "bytes": 72808
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\odr\\tests\\__pycache__",
+      "bytes": 32373
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\optimize\\__pycache__",
+      "bytes": 1427527
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\optimize\\cython_optimize\\__pycache__",
+      "bytes": 5102
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\optimize\\tests\\__pycache__",
+      "bytes": 1457143
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\optimize\\_highspy\\__pycache__",
+      "bytes": 11671
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\optimize\\_lsq\\__pycache__",
+      "bytes": 131654
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\optimize\\_shgo_lib\\__pycache__",
+      "bytes": 67067
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\optimize\\_trlib\\__pycache__",
+      "bytes": 776
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\optimize\\_trustregion_constr\\__pycache__",
+      "bytes": 109248
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\optimize\\_trustregion_constr\\tests\\__pycache__",
+      "bytes": 58028
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\signal\\__pycache__",
+      "bytes": 1094008
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\signal\\tests\\__pycache__",
+      "bytes": 1196615
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\signal\\windows\\__pycache__",
+      "bytes": 99884
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\sparse\\__pycache__",
+      "bytes": 614862
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\sparse\\csgraph\\__pycache__",
+      "bytes": 31188
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\sparse\\csgraph\\tests\\__pycache__",
+      "bytes": 106382
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\sparse\\linalg\\__pycache__",
+      "bytes": 221629
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\sparse\\linalg\\tests\\__pycache__",
+      "bytes": 221675
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\sparse\\linalg\\_dsolve\\__pycache__",
+      "bytes": 44131
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\sparse\\linalg\\_dsolve\\tests\\__pycache__",
+      "bytes": 60047
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\sparse\\linalg\\_eigen\\__pycache__",
+      "bytes": 33879
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\sparse\\linalg\\_eigen\\arpack\\__pycache__",
+      "bytes": 70854
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\sparse\\linalg\\_eigen\\arpack\\tests\\__pycache__",
+      "bytes": 34587
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\sparse\\linalg\\_eigen\\lobpcg\\__pycache__",
+      "bytes": 39698
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\sparse\\linalg\\_eigen\\lobpcg\\tests\\__pycache__",
+      "bytes": 41873
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\sparse\\linalg\\_eigen\\tests\\__pycache__",
+      "bytes": 53515
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\sparse\\linalg\\_isolve\\__pycache__",
+      "bytes": 118008
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\sparse\\linalg\\_isolve\\tests\\__pycache__",
+      "bytes": 99748
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\sparse\\tests\\__pycache__",
+      "bytes": 771360
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\spatial\\__pycache__",
+      "bytes": 179995
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\spatial\\tests\\__pycache__",
+      "bytes": 367037
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\spatial\\transform\\__pycache__",
+      "bytes": 269885
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\spatial\\transform\\tests\\__pycache__",
+      "bytes": 316649
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\special\\__pycache__",
+      "bytes": 624970
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\special\\tests\\__pycache__",
+      "bytes": 1100746
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\special\\tests\\data\\__pycache__",
+      "bytes": 195
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\special\\_precompute\\__pycache__",
+      "bytes": 80729
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\stats\\__pycache__",
+      "bytes": 3363319
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\stats\\tests\\__pycache__",
+      "bytes": 3170107
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\stats\\tests\\data\\__pycache__",
+      "bytes": 19138
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\stats\\tests\\test_generation\\__pycache__",
+      "bytes": 46939
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\stats\\_levy_stable\\__pycache__",
+      "bytes": 50840
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\stats\\_rcont\\__pycache__",
+      "bytes": 290
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\stats\\_unuran\\__pycache__",
+      "bytes": 190
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\_external\\__pycache__",
+      "bytes": 352
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\_external\\array_api_compat\\__pycache__",
+      "bytes": 4456
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\_external\\array_api_compat\\common\\__pycache__",
+      "bytes": 77092
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\_external\\array_api_compat\\cupy\\__pycache__",
+      "bytes": 27069
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\_external\\array_api_compat\\dask\\__pycache__",
+      "bytes": 208
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\_external\\array_api_compat\\dask\\array\\__pycache__",
+      "bytes": 30436
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\_external\\array_api_compat\\numpy\\__pycache__",
+      "bytes": 28663
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\_external\\array_api_compat\\torch\\__pycache__",
+      "bytes": 59157
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\_external\\array_api_extra\\__pycache__",
+      "bytes": 58185
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\_external\\array_api_extra\\_lib\\__pycache__",
+      "bytes": 76590
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\_external\\array_api_extra\\_lib\\_utils\\__pycache__",
+      "bytes": 24588
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\_external\\cobyqa\\__pycache__",
+      "bytes": 218025
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\_external\\cobyqa\\subsolvers\\__pycache__",
+      "bytes": 61209
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\_external\\cobyqa\\utils\\__pycache__",
+      "bytes": 7404
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\_external\\packaging_version\\__pycache__",
+      "bytes": 23346
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\_external\\pyprima\\__pycache__",
+      "bytes": 7858
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\_external\\pyprima\\cobyla\\__pycache__",
+      "bytes": 89486
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\_external\\pyprima\\common\\__pycache__",
+      "bytes": 97889
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\_lib\\__pycache__",
+      "bytes": 239767
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\_lib\\tests\\__pycache__",
+      "bytes": 128555
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\scipy\\_lib\\_uarray\\__pycache__",
+      "bytes": 28629
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\shap\\__pycache__",
+      "bytes": 94137
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\shap\\actions\\__pycache__",
+      "bytes": 5553
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\shap\\benchmark\\__pycache__",
+      "bytes": 146994
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\shap\\cutils\\__pycache__",
+      "bytes": 182
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\shap\\explainers\\__pycache__",
+      "bytes": 385886
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\shap\\explainers\\other\\__pycache__",
+      "bytes": 32537
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\shap\\explainers\\_deep\\__pycache__",
+      "bytes": 76245
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\shap\\maskers\\__pycache__",
+      "bytes": 68007
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\shap\\models\\__pycache__",
+      "bytes": 51107
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\shap\\plots\\__pycache__",
+      "bytes": 384960
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\shap\\plots\\colors\\__pycache__",
+      "bytes": 12959
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\shap\\utils\\__pycache__",
+      "bytes": 86415
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\slicer\\__pycache__",
+      "bytes": 65684
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\tqdm\\__pycache__",
+      "bytes": 162860
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\tqdm\\contrib\\__pycache__",
+      "bytes": 51093
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\tzdata\\__pycache__",
+      "bytes": 238
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\tzdata\\zoneinfo\\__pycache__",
+      "bytes": 186
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\tzdata\\zoneinfo\\Africa\\__pycache__",
+      "bytes": 193
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\tzdata\\zoneinfo\\America\\__pycache__",
+      "bytes": 194
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\tzdata\\zoneinfo\\America\\Argentina\\__pycache__",
+      "bytes": 204
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\tzdata\\zoneinfo\\America\\Indiana\\__pycache__",
+      "bytes": 202
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\tzdata\\zoneinfo\\America\\Kentucky\\__pycache__",
+      "bytes": 203
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\tzdata\\zoneinfo\\America\\North_Dakota\\__pycache__",
+      "bytes": 207
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\tzdata\\zoneinfo\\Antarctica\\__pycache__",
+      "bytes": 197
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\tzdata\\zoneinfo\\Arctic\\__pycache__",
+      "bytes": 193
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\tzdata\\zoneinfo\\Asia\\__pycache__",
+      "bytes": 191
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\tzdata\\zoneinfo\\Atlantic\\__pycache__",
+      "bytes": 195
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\tzdata\\zoneinfo\\Australia\\__pycache__",
+      "bytes": 196
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\tzdata\\zoneinfo\\Brazil\\__pycache__",
+      "bytes": 193
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\tzdata\\zoneinfo\\Canada\\__pycache__",
+      "bytes": 193
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\tzdata\\zoneinfo\\Chile\\__pycache__",
+      "bytes": 192
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\tzdata\\zoneinfo\\Etc\\__pycache__",
+      "bytes": 190
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\tzdata\\zoneinfo\\Europe\\__pycache__",
+      "bytes": 193
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\tzdata\\zoneinfo\\Indian\\__pycache__",
+      "bytes": 193
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\tzdata\\zoneinfo\\Mexico\\__pycache__",
+      "bytes": 193
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\tzdata\\zoneinfo\\Pacific\\__pycache__",
+      "bytes": 194
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\tzdata\\zoneinfo\\US\\__pycache__",
+      "bytes": 189
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\xgboost\\__pycache__",
+      "bytes": 467384
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\xgboost\\dask\\__pycache__",
+      "bytes": 107072
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\xgboost\\spark\\__pycache__",
+      "bytes": 134195
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\xgboost\\testing\\__pycache__",
+      "bytes": 344169
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\_plotly_utils\\__pycache__",
+      "bytes": 213860
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.model_deps\\_plotly_utils\\colors\\__pycache__",
+      "bytes": 75914
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\__pycache__",
+      "bytes": 42073
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\cv2\\__pycache__",
+      "bytes": 13316
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\cv2\\data\\__pycache__",
+      "bytes": 382
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\cv2\\mat_wrapper\\__pycache__",
+      "bytes": 2000
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\cv2\\misc\\__pycache__",
+      "bytes": 616
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\cv2\\typing\\__pycache__",
+      "bytes": 4669
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\cv2\\utils\\__pycache__",
+      "bytes": 631
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\fitz\\__pycache__",
+      "bytes": 1210
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\flatbuffers\\__pycache__",
+      "bytes": 133259
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\google\\protobuf\\__pycache__",
+      "bytes": 713363
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\google\\protobuf\\compiler\\__pycache__",
+      "bytes": 3532
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\google\\protobuf\\internal\\__pycache__",
+      "bytes": 313115
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\google\\protobuf\\pyext\\__pycache__",
+      "bytes": 1898
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\google\\protobuf\\testdata\\__pycache__",
+      "bytes": 195
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\google\\protobuf\\util\\__pycache__",
+      "bytes": 191
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\__pycache__",
+      "bytes": 104915
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\__pycache__",
+      "bytes": 876722
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\approximation\\__pycache__",
+      "bytes": 158575
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\approximation\\tests\\__pycache__",
+      "bytes": 143538
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\assortativity\\__pycache__",
+      "bytes": 33801
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\assortativity\\tests\\__pycache__",
+      "bytes": 50143
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\bipartite\\__pycache__",
+      "bytes": 163902
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\bipartite\\tests\\__pycache__",
+      "bytes": 171852
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\centrality\\__pycache__",
+      "bytes": 201309
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\centrality\\tests\\__pycache__",
+      "bytes": 245938
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\coloring\\__pycache__",
+      "bytes": 37528
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\coloring\\tests\\__pycache__",
+      "bytes": 28369
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\community\\__pycache__",
+      "bytes": 168672
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\community\\tests\\__pycache__",
+      "bytes": 143594
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\components\\__pycache__",
+      "bytes": 44022
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\components\\tests\\__pycache__",
+      "bytes": 48976
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\connectivity\\__pycache__",
+      "bytes": 165115
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\connectivity\\tests\\__pycache__",
+      "bytes": 145771
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\flow\\__pycache__",
+      "bytes": 160632
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\flow\\tests\\__pycache__",
+      "bytes": 93926
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\isomorphism\\__pycache__",
+      "bytes": 214383
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\isomorphism\\tests\\__pycache__",
+      "bytes": 279380
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\link_analysis\\__pycache__",
+      "bytes": 31397
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\link_analysis\\tests\\__pycache__",
+      "bytes": 20539
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\minors\\__pycache__",
+      "bytes": 27015
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\minors\\tests\\__pycache__",
+      "bytes": 28239
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\operators\\__pycache__",
+      "bytes": 52297
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\operators\\tests\\__pycache__",
+      "bytes": 82385
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\shortest_paths\\__pycache__",
+      "bytes": 146657
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\shortest_paths\\tests\\__pycache__",
+      "bytes": 140866
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\tests\\__pycache__",
+      "bytes": 902659
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\traversal\\__pycache__",
+      "bytes": 53221
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\traversal\\tests\\__pycache__",
+      "bytes": 47056
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\tree\\__pycache__",
+      "bytes": 119706
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\algorithms\\tree\\tests\\__pycache__",
+      "bytes": 107959
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\classes\\__pycache__",
+      "bytes": 371275
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\classes\\tests\\__pycache__",
+      "bytes": 448394
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\drawing\\__pycache__",
+      "bytes": 233601
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\drawing\\tests\\__pycache__",
+      "bytes": 180509
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\generators\\__pycache__",
+      "bytes": 484934
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\generators\\tests\\__pycache__",
+      "bytes": 327705
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\linalg\\__pycache__",
+      "bytes": 89233
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\linalg\\tests\\__pycache__",
+      "bytes": 85743
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\readwrite\\__pycache__",
+      "bytes": 244543
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\readwrite\\json_graph\\__pycache__",
+      "bytes": 27587
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\readwrite\\json_graph\\tests\\__pycache__",
+      "bytes": 20784
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\readwrite\\tests\\__pycache__",
+      "bytes": 316601
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\tests\\__pycache__",
+      "bytes": 153098
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\utils\\__pycache__",
+      "bytes": 207233
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\networkx\\utils\\tests\\__pycache__",
+      "bytes": 121565
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\__pycache__",
+      "bytes": 93084
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\char\\__pycache__",
+      "bytes": 1264
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\core\\__pycache__",
+      "bytes": 15014
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\ctypeslib\\__pycache__",
+      "bytes": 22006
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\doc\\__pycache__",
+      "bytes": 5614
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\f2py\\__pycache__",
+      "bytes": 521511
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\f2py\\tests\\__pycache__",
+      "bytes": 322024
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\f2py\\_backends\\__pycache__",
+      "bytes": 16733
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\fft\\__pycache__",
+      "bytes": 76013
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\fft\\tests\\__pycache__",
+      "bytes": 57307
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\lib\\__pycache__",
+      "bytes": 915862
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\lib\\tests\\__pycache__",
+      "bytes": 1277174
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\linalg\\__pycache__",
+      "bytes": 120862
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\linalg\\tests\\__pycache__",
+      "bytes": 164733
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\ma\\__pycache__",
+      "bytes": 417836
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\ma\\tests\\__pycache__",
+      "bytes": 623175
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\matrixlib\\__pycache__",
+      "bytes": 32243
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\matrixlib\\tests\\__pycache__",
+      "bytes": 83483
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\polynomial\\__pycache__",
+      "bytes": 440312
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\polynomial\\tests\\__pycache__",
+      "bytes": 308716
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\random\\__pycache__",
+      "bytes": 10287
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\random\\tests\\__pycache__",
+      "bytes": 570488
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\random\\tests\\data\\__pycache__",
+      "bytes": 194
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\random\\_examples\\cffi\\__pycache__",
+      "bytes": 4022
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\random\\_examples\\numba\\__pycache__",
+      "bytes": 6528
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\rec\\__pycache__",
+      "bytes": 273
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\strings\\__pycache__",
+      "bytes": 277
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\testing\\__pycache__",
+      "bytes": 11685
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\testing\\tests\\__pycache__",
+      "bytes": 128991
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\testing\\_private\\__pycache__",
+      "bytes": 119631
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\tests\\__pycache__",
+      "bytes": 73729
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\typing\\__pycache__",
+      "bytes": 16228
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\typing\\tests\\__pycache__",
+      "bytes": 17677
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\typing\\tests\\data\\pass\\__pycache__",
+      "bytes": 214273
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\_core\\__pycache__",
+      "bytes": 972209
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\_core\\tests\\__pycache__",
+      "bytes": 4080286
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\_core\\tests\\examples\\cython\\__pycache__",
+      "bytes": 1245
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\_core\\tests\\examples\\limited_api\\__pycache__",
+      "bytes": 793
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\_pyinstaller\\__pycache__",
+      "bytes": 1106
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\_pyinstaller\\tests\\__pycache__",
+      "bytes": 5116
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\_typing\\__pycache__",
+      "bytes": 49922
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\numpy\\_utils\\__pycache__",
+      "bytes": 33297
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\onnxruntime\\__pycache__",
+      "bytes": 20897
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\onnxruntime\\backend\\__pycache__",
+      "bytes": 13802
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\onnxruntime\\capi\\__pycache__",
+      "bytes": 107125
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\onnxruntime\\datasets\\__pycache__",
+      "bytes": 932
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\onnxruntime\\quantization\\__pycache__",
+      "bytes": 572181
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\onnxruntime\\quantization\\CalTableFlatBuffers\\__pycache__",
+      "bytes": 9184
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\onnxruntime\\quantization\\execution_providers\\qnn\\__pycache__",
+      "bytes": 67602
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\onnxruntime\\quantization\\fusions\\__pycache__",
+      "bytes": 34837
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\onnxruntime\\quantization\\neural_compressor\\__pycache__",
+      "bytes": 106692
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\onnxruntime\\quantization\\operators\\__pycache__",
+      "bytes": 105592
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\onnxruntime\\tools\\__pycache__",
+      "bytes": 307717
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\onnxruntime\\tools\\mobile_helpers\\__pycache__",
+      "bytes": 31839
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\onnxruntime\\tools\\ort_format_model\\__pycache__",
+      "bytes": 46555
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\onnxruntime\\tools\\ort_format_model\\ort_flatbuffers_py\\__pycache__",
+      "bytes": 224
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\onnxruntime\\tools\\ort_format_model\\ort_flatbuffers_py\\fbs\\__pycache__",
+      "bytes": 301652
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\onnxruntime\\tools\\qdq_helpers\\__pycache__",
+      "bytes": 1870
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\onnxruntime\\tools\\qnn\\__pycache__",
+      "bytes": 34438
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\onnxruntime\\transformers\\__pycache__",
+      "bytes": 1340916
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\onnxruntime\\transformers\\models\\bart\\__pycache__",
+      "bytes": 6107
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\onnxruntime\\transformers\\models\\bert\\__pycache__",
+      "bytes": 12875
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\onnxruntime\\transformers\\models\\gpt2\\__pycache__",
+      "bytes": 132043
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\onnxruntime\\transformers\\models\\llama\\__pycache__",
+      "bytes": 155903
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\onnxruntime\\transformers\\models\\longformer\\__pycache__",
+      "bytes": 55869
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\onnxruntime\\transformers\\models\\phi2\\__pycache__",
+      "bytes": 43687
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\onnxruntime\\transformers\\models\\sam2\\__pycache__",
+      "bytes": 117459
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\onnxruntime\\transformers\\models\\stable_diffusion\\__pycache__",
+      "bytes": 339342
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\onnxruntime\\transformers\\models\\t5\\__pycache__",
+      "bytes": 60162
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\onnxruntime\\transformers\\models\\whisper\\__pycache__",
+      "bytes": 191004
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\packaging\\__pycache__",
+      "bytes": 439282
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\packaging\\licenses\\__pycache__",
+      "bytes": 55823
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\PIL\\__pycache__",
+      "bytes": 1411131
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\psutil\\__pycache__",
+      "bytes": 384003
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\pyclipper\\__pycache__",
+      "bytes": 1171
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\pymupdf\\__pycache__",
+      "bytes": 5207033
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\pymupdf\\layout\\__pycache__",
+      "bytes": 212202
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\pymupdf\\layout\\onnx\\__pycache__",
+      "bytes": 408403
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\pymupdf\\layout\\presidio\\__pycache__",
+      "bytes": 34349
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\pymupdf4llm\\__pycache__",
+      "bytes": 36585
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\pymupdf4llm\\helpers\\__pycache__",
+      "bytes": 208163
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\pymupdf4llm\\helpers\\chunking\\__pycache__",
+      "bytes": 124486
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\pymupdf4llm\\helpers\\table_html\\__pycache__",
+      "bytes": 7377
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\pymupdf4llm\\llama\\__pycache__",
+      "bytes": 4551
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\pymupdf4llm\\ocr\\__pycache__",
+      "bytes": 52833
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\rapidocr_onnxruntime\\__pycache__",
+      "bytes": 26214
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\rapidocr_onnxruntime\\ch_ppocr_v2_cls\\__pycache__",
+      "bytes": 6999
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\rapidocr_onnxruntime\\ch_ppocr_v3_det\\__pycache__",
+      "bytes": 27622
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\rapidocr_onnxruntime\\ch_ppocr_v3_rec\\__pycache__",
+      "bytes": 9571
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\shapely\\__pycache__",
+      "bytes": 367720
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\shapely\\algorithms\\__pycache__",
+      "bytes": 7079
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\shapely\\geometry\\__pycache__",
+      "bytes": 105236
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\shapely\\tests\\__pycache__",
+      "bytes": 540295
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\shapely\\tests\\geometry\\__pycache__",
+      "bytes": 129072
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\shapely\\tests\\legacy\\__pycache__",
+      "bytes": 231051
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\shapely\\vectorized\\__pycache__",
+      "bytes": 3711
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\tabulate\\__pycache__",
+      "bytes": 101531
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\yaml\\__pycache__",
+      "bytes": 258331
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.ocr_deps\\_yaml\\__pycache__",
+      "bytes": 871
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.pdf_deps\\pypdf\\__pycache__",
+      "bytes": 693085
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.pdf_deps\\pypdf\\actions\\__pycache__",
+      "bytes": 9340
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.pdf_deps\\pypdf\\annotations\\__pycache__",
+      "bytes": 22580
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.pdf_deps\\pypdf\\generic\\__pycache__",
+      "bytes": 324596
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.pdf_deps\\pypdf\\_codecs\\__pycache__",
+      "bytes": 997409
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.pdf_deps\\pypdf\\_crypt_providers\\__pycache__",
+      "bytes": 20777
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.pdf_deps\\pypdf\\_text_extraction\\__pycache__",
+      "bytes": 33314
+    },
+    {
+      "path": "D:\\Projects\\Ngan\\.pdf_deps\\pypdf\\_text_extraction\\_layout_mode\\__pycache__",
+      "bytes": 43420
+    }
+  ],
+  "total_bytes": 3063188975,
+  "note": "Generated feature tables, Python bytecode, empty venv, old backups and wheel; raw data, normalized clean prices, models and credentials preserved."
+}

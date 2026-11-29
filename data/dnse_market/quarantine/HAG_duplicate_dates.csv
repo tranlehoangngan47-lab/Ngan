@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,8.08,8.4,8.0,8.4,6508100,2022-12-27,HAG,HOSE,DNSE,True
+1672106400,8.36,8.59,8.25,8.59,17934400,2022-12-27,HAG,HOSE,DNSE,True

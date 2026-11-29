@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,7.09,7.18,6.82,6.91,485200,2022-12-27,TIG,,DNSE,True
+1672106400,6.91,7.27,6.82,7.27,927200,2022-12-27,TIG,,DNSE,True

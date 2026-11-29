@@ -1,0 +1,2 @@
+model,split,rows,accuracy,balanced_accuracy,roc_auc
+hgb_t2_next_open,test,250812,0.5321117011945202,0.5375348855983196,0.5519845363456443

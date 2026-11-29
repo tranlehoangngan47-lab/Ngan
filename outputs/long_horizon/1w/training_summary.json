@@ -1,0 +1,28 @@
+{
+  "selected_model": "xgb_regularized",
+  "horizon_sessions": 5,
+  "horizon_label": "1w",
+  "train_rows": 528007,
+  "validation_rows": 185220,
+  "test_rows": 274893,
+  "predicted_symbols": 870,
+  "train_last_target": "2022-12-30",
+  "validation_first_feature": "2023-01-03",
+  "validation_last_target": "2024-01-08",
+  "test_first_feature": "2025-01-02",
+  "test_last_feature": "2026-06-23",
+  "test_last_target": "2026-06-30",
+  "label": "Direction of closing-price change after H market sessions; flat excluded",
+  "limitations": [
+    "Overlapping long-horizon targets; rows are not independent",
+    "Price adjustment unverified; not a total-return forecast",
+    "Current-universe survivorship bias",
+    "Estimated future dates exclude weekends but not unknown holidays",
+    "No long-horizon profit claim; short-horizon simulations do not apply"
+  ],
+  "threshold": 0.52,
+  "accuracy_goal": 0.85,
+  "goal_achieved": false,
+  "selection": "model and threshold chosen only by validation balanced accuracy",
+  "test_status": "Previously examined historical period; exploratory comparison, prospective evaluation required"
+}

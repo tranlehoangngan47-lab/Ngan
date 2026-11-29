@@ -1,0 +1,27 @@
+{
+  "source": "Yahoo Finance Adj Close 30 symbols",
+  "rows": 46957,
+  "metrics": [
+    {
+      "horizon": "1w",
+      "train_rows": 3049,
+      "test_rows": 1342,
+      "accuracy": 0.5648286140089419,
+      "balanced_accuracy": 0.5219110567302085,
+      "auc": 0.5234765406122426,
+      "train_up_rate": 0.5644473597900951,
+      "test_up_rate": 0.5849478390461997
+    },
+    {
+      "horizon": "1m",
+      "train_rows": 2616,
+      "test_rows": 1425,
+      "accuracy": 0.623859649122807,
+      "balanced_accuracy": 0.4963076034973929,
+      "auc": 0.5097712990383578,
+      "train_up_rate": 0.6513761467889908,
+      "test_up_rate": 0.7003508771929825
+    }
+  ],
+  "deployment_changed": false
+}

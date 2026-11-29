@@ -1,0 +1,10 @@
+{
+  "issuer": "FPT",
+  "periods": 3,
+  "price_rows": 219,
+  "rows_with_financial_snapshot": 144,
+  "accounting_identities_passed": 12,
+  "no_future_join_check": "passed",
+  "training_eligible_snapshots": 0,
+  "mode": "Research preparation with issuer-listed dates; original vintages not certified; deployment unchanged"
+}

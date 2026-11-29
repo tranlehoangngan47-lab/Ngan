@@ -1,0 +1,5 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,1.7,1.7,1.7,1.7,2400,2022-12-27,VE9,UPCoM,DNSE,True
+1672106400,1.7,1.8,1.7,1.8,5100,2022-12-27,VE9,UPCoM,DNSE,True
+1680825600,1.7,1.7,1.7,1.7,21400,2023-04-07,VE9,UPCoM,DNSE,True
+1680832800,1.7,1.7,1.7,1.7,100,2023-04-07,VE9,UPCoM,DNSE,True

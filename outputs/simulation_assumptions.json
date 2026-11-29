@@ -1,0 +1,15 @@
+{
+  "execution": "Next-session open to same-session close; daily equal weight; cash on no signals",
+  "threshold": 0.55,
+  "round_trip_costs": [
+    0.001,
+    0.003,
+    0.005
+  ],
+  "limitations": [
+    "Theoretical only; T+ settlement, price limits, order queues and actual liquidity execution not modeled",
+    "Historical survivorship bias and adjustment uncertainty remain",
+    "No overnight position or leverage",
+    "Not an executable Vietnamese cash-equity strategy"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "issuer": "FPT",
+  "dated_pdf_disclosures": 64,
+  "financial_disclosures": 25,
+  "earliest_listing_date": "2026-01-14",
+  "latest_listing_date": "2026-10-28",
+  "date_policy": "Use no earlier than day after issuer-listed update; do not assume original vintages certified",
+  "training_changed": false
+}

@@ -1,0 +1,14 @@
+{
+  "symbols": [
+    "FPT",
+    "MBB",
+    "HPG"
+  ],
+  "dates": 100,
+  "expected_symbol_days": 300,
+  "available_symbol_days": 300,
+  "coverage_fraction": 1.0,
+  "first_date": "2026-07-01",
+  "last_date": "2026-11-20",
+  "policy": "Missing daily snapshots stay missing; no zeros or carrying daily flow across dates. This pilot is not full-market training coverage."
+}

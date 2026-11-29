@@ -1,0 +1,12 @@
+dnse-sdk-openapi==2.4.1
+msgpack
+websocket-client
+requests
+pandas
+numpy
+scikit-learn
+joblib
+streamlit
+plotly
+xgboost==3.4.1
+shap==0.54.1

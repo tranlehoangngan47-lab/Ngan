@@ -1,0 +1,76 @@
+{
+  "issuers": [
+    "FPT",
+    "HPG"
+  ],
+  "snapshots": 6,
+  "HPG_snapshots_added": 3,
+  "price_rows": 438,
+  "rows_with_snapshot": 286,
+  "HPG_accounting_checks": [
+    {
+      "document": "HPG_22a4061c9816d111.pdf",
+      "check": "assets",
+      "difference_vnd": 0
+    },
+    {
+      "document": "HPG_22a4061c9816d111.pdf",
+      "check": "capital",
+      "difference_vnd": 0
+    },
+    {
+      "document": "HPG_22a4061c9816d111.pdf",
+      "check": "balance",
+      "difference_vnd": 0
+    },
+    {
+      "document": "HPG_22a4061c9816d111.pdf",
+      "check": "liabilities",
+      "difference_vnd": 0
+    },
+    {
+      "document": "HPG_1f5c4b14f867d268.pdf",
+      "check": "assets",
+      "difference_vnd": 0
+    },
+    {
+      "document": "HPG_1f5c4b14f867d268.pdf",
+      "check": "capital",
+      "difference_vnd": 0
+    },
+    {
+      "document": "HPG_1f5c4b14f867d268.pdf",
+      "check": "balance",
+      "difference_vnd": 0
+    },
+    {
+      "document": "HPG_1f5c4b14f867d268.pdf",
+      "check": "liabilities",
+      "difference_vnd": 0
+    },
+    {
+      "document": "HPG_bdc4be63d66bd766.pdf",
+      "check": "assets",
+      "difference_vnd": 0
+    },
+    {
+      "document": "HPG_bdc4be63d66bd766.pdf",
+      "check": "capital",
+      "difference_vnd": 0
+    },
+    {
+      "document": "HPG_bdc4be63d66bd766.pdf",
+      "check": "balance",
+      "difference_vnd": 0
+    },
+    {
+      "document": "HPG_bdc4be63d66bd766.pdf",
+      "check": "liabilities",
+      "difference_vnd": 0
+    }
+  ],
+  "issues": [],
+  "training_eligible_snapshots": 0,
+  "no_future_backfill": "passed",
+  "deployment_changed": false
+}

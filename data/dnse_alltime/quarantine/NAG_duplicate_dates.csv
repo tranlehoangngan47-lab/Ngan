@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,12.42,12.42,12.11,12.2,226800,2022-12-27,NAG,,DNSE,True
+1672106400,12.2,12.34,12.11,12.11,379800,2022-12-27,NAG,,DNSE,True

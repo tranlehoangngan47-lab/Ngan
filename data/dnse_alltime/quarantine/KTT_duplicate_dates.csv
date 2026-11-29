@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1680825600,4.7,4.7,3.9,3.9,8400,2023-04-07,KTT,,DNSE,True
+1680832800,4.7,4.7,3.9,3.9,11100,2023-04-07,KTT,,DNSE,True

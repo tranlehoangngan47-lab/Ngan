@@ -1,0 +1,36 @@
+HƯỚNG DẪN PHIÊN BẢN MỞ RỘNG HIỆN TẠI
+
+1. Mở run_dashboard.cmd. Truy cập http://127.0.0.1:8501.
+2. Giữ chọn “Dùng lịch sử mở rộng và 31 đặc trưng”.
+3. Chọn kỳ hạn T+2 (hàng về có thể bán), 1 tuần, 1 tháng, 6 tháng hoặc 1 năm.
+   T+2 giả định tín hiệu sau đóng cửa, mua mở cửa phiên kế tiếp và so sánh với
+   đóng cửa ngày hàng về. Ngày dự kiến chưa loại ngày lễ; chưa trừ phí, thuế.
+4. Dashboard luôn hiển thị dữ liệu và dự báo triển khai mới nhất.
+5. Chạy run_data_service.cmd để duy trì kết nối và cập nhật sau 18 giờ ngày thường.
+   Máy phải bật và dịch vụ phải chạy. Lỗi cập nhật sẽ được thử lại sau 15 phút.
+6. Cập nhật thủ công: python refresh_expanded.py.
+7. Huấn luyện lại toàn bộ: refresh_all_data.cmd (có thể tốn nhiều thời gian).
+
+Dự báo được lưu riêng trong outputs/expanded/forecast_archive theo kỳ hạn,
+kèm thời điểm ghi nhận thật và mã băm mô hình. Không hồi tố thời điểm phát hành.
+Bản đầu tiên lưu hôm nay chưa có kết quả tương lai để đánh giá độc lập.
+Không dùng kết quả trên dữ liệu đã huấn luyện làm Accuracy dự báo thực tế.
+Xem kết quả và giới hạn: KET_QUA_DU_LIEU_MO_RONG.txt.
+
+THÔNG TIN PHIÊN BẢN CŨ ĐỂ ĐỐI CHIẾU (không phải lệnh chạy hiện tại)
+DU AN DU BAO CO PHIEU VIET NAM
+
+1. Cau hinh DNSE_API_KEY va DNSE_API_SECRET trong .env.dnse tren may.
+2. Chay: python download_dnse_market.py
+3. Chay: python prepare_market.py
+4. Chay: python train_market.py
+5. Mo dashboard: python -m streamlit run dashboard.py
+
+Du lieu nghien cuu: 01/01/2020 den 30/06/2026.
+Danh muc la danh muc DNSE tai thoi diem tai, khong phai danh muc lich su day du.
+Cot exchange_current la san hien tai; khong dai dien san cua moi phien qua khu.
+Cac nen trung ngay bi cach ly trong data/dnse_market/quarantine.
+Gia dieu chinh chua duoc xac minh doc lap. Khong suy dien ket qua la loi nhuan dau tu.
+Mo hinh huan luyen truoc 2024, chon bang 2024, kiem tra 2025 den 30/06/2026.
+Gia khong doi duoc loai khoi nhan hai lop; du bao cuoi ky la demo lich su.
+Khong dua khoa API vao ma nguon hoac tai lieu bao cao.

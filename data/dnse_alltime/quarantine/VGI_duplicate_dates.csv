@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,18.93,19.13,18.65,18.84,245900,2022-12-27,VGI,,DNSE,True
+1672106400,18.84,19.7,18.75,19.61,494400,2022-12-27,VGI,,DNSE,True

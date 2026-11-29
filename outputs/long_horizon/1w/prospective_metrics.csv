@@ -1,0 +1,2 @@
+split,rows,first_feature,last_feature,last_target,threshold,accuracy,balanced_accuracy,roc_auc,target_85_met
+prospective_after_June_2026,63920,2026-07-01,2026-11-13,2026-11-20,0.52,0.5527377972465582,0.5434372371978174,0.5654844247956584,False

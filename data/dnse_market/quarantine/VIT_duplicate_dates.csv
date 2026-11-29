@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,13.66,13.66,13.66,13.66,24500,2022-12-27,VIT,HNX,DNSE,True
+1672106400,13.66,14.41,13.66,14.41,22000,2022-12-27,VIT,HNX,DNSE,True

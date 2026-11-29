@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,13.16,13.27,13.16,13.27,14100,2022-12-27,VSC,HOSE,DNSE,True
+1672106400,13.31,13.43,13.06,13.41,215000,2022-12-27,VSC,HOSE,DNSE,True

@@ -1,0 +1,88 @@
+{
+  "horizons": {
+    "6m": 126,
+    "12m": 252
+  },
+  "windows": {
+    "all": null,
+    "5y": 5,
+    "3y": 3
+  },
+  "test_period": "2025-01-01 to 2026-06-30",
+  "selection": "mean validation balanced accuracy across 2022-2024; final test never used for selection",
+  "deployment_changed": false,
+  "records": [
+    {
+      "horizon": "6m",
+      "window": "all",
+      "model": "hgb",
+      "mean_validation_balanced_accuracy": 0.5628857309133504,
+      "train_rows": 50000,
+      "test_rows": 190087,
+      "accuracy": 0.522039908042107,
+      "balanced_accuracy": 0.5218735797136056,
+      "auc": 0.526123522148028,
+      "folds": "[{\"year\": 2022, \"accuracy\": 0.3544559976044689, \"balanced_accuracy\": 0.5733507874016908, \"auc\": 0.6089625929388389, \"train_rows\": 50000, \"valid_rows\": 96847}, {\"year\": 2023, \"accuracy\": 0.5382364690512951, \"balanced_accuracy\": 0.516231806650955, \"auc\": 0.5339882261820006, \"train_rows\": 50000, \"valid_rows\": 92621}, {\"year\": 2024, \"accuracy\": 0.5995826834281937, \"balanced_accuracy\": 0.5990745986874052, \"auc\": 0.6375266079789238, \"train_rows\": 50000, \"valid_rows\": 96809}]"
+    },
+    {
+      "horizon": "6m",
+      "window": "all",
+      "model": "xgb",
+      "mean_validation_balanced_accuracy": 0.5677124107439503,
+      "train_rows": 50000,
+      "test_rows": 190087,
+      "accuracy": 0.4959045068836901,
+      "balanced_accuracy": 0.4960501231751442,
+      "auc": 0.4933514747618492,
+      "folds": "[{\"year\": 2022, \"accuracy\": 0.33484774954309376, \"balanced_accuracy\": 0.5731110661186868, \"auc\": 0.6314435677234099, \"train_rows\": 50000, \"valid_rows\": 96847}, {\"year\": 2023, \"accuracy\": 0.6308180650176526, \"balanced_accuracy\": 0.5560468188451411, \"auc\": 0.5946619634890865, \"train_rows\": 50000, \"valid_rows\": 92621}, {\"year\": 2024, \"accuracy\": 0.5751737958247684, \"balanced_accuracy\": 0.5739793472680231, \"auc\": 0.6117533595305207, \"train_rows\": 50000, \"valid_rows\": 96809}]"
+    },
+    {
+      "horizon": "6m",
+      "window": "5y",
+      "model": "hgb",
+      "mean_validation_balanced_accuracy": 0.5654363504907588,
+      "train_rows": 50000,
+      "test_rows": 190087,
+      "accuracy": 0.47025835538463967,
+      "balanced_accuracy": 0.4729205376162017,
+      "auc": 0.4653018931785147,
+      "folds": "[{\"year\": 2022, \"accuracy\": 0.45101035654176175, \"balanced_accuracy\": 0.5795666293661299, \"auc\": 0.6069809667205657, \"train_rows\": 50000, \"valid_rows\": 96847}, {\"year\": 2023, \"accuracy\": 0.6484382591420952, \"balanced_accuracy\": 0.6000646815854646, \"auc\": 0.6300151969119545, \"train_rows\": 50000, \"valid_rows\": 92621}, {\"year\": 2024, \"accuracy\": 0.5198277019698582, \"balanced_accuracy\": 0.5166777405206823, \"auc\": 0.6551486659406215, \"train_rows\": 50000, \"valid_rows\": 96809}]"
+    },
+    {
+      "horizon": "6m",
+      "window": "5y",
+      "model": "xgb",
+      "mean_validation_balanced_accuracy": 0.5357206443654968,
+      "train_rows": 50000,
+      "test_rows": 190087,
+      "accuracy": 0.4857460005155534,
+      "balanced_accuracy": 0.4872478443461305,
+      "auc": 0.474267394139885,
+      "folds": "[{\"year\": 2022, \"accuracy\": 0.3991450432124898, \"balanced_accuracy\": 0.559247938409434, \"auc\": 0.5800955135530821, \"train_rows\": 50000, \"valid_rows\": 96847}, {\"year\": 2023, \"accuracy\": 0.5138575485041189, \"balanced_accuracy\": 0.5462474397760546, \"auc\": 0.5810193437546396, \"train_rows\": 50000, \"valid_rows\": 92621}, {\"year\": 2024, \"accuracy\": 0.5049633815037858, \"balanced_accuracy\": 0.5016665549110019, \"auc\": 0.5630407418078703, \"train_rows\": 50000, \"valid_rows\": 96809}]"
+    },
+    {
+      "horizon": "6m",
+      "window": "3y",
+      "model": "hgb",
+      "mean_validation_balanced_accuracy": 0.535432687552028,
+      "train_rows": 50000,
+      "test_rows": 190087,
+      "accuracy": 0.5705071888135432,
+      "balanced_accuracy": 0.5688792303530905,
+      "auc": 0.6073154443094408,
+      "folds": "[{\"year\": 2022, \"accuracy\": 0.34255062108273876, \"balanced_accuracy\": 0.5479400415036195, \"auc\": 0.5214069358477866, \"train_rows\": 50000, \"valid_rows\": 96847}, {\"year\": 2023, \"accuracy\": 0.693611599961132, \"balanced_accuracy\": 0.5227848304024743, \"auc\": 0.5802278110880504, \"train_rows\": 50000, \"valid_rows\": 92621}, {\"year\": 2024, \"accuracy\": 0.5384623330475472, \"balanced_accuracy\": 0.5355731907499902, \"auc\": 0.6658496475198674, \"train_rows\": 50000, \"valid_rows\": 96809}]"
+    },
+    {
+      "horizon": "6m",
+      "window": "3y",
+      "model": "xgb",
+      "mean_validation_balanced_accuracy": 0.5209801384800151,
+      "train_rows": 50000,
+      "test_rows": 190087,
+      "accuracy": 0.5670824411979778,
+      "balanced_accuracy": 0.5653008611004781,
+      "auc": 0.6143671947453001,
+      "folds": "[{\"year\": 2022, \"accuracy\": 0.37476638409036933, \"balanced_accuracy\": 0.54415576220718, \"auc\": 0.5179166357127959, \"train_rows\": 50000, \"valid_rows\": 96847}, {\"year\": 2023, \"accuracy\": 0.618866131870742, \"balanced_accuracy\": 0.5174392636490709, \"auc\": 0.5095354600953514, \"train_rows\": 50000, \"valid_rows\": 92621}, {\"year\": 2024, \"accuracy\": 0.5046741521965933, \"balanced_accuracy\": 0.5013453895837945, \"auc\": 0.6023777825080832, \"train_rows\": 50000, \"valid_rows\": 96809}]"
+    }
+  ]
+}

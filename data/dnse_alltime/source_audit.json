@@ -1,0 +1,12 @@
+{
+  "requested_stock_symbols": 1519,
+  "stock_responses": 1519,
+  "stock_symbols_with_data": 1515,
+  "raw_stock_rows": 3514374,
+  "raw_index_rows": 15015,
+  "stock_first_date": "2012-03-19",
+  "last_date": "2026-11-20",
+  "potential_listing_gaps": 529,
+  "scope": "All daily history returned by current DNSE instruments, not guaranteed all securities ever traded or all exchange data types",
+  "excluded_data": "Foreign intraday history requires bounded time ranges and is not added as fabricated daily history; historical financial statements/news unavailable through selected endpoints"
+}

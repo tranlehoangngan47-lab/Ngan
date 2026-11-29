@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1680825600,12.45,12.69,12.38,12.69,4000,2023-04-07,PGC,HOSE,DNSE,True
+1680832800,12.45,12.45,12.3,12.3,865300,2023-04-07,PGC,HOSE,DNSE,True

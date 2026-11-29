@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1680825600,17.21,17.21,16.42,16.42,3900,2023-04-07,VTR,UPCoM,DNSE,True
+1680832800,17.21,17.21,17.21,17.21,200,2023-04-07,VTR,UPCoM,DNSE,True

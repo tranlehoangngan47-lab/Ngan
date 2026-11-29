@@ -1,0 +1,5 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,4.19,4.46,4.19,4.43,24500,2022-12-27,YEG,,DNSE,True
+1672106400,4.41,4.5,4.24,4.5,97500,2022-12-27,YEG,,DNSE,True
+1680825600,5.27,5.35,5.13,5.13,5500,2023-04-07,YEG,,DNSE,True
+1680832800,5.27,5.35,5.18,5.18,800,2023-04-07,YEG,,DNSE,True

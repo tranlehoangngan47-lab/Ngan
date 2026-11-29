@@ -1,0 +1,12 @@
+{
+  "documents": 2,
+  "pages_processed": 58,
+  "recognized_lines": 4866,
+  "lines_below_90pct_model_confidence": 3941,
+  "balance_values_extracted": 155,
+  "income_values_extracted": 92,
+  "checks_passed": 61,
+  "checks_requiring_review": 0,
+  "visually_checked_financial_facts": 7,
+  "training_changed": false
+}

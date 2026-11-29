@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,16.95,16.95,12.67,12.67,10100,2022-12-27,BTV,UPCoM,DNSE,True
+1672106400,12.67,12.67,12.67,12.67,2600,2022-12-27,BTV,UPCoM,DNSE,True

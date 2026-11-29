@@ -1,0 +1,5 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,1.5,1.5,1.5,1.5,600,2022-12-27,ICF,UPCoM,DNSE,True
+1672106400,1.5,1.6,1.5,1.6,14600,2022-12-27,ICF,UPCoM,DNSE,True
+1680825600,1.8,1.8,1.7,1.7,10200,2023-04-07,ICF,UPCoM,DNSE,True
+1680832800,1.8,1.8,1.7,1.7,5300,2023-04-07,ICF,UPCoM,DNSE,True

@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,18.55,20.35,18.55,20.35,12400,2022-12-27,VLB,UPCoM,DNSE,True
+1672106400,20.35,20.42,17.41,17.56,326500,2022-12-27,VLB,UPCoM,DNSE,True

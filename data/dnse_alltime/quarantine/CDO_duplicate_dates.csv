@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1680825600,0.9,1.0,0.8,0.8,167900,2023-04-07,CDO,,DNSE,True
+1680832800,0.9,1.0,0.9,0.9,118200,2023-04-07,CDO,,DNSE,True

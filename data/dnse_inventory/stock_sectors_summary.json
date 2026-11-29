@@ -1,0 +1,29 @@
+{
+  "source": "Vietcap IQ",
+  "source_url": "https://iq.vietcap.com.vn/api/iq-insight-service/v2/company/search-bar?language=1",
+  "classification_system": "ICB",
+  "classification_level": 2,
+  "fetched_at_utc": "2026-11-22T07:39:58.733377+00:00",
+  "inventory_symbols": 1519,
+  "mapped_symbols": 1519,
+  "unmapped_symbols": 0,
+  "sector_count": 19,
+  "missing_symbols": [],
+  "coverage_by_exchange": [
+    {
+      "exchange": "HNX",
+      "symbols": 299,
+      "mapped": 299
+    },
+    {
+      "exchange": "HOSE",
+      "symbols": 412,
+      "mapped": 412
+    },
+    {
+      "exchange": "UPCoM",
+      "symbols": 808,
+      "mapped": 808
+    }
+  ]
+}

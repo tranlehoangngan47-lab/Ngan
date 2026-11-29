@@ -1,0 +1,5 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,2.6,2.6,2.4,2.4,39700,2022-12-27,ITQ,HNX,DNSE,True
+1672106400,2.4,2.5,2.4,2.5,23200,2022-12-27,ITQ,HNX,DNSE,True
+1680825600,2.5,2.5,2.4,2.5,76500,2023-04-07,ITQ,HNX,DNSE,True
+1680832800,2.5,2.5,2.5,2.5,14100,2023-04-07,ITQ,HNX,DNSE,True

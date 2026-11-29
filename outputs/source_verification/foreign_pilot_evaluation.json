@@ -1,0 +1,37 @@
+{
+  "scope": "3-symbol exploratory pilot; overlapping labels; not full-market evidence",
+  "training_last_target": "2026-08-28",
+  "test_first_signal": "2026-09-03",
+  "test_last_target": "2026-11-20",
+  "cutoff_chosen": "Fixed 2026-09-01; no tuning using this pilot test",
+  "deployment_changed": false,
+  "results": [
+    {
+      "variant": "base_probability_only",
+      "train_rows": 117,
+      "test_rows": 158,
+      "test_dates": 54,
+      "accuracy": 0.689873417721519,
+      "balanced_accuracy": 0.5,
+      "auc": 0.5664669537539786
+    },
+    {
+      "variant": "base_plus_foreign",
+      "train_rows": 117,
+      "test_rows": 158,
+      "test_dates": 54,
+      "accuracy": 0.6265822784810127,
+      "balanced_accuracy": 0.5046807713911253,
+      "auc": 0.49709792173750234
+    },
+    {
+      "variant": "frozen_t2_model",
+      "train_rows": 0,
+      "test_rows": 158,
+      "test_dates": 54,
+      "accuracy": 0.6329113924050633,
+      "balanced_accuracy": 0.47556637333832613,
+      "auc": 0.4335330462460214
+    }
+  ]
+}

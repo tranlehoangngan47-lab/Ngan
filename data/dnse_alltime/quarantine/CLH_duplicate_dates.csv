@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,18.93,18.93,18.93,18.93,300,2022-12-27,CLH,,DNSE,True
+1672106400,18.93,18.93,18.93,18.93,100,2022-12-27,CLH,,DNSE,True

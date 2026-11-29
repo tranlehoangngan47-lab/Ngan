@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,26.04,26.11,26.01,26.04,370100,2022-12-27,BID,,DNSE,True
+1672106400,26.04,26.85,25.97,26.85,1496000,2022-12-27,BID,,DNSE,True

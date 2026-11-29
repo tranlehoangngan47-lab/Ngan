@@ -1,0 +1,57 @@
+{
+  "latest_observed_date": "2026-11-20",
+  "scope": "Financial pilot only, two issuers; not the full price-only training set",
+  "horizons": [
+    {
+      "horizon": "t2",
+      "financial_observation_rows": 286,
+      "matured_research_label_rows": 275,
+      "unique_signal_dates": 141,
+      "symbols": 2,
+      "strict_training_eligible_rows": 0,
+      "first_signal": "2026-04-28",
+      "last_signal": "2026-11-17"
+    },
+    {
+      "horizon": "1w",
+      "financial_observation_rows": 286,
+      "matured_research_label_rows": 266,
+      "unique_signal_dates": 139,
+      "symbols": 2,
+      "strict_training_eligible_rows": 0,
+      "first_signal": "2026-04-28",
+      "last_signal": "2026-11-13"
+    },
+    {
+      "horizon": "1m",
+      "financial_observation_rows": 286,
+      "matured_research_label_rows": 242,
+      "unique_signal_dates": 123,
+      "symbols": 2,
+      "strict_training_eligible_rows": 0,
+      "first_signal": "2026-04-28",
+      "last_signal": "2026-10-22"
+    },
+    {
+      "horizon": "6m",
+      "financial_observation_rows": 286,
+      "matured_research_label_rows": 34,
+      "unique_signal_dates": 18,
+      "symbols": 2,
+      "strict_training_eligible_rows": 0,
+      "first_signal": "2026-04-28",
+      "last_signal": "2026-05-25"
+    },
+    {
+      "horizon": "12m",
+      "financial_observation_rows": 286,
+      "matured_research_label_rows": 0,
+      "unique_signal_dates": 0,
+      "symbols": 0,
+      "strict_training_eligible_rows": 0,
+      "first_signal": null,
+      "last_signal": null
+    }
+  ],
+  "decision": "Do not claim full-market financial-model accuracy. Long horizons lack matured financial history; vintages remain unverified."
+}

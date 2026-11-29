@@ -1,0 +1,45 @@
+{
+  "policy": "Strict normalized data; production unchanged",
+  "metrics": [
+    {
+      "horizon": "1w",
+      "train_rows": 200000,
+      "test_rows": 260867,
+      "accuracy": 0.561615689220944,
+      "balanced_accuracy": 0.5616595285071425,
+      "auc": 0.5912539139177153,
+      "train_up_rate": 0.490615,
+      "test_up_rate": 0.4789950434512606
+    },
+    {
+      "horizon": "1m",
+      "train_rows": 200000,
+      "test_rows": 259459,
+      "accuracy": 0.5319491711599906,
+      "balanced_accuracy": 0.5360082746421856,
+      "auc": 0.5530817464783571,
+      "train_up_rate": 0.50002,
+      "test_up_rate": 0.4729957334299446
+    },
+    {
+      "horizon": "6m",
+      "train_rows": 200000,
+      "test_rows": 183116,
+      "accuracy": 0.5476200878131895,
+      "balanced_accuracy": 0.5481690646647766,
+      "auc": 0.5693250301736126,
+      "train_up_rate": 0.525165,
+      "test_up_rate": 0.49540182179602
+    },
+    {
+      "horizon": "12m",
+      "train_rows": 200000,
+      "test_rows": 85717,
+      "accuracy": 0.5570423603252563,
+      "balanced_accuracy": 0.5408963663726646,
+      "auc": 0.571221454593628,
+      "train_up_rate": 0.54411,
+      "test_up_rate": 0.5266399897336584
+    }
+  ]
+}

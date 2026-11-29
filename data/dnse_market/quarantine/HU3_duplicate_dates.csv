@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,5.46,5.46,5.46,5.46,500,2022-12-27,HU3,UPCoM,DNSE,True
+1672106400,5.46,5.46,5.46,5.46,500,2022-12-27,HU3,UPCoM,DNSE,True

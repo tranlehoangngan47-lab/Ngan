@@ -1,0 +1,24 @@
+{
+  "selected_model": "xgb43",
+  "threshold": 0.51,
+  "features": 43,
+  "train_rows": 1202464,
+  "test_rows": 248727,
+  "test_status": "Previously examined history; exploratory only",
+  "selection": "Two purged temporal folds, mean balanced accuracy; no test-based model selection",
+  "new_model": {
+    "accuracy": 0.5383412335612942,
+    "balanced_accuracy": 0.5404712000351057,
+    "auc": 0.5572562657865308
+  },
+  "previous_model_same_rows": {
+    "accuracy": 0.531840129941663,
+    "balanced_accuracy": 0.5374391865514359,
+    "auc": 0.551802216226345
+  },
+  "full_coverage_85_met": false,
+  "deployment_changed": false,
+  "causality_prefix_test": "passed",
+  "previous_test_rows": 250812,
+  "coverage_of_previous_test": 0.9916870006219798
+}

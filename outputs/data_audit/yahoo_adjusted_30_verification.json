@@ -1,0 +1,15 @@
+{
+  "symbols": 30,
+  "rows": 46957,
+  "factor_min": 0.6785664941983437,
+  "factor_max": 1.0,
+  "raw_jumps_over25pct": 2,
+  "adjusted_jumps_over25pct": 2,
+  "return_correlation_dnse_yahoo": 0.9063895442200044,
+  "median_absolute_return_difference": 0.00016785857312617836,
+  "fraction_return_difference_over5pct": 0.008890176243844835,
+  "scope": "30 VN30 symbols only",
+  "price_unit_difference": "DNSE and Yahoo differ by scale (~1000x); returns are scale invariant",
+  "full_market_adjustment_verified": false,
+  "deployment_changed": false
+}

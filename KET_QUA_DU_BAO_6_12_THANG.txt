@@ -1,0 +1,28 @@
+KẾT QUẢ DỰ BÁO KỲ HẠN 6 THÁNG VÀ 1 NĂM
+
+Quy ước: 6 tháng = 126 phiên; 1 năm = 252 phiên. Không phải tháng lịch chính xác.
+Mục tiêu: hướng thay đổi giá đóng cửa cuối kỳ so với ngày dự báo; không dự báo đường đi của giá trong kỳ.
+
+KỲ HẠN 6m: 126 phiên
+Mô hình chọn bằng kiểm định: hist_gradient_boosting
+Huấn luyện 441,589 dòng; kiểm định 194,180; kiểm tra 192,422.
+Balanced Accuracy kiểm tra: 49.64%; Accuracy: 49.19%; ROC AUC: 0.5416.
+Ngày phát hành dự báo kiểm tra: 2025-01-02–2025-12-22; mọi ngày kết quả không muộn hơn 30/06/2026.
+Dữ liệu mới 2026-11-20: 908 mã có dự báo; cuối kỳ ước tính 2027-05-17.
+
+KỲ HẠN 12m: 252 phiên
+Mô hình chọn bằng kiểm định: hist_gradient_boosting
+Huấn luyện 322,387 dòng; kiểm định 190,340; kiểm tra 90,379.
+Balanced Accuracy kiểm tra: 50.56%; Accuracy: 53.08%; ROC AUC: 0.5443.
+Ngày phát hành dự báo kiểm tra: 2025-01-02–2025-06-25; mọi ngày kết quả không muộn hơn 30/06/2026.
+Dữ liệu mới 2026-11-20: 908 mã có dự báo; cuối kỳ ước tính 2027-11-09.
+
+GIỚI HẠN VÀ DIỄN GIẢI
+Kỳ hạn 6 tháng chưa vượt Balanced Accuracy 50%; kỳ hạn 1 năm chỉ nhỉnh hơn rất ít.
+Chưa có bằng chứng đủ mạnh về hiệu quả dự báo dài hạn hoặc lợi nhuận.
+Nhãn dài hạn chồng lấn, các dòng không độc lập; không suy ra ý nghĩa thống kê từ số dòng lớn.
+Không dùng kết quả mô phỏng mua bán một phiên của phiên bản trước cho kỳ hạn 6–12 tháng.
+Dữ liệu nghiên cứu kết thúc 30/06/2026; các dự báo muộn hơn chưa đủ thời gian quan sát tương lai.
+Giá điều chỉnh và cổ phiếu hủy niêm yết chưa xác minh đầy đủ; đây là biến động giá, không phải tổng lợi nhuận gồm cổ tức.
+Ngày cuối kỳ tương lai là ước tính theo thứ Hai–thứ Sáu, chưa loại ngày lễ chưa xác định.
+Chạy lại: python long_horizon.py; python score_long_live.py. Mở dashboard bằng run_dashboard.cmd.

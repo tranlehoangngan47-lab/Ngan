@@ -1,0 +1,8 @@
+{
+  "all_dated_pdf_records": 726,
+  "consolidated_financial_records": 70,
+  "first_release": "2015-02-14",
+  "last_release": "2026-10-28",
+  "date_source": "Issuer actualPublishedAt; not PDF filename",
+  "file_revision_history_verified": false
+}

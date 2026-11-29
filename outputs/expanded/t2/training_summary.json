@@ -1,0 +1,23 @@
+{
+  "selected_model": "hgb_t2_next_open",
+  "threshold": 0.5,
+  "feature_count": 31,
+  "train_rows": 1210468,
+  "test_rows": 250812,
+  "training_label_cutoff": "2024-12-31",
+  "label": "Next market-session open to close of its T+2 settlement day; flat returns excluded",
+  "entry_offset_sessions": 1,
+  "exit_offset_sessions": 3,
+  "settlement_sessions": 2,
+  "selection": "Fixed HGB parameters; no parameter or threshold optimization on this test",
+  "test_status": "Previously examined historical period; exploratory scenario, not untouched forward test",
+  "limitations": [
+    "Close on T+2 is not the first afternoon executable price",
+    "Not a profit forecast after fees, taxes, slippage or price limits",
+    "Current settlement scenario applied retrospectively; pre-August2022 trading availability differed",
+    "Estimated dates use weekdays and do not remove unknown holidays",
+    "Source price adjustments unverified"
+  ],
+  "accuracy_goal": 0.85,
+  "goal_achieved": false
+}

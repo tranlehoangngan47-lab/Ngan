@@ -1,0 +1,22 @@
+[
+  {
+    "document": "FPT_a5aa01df2225a062.pdf",
+    "issuer": "FPT",
+    "listed_update": "2026-07-27",
+    "total_pages": 47,
+    "pages_covered": 10,
+    "ocr_lines": 872,
+    "scope": "First 10 pages only; remaining notes not processed in this batch",
+    "training_eligible": false
+  },
+  {
+    "document": "FPT_5adaee07d5aa1c5a.pdf",
+    "issuer": "FPT",
+    "listed_update": "2026-04-24",
+    "total_pages": 46,
+    "pages_covered": 10,
+    "ocr_lines": 931,
+    "scope": "First 10 pages only; remaining notes not processed in this batch",
+    "training_eligible": false
+  }
+]

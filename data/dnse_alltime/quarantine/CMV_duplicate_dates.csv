@@ -1,0 +1,5 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,7.72,7.75,7.72,7.75,1000,2022-12-27,CMV,,DNSE,True
+1672106400,7.74,8.24,7.74,8.2,6200,2022-12-27,CMV,,DNSE,True
+1680825600,8.15,8.5,8.14,8.5,2900,2023-04-07,CMV,,DNSE,True
+1680832800,8.15,8.15,8.14,8.14,1300,2023-04-07,CMV,,DNSE,True

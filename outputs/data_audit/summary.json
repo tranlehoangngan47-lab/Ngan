@@ -1,0 +1,16 @@
+{
+  "rows": 3512178,
+  "symbols": 1515,
+  "first_date": "2012-03-19",
+  "last_date": "2026-11-20",
+  "duplicate_symbol_dates": 0,
+  "invalid_ohlcv_rows": 28844,
+  "zero_volume_rows": 791580,
+  "price_jump_review_rows": 6083,
+  "price_jump_symbols": 700,
+  "symbols_not_at_latest_date": 596,
+  "gaps_over_30_calendar_days": 4096,
+  "adjustment_status": "Unverified: no historical corporate-action factors supplied by this OHLC endpoint documentation",
+  "jump_policy": "Review only; never infer or apply adjustment factors solely from observed price changes",
+  "universe_status": "Current instrument universe; delisted securities completeness unverified"
+}

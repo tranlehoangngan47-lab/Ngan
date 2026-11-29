@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1680825600,6.19,6.19,6.19,6.19,2800,2023-04-07,PSP,,DNSE,True
+1680832800,6.19,6.19,6.19,6.19,2800,2023-04-07,PSP,,DNSE,True

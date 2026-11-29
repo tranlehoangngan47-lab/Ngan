@@ -1,0 +1,27 @@
+BƯỚC 1 — KIỂM TRA DỮ LIỆU HUẤN LUYỆN
+
+{
+  "rows": 3512178,
+  "symbols": 1515,
+  "first_date": "2012-03-19",
+  "last_date": "2026-11-20",
+  "duplicate_symbol_dates": 0,
+  "invalid_ohlcv_rows": 28844,
+  "zero_volume_rows": 791580,
+  "price_jump_review_rows": 6083,
+  "price_jump_symbols": 700,
+  "symbols_not_at_latest_date": 596,
+  "gaps_over_30_calendar_days": 4096,
+  "adjustment_status": "Unverified: no historical corporate-action factors supplied by this OHLC endpoint documentation",
+  "jump_policy": "Review only; never infer or apply adjustment factors solely from observed price changes",
+  "universe_status": "Current instrument universe; delisted securities completeness unverified"
+}
+
+Ngưỡng biến động 25% chỉ dùng sàng lọc, không phải kiểm tra biên độ sàn.
+So sánh với quan sát trước của cùng mã; khoảng nghỉ dài được ghi riêng.
+Không tự điều chỉnh giá, xóa biến động lớn hoặc điền ngày thiếu.
+Giá không đổi và khối lượng 0 cần phân biệt với lỗi dữ liệu.
+Để xác minh giá điều chỉnh cần lịch sử sự kiện quyền và hệ số từ nguồn có tài liệu rõ ràng.
+Nguồn: https://developers.dnse.com.vn/docs/dnse/get-ohlc-history/
+Danh mục API: https://developers.dnse.com.vn/docs/dnse/market-data/
+Bước kế tiếp: so sánh cửa sổ huấn luyện trên cùng tập kiểm định theo thời gian; không tuyên bố dữ liệu đã điều chỉnh.

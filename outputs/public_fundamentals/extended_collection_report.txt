@@ -1,0 +1,43 @@
+TIẾN ĐỘ MỞ RỘNG BCTC VÀ BỘ GHÉP THEO THỜI ĐIỂM
+
+{
+  "downloaded_FPT_financial_records": 70,
+  "FPT_first_release": "2015-02-14",
+  "FPT_last_release": "2026-10-28",
+  "archived_pdf_pages": 3258,
+  "core_pages_requiring_ocr": 494,
+  "prepared_issuers": [
+    "FPT",
+    "HPG"
+  ],
+  "prepared_snapshots": 6,
+  "price_rows_with_prepared_snapshot": 286,
+  "HPG_accounting_checks_passed": 12,
+  "deployment_changed": false
+}
+
+HPG: đã OCR lại 21 trang đầu bảng chính của 3 báo cáo quý, không dựa vào lớp text lỗi. Mẫu Q1/Q2 dùng mã tổng tài sản 270; Q3 dùng 280, đã kiểm tra ảnh trước khi ánh xạ.
+Các kỳ FPT/HPG đã chuẩn bị: 3 quý năm 2026 mỗi doanh nghiệp. Đây là 6 snapshot tài chính, không phải hàng trăm báo cáo độc lập.
+286 dòng giá có snapshot tài chính chỉ là việc ghép cùng số liệu quý vào nhiều ngày, không làm tăng số lần công bố độc lập.
+Danh mục FPT các năm cũ được đọc từ dữ liệu công khai nhúng trong trang chính thức. Trường actualPublishedAt là ngày doanh nghiệp khai báo, không suy từ tên file.
+Tải đủ 70 PDF, lưu SHA-256; chưa coi toàn bộ 3258 trang là đã trích số liệu. Mới kiểm kê 8 trang đầu mỗi tài liệu; 494 trang trong phạm vi kiểm kê cần OCR.
+Ngày doanh nghiệp khai báo và lịch sử thay đổi nội dung file là hai việc khác nhau. Ngày đã có bằng chứng nguồn, lịch sử phiên bản file vẫn chưa chứng nhận đầy đủ.
+
+ĐỘ SẴN SÀNG CỦA BỘ TÀI CHÍNH ĐÃ CHUẨN BỊ
+horizon  financial_observation_rows  matured_research_label_rows  unique_signal_dates  symbols  strict_training_eligible_rows first_signal last_signal
+     t2                         286                          275                  141        2                              0   2026-04-28  2026-11-17
+     1w                         286                          266                  139        2                              0   2026-04-28  2026-11-13
+     1m                         286                          242                  123        2                              0   2026-04-28  2026-10-22
+     6m                         286                           34                   18        2                              0   2026-04-28  2026-05-25
+    12m                         286                            0                    0        0                              0          NaN         NaN
+
+Bộ này chưa đủ đánh giá tài chính trên toàn thị trường hoặc mô hình dài hạn: chỉ 2 mã; 6 tháng có rất ít nhãn đã hoàn tất, 12 tháng chưa có.
+70 PDF lịch sử vừa tải sẽ giúp mở rộng quá khứ sau bước OCR, ánh xạ chỉ tiêu, kiểm tra kế toán và ghép theo từng phiên bản công bố.
+Không thay mô hình dashboard và không báo Accuracy tài chính mới.
+
+TỆP CHÍNH
+data/public_fundamentals/multi_period/fpt_downloaded_archive.csv
+data/public_fundamentals/multi_period/fpt_archive_text_inventory.csv
+data/public_fundamentals/multi_period/pooled_financial_snapshots.csv
+data/public_fundamentals/multi_period/pooled_financial_asof_research.csv
+data/public_fundamentals/multi_period/training_readiness.csv

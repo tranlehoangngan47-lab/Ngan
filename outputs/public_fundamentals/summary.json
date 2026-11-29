@@ -1,0 +1,12 @@
+{
+  "method": "Direct public HTTP; no Chrome or account credentials",
+  "issuer": "FPT",
+  "unique_financial_report_files": 10,
+  "text_readable_documents": 8,
+  "needs_ocr": 2,
+  "dated_financial_disclosures": 25,
+  "staged_financial_facts": 8,
+  "training_eligible_facts": 0,
+  "macro_direct_http": "ConnectionError; no macro observations fabricated",
+  "deployment_changed": false
+}

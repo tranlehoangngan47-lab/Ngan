@@ -1,0 +1,33 @@
+{
+  "candle_date": "2026-11-20",
+  "latest_candle_symbols": 919,
+  "stored_api_quotes": 1020,
+  "same_date_quotes": 650,
+  "same_date_and_price": 649,
+  "positive_api_turnover_matched": 649,
+  "references_updated_after_trade": 955,
+  "volume_ratio_median": 10.0,
+  "volume_ratio_equal_10": 649,
+  "amount_div_avg_price_raw_volume_median": 1e-05,
+  "by_exchange": [
+    {
+      "exchange": "HNX",
+      "symbols": 128,
+      "volume_ratio_median": 10.0,
+      "amount_ratio_median": 9.999999999999999e-06
+    },
+    {
+      "exchange": "HOSE",
+      "symbols": 265,
+      "volume_ratio_median": 10.0,
+      "amount_ratio_median": 1e-05
+    },
+    {
+      "exchange": "UPCoM",
+      "symbols": 256,
+      "volume_ratio_median": 10.0,
+      "amount_ratio_median": 1e-05
+    }
+  ],
+  "policy": "Use raw G1 grossTradeAmount for area only; keep candle volume unchanged. Reject stale dates, mismatched closing prices, and definitions updated after last trade."
+}

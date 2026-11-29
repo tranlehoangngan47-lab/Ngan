@@ -1,0 +1,16 @@
+{
+  "downloaded_documents": 10,
+  "issuers": [
+    "FPT",
+    "HPG"
+  ],
+  "issuer_period_groups": 7,
+  "groups_with_multiple_listed_versions": 3,
+  "additional_FPT_core_pages_ocr": 20,
+  "FPT_financial_periods_prepared": 3,
+  "FPT_price_rows_with_research_features": 144,
+  "accounting_identities_passed": 12,
+  "asof_check": "passed",
+  "training_eligible_snapshots": 0,
+  "deployment_changed": false
+}

@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,3.9,3.9,3.8,3.9,305600,2022-12-27,MBG,,DNSE,True
+1672106400,3.9,4.1,3.9,4.1,705800,2022-12-27,MBG,,DNSE,True

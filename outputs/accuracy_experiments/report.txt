@@ -1,0 +1,15 @@
+KẾT QUẢ THỬ NGHIỆM TĂNG ACCURACY
+
+Giữ nguyên nhãn tăng/giảm, mã cổ phiếu và bộ 31 đặc trưng.
+6 cấu hình mỗi kỳ hạn: cửa sổ 3/6/toàn bộ năm và độ sâu 3/6.
+Mỗi cấu hình dùng 2 năm kiểm định riêng 2023, 2024 (kỳ hạn 1 năm dùng 2022, 2023 để đủ nhãn trước 2025); nhãn huấn luyện hoàn tất trước năm kiểm định.
+Tập tìm cấu hình lấy mẫu tối đa 180.000 dòng; mô hình được chọn fit lại toàn bộ nhãn hợp lệ trước 2025 trong cửa sổ.
+Giai đoạn 2025–30/06/2026 từng được xem trước: kết quả thăm dò, không phải bằng chứng tương lai độc lập.
+Lọc tự tin là bài toán có từ chối dự báo; không tương đương Accuracy toàn thị trường.
+Không thay mô hình triển khai chỉ vì kết quả lịch sử tốt hơn.
+
+horizon     selected_config                                                             selection                                           test_status  test_rows  accuracy  balanced_accuracy      auc  majority_baseline validation_supported_85_gate  full_coverage_85_met  deployment_changed  previous_accuracy
+    12m hgb_window20_depth3 mean accuracy over (2022, 2023) temporal folds; .5 decision threshold previously examined historical data, exploratory only      89312  0.548515           0.538615 0.550436           0.524913                         None                 False               False           0.530769
+     1m hgb_window20_depth6             mean accuracy over 2023/2024 folds; .5 decision threshold previously examined historical data, exploratory only     267799  0.536488           0.542251 0.560047           0.526455                         None                 False               False           0.538594
+     1w hgb_window20_depth6             mean accuracy over 2023/2024 folds; .5 decision threshold previously examined historical data, exploratory only     271107  0.562143           0.565129 0.599384           0.520201                         None                 False               False           0.537304
+     6m hgb_window20_depth3             mean accuracy over 2023/2024 folds; .5 decision threshold previously examined historical data, exploratory only     190087  0.500981           0.501059 0.498730           0.505011                         None                 False               False           0.496709

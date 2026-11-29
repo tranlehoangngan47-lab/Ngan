@@ -1,0 +1,5 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,4.8,4.8,4.8,4.8,400,2022-12-27,PTV,UPCoM,DNSE,True
+1672106400,4.8,4.8,4.8,4.8,100,2022-12-27,PTV,UPCoM,DNSE,True
+1680825600,4.1,4.1,4.1,4.1,400,2023-04-07,PTV,UPCoM,DNSE,True
+1680832800,4.1,4.1,4.1,4.1,100,2023-04-07,PTV,UPCoM,DNSE,True

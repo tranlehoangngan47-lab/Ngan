@@ -1,0 +1,14 @@
+{
+  "horizon": "12m",
+  "features": 85,
+  "training_rows": 1131323,
+  "test_rows": 89312,
+  "accuracy": 0.524252060193479,
+  "balanced_accuracy": 0.5199641094695113,
+  "auc": 0.5200944168771121,
+  "previous_accuracy_same_rows": 0.5307685417413114,
+  "goal_85_met": false,
+  "evaluation": "Exploratory previously examined 2025-June2026 historical period; no independent future claim",
+  "missing_indices": "Native missing-value handling; no invented history",
+  "deployment_changed": false
+}

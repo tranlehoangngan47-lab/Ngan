@@ -1,0 +1,8 @@
+import json
+from pathlib import Path
+import pandas as pd
+ROOT=Path('data/yahoo_adjusted_30');OUT=Path('outputs/data_audit');OUT.mkdir(exist_ok=True)
+def main():
+ y=pd.read_csv(ROOT/'prices_adjusted_30.csv').sort_values(['symbol','date']);n=pd.read_csv('data/dnse_alltime/prices_daily_all.csv',usecols=['symbol','date','close','quality_ok']).sort_values(['symbol','date']);y['adj_return']=y.groupby('symbol').close.pct_change();y['raw_return']=y.groupby('symbol').close_raw.pct_change();x=y.merge(n,on=['symbol','date']);x=x.sort_values(['symbol','date']);x['dnse_return']=x.groupby('symbol').close_y.pct_change();x['return_difference']=x.adj_return-x.dnse_return;summary={'symbols':int(y.symbol.nunique()),'rows':len(y),'factor_min':float(y.factor.min()),'factor_max':float(y.factor.max()),'raw_jumps_over25pct':int(y.raw_return.abs().gt(.25).sum()),'adjusted_jumps_over25pct':int(y.adj_return.abs().gt(.25).sum()),'return_correlation_dnse_yahoo':float(x[['adj_return','dnse_return']].corr().iloc[0,1]),'median_absolute_return_difference':float(x.return_difference.abs().median()),'fraction_return_difference_over5pct':float(x.return_difference.abs().gt(.05).mean()),'scope':'30 VN30 symbols only','price_unit_difference':'DNSE and Yahoo differ by scale (~1000x); returns are scale invariant','full_market_adjustment_verified':False,'deployment_changed':False}
+ (OUT/'yahoo_adjusted_30_verification.json').write_text(json.dumps(summary,indent=2));(OUT/'yahoo_adjusted_30_verification.csv').write_text(x[['symbol','date','adj_return','dnse_return','return_difference']].to_csv(index=False));print(json.dumps(summary))
+if __name__=='__main__':main()

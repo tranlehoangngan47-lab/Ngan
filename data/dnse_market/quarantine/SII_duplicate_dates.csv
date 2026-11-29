@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,13.75,13.8,13.75,13.8,1000,2022-12-27,SII,UPCoM,DNSE,True
+1672106400,13.8,13.8,13.8,13.8,2000,2022-12-27,SII,UPCoM,DNSE,True

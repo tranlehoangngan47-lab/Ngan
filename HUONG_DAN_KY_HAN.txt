@@ -1,0 +1,33 @@
+CẬP NHẬT: hỗ trợ 1 tuần (5 phiên), 1 tháng (21 phiên), 6 tháng (126 phiên), 1 năm (252 phiên).
+Mô hình và ngưỡng được chọn bằng kiểm định; 85% là mục tiêu, không phải kết quả mặc định.
+
+KỲ HẠN DỰ BÁO DÀI HẠN
+
+Dashboard mặc định sử dụng hai kỳ hạn: 6 tháng tương đương 126 phiên và 1 năm tương đương 252 phiên.
+Đây là quy ước gần đúng theo phiên giao dịch, không phải chính xác 6 hoặc 12 tháng lịch.
+Mục tiêu là dự báo giá đóng cửa sau H phiên cao hơn hay thấp hơn giá ngày phát hành dự báo.
+Không phải dự báo giá cao nhất/thấp nhất trong kỳ, không bảo đảm xu hướng tăng liên tục và không bao gồm cổ tức tiền mặt.
+Phiên giá cuối kỳ bằng đầu kỳ được loại khỏi bài toán phân loại hai lớp; xác suất có điều kiện giá thay đổi.
+
+CHẠY
+python long_horizon.py         : xây đặc trưng, tạo nhãn và huấn luyện hai bộ mô hình riêng.
+python live_dnse.py backfill   : bổ sung dữ liệu sau giai đoạn nghiên cứu.
+python score_live.py           : đối soát và tạo bảng giá mới.
+python score_long_live.py      : phát hành dự báo 6 tháng và 1 năm từ nến hoàn tất.
+run_dashboard.cmd             : mở giao diện tại http://127.0.0.1:8501
+run_data_service.cmd          : duy trì kết nối thị trường và đối soát cuối ngày khi máy đang chạy.
+
+ĐÁNH GIÁ
+Huấn luyện chỉ dùng các nhãn đã hoàn tất trước ngày 01/01/2023.
+Kiểm định trên các dự báo phát hành trong năm 2023, có kết quả hoàn tất trước 01/01/2025.
+Kiểm tra trên dự báo phát hành từ 2025, chỉ giữ những kỳ hạn đã hoàn tất trước hoặc trong 30/06/2026.
+Những dự báo cuối giai đoạn chưa đủ giá tương lai không được tính vào Accuracy.
+Nhãn kỳ hạn dài chồng lấn giữa nhiều ngày liên tiếp; không coi từng dòng là quan sát độc lập.
+
+MÔ HÌNH VÀ TỆP
+outputs/long_horizon/6m và outputs/long_horizon/12m chứa metrics, model, test_predictions,
+latest_predictions, training_summary, SHAP và kết quả theo từng cổ phiếu.
+data/dnse_live/predictions_6m.csv và predictions_12m.csv chứa dự báo từ dữ liệu sau nghiên cứu.
+Không sử dụng kết quả mô phỏng mua bán trong một phiên để kết luận hiệu quả nắm giữ 6–12 tháng.
+Ngày kết thúc kỳ hạn trong tương lai là ước tính theo ngày làm việc, chưa loại ngày lễ chưa xác định.
+Quy tắc điều chỉnh giá và danh mục lịch sử vẫn là giới hạn cần xác minh với nhà cung cấp.

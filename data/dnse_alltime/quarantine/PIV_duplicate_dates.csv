@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1680825600,1.4,1.4,1.4,1.4,27300,2023-04-07,PIV,,DNSE,True
+1680832800,1.4,1.4,1.4,1.4,24700,2023-04-07,PIV,,DNSE,True

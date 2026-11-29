@@ -1,0 +1,57 @@
+BỘ DỮ LIỆU VÀ MÔ HÌNH MỞ RỘNG
+
+Đã truy vấn 1519 cổ phiếu; 1515 mã có dữ liệu.
+Nguồn trả 3,514,374 nến cổ phiếu và 15,015 nến chỉ số.
+Sau cách ly nến xung đột: 3,512,178 dòng; 28,844 dòng OHLCV không đạt.
+Lịch sử cổ phiếu thực nhận: 2012-03-19–2026-11-20. VNINDEX có lịch sử từ 28/07/2000.
+529 mã có ngày dữ liệu đầu tiên muộn hơn ngày niêm yết trong danh mục.
+Đây là toàn bộ lịch sử ngày DNSE trả về cho danh mục hiện tại, chưa chứng minh bao quát mọi cổ phiếu từng giao dịch.
+
+ĐẶC TRƯNG
+31 đặc trưng gồm lợi suất 1–252 phiên, xu hướng SMA/EMA/MACD/RSI, độ rộng Bollinger, ATR,
+độ lệch và biến động lợi suất, khối lượng, thanh khoản, VNINDEX, độ rộng thị trường, sức mạnh tương đối.
+Không tự tạo dữ liệu khối ngoại, báo cáo tài chính hay tin tức lịch sử khi chưa có nguồn đủ độ phủ.
+
+HUẤN LUYỆN VÀ ĐÁNH GIÁ
+Tìm cấu hình trên tối đa 250.000 dòng huấn luyện lấy mẫu cố định; chọn ngưỡng trên tối đa 100.000 dòng kiểm định.
+So sánh bằng toàn bộ tập kiểm định. Mô hình nghiên cứu được fit lại trên toàn bộ nhãn hợp lệ hoàn tất trước 2025.
+Mô hình triển khai riêng được fit lại bằng toàn bộ nhãn hợp lệ đã hoàn tất đến ngày mới nhất.
+Dữ liệu được phép sử dụng tùy thời điểm nhãn hoàn tất; không đưa nhãn chưa xảy ra vào huấn luyện.
+Số dòng nguyên liệu không đồng nghĩa số mẫu huấn luyện: cần lịch sử đủ dài, thanh khoản và chất lượng đạt.
+
+1w: Accuracy lịch sử 53.73%; Balanced Accuracy 54.92%; ROC AUC 0.5983.
+Nhãn dùng fit mô hình nghiên cứu: 1,272,221; mô hình triển khai: 1,613,118; dự báo 891 mã.
+Mục tiêu Accuracy 85% đạt: False.
+
+1m: Accuracy lịch sử 53.86%; Balanced Accuracy 54.19%; ROC AUC 0.5532.
+Nhãn dùng fit mô hình nghiên cứu: 1,306,532; mô hình triển khai: 1,658,302; dự báo 891 mã.
+Mục tiêu Accuracy 85% đạt: False.
+
+6m: Accuracy lịch sử 49.67%; Balanced Accuracy 49.70%; ROC AUC 0.4956.
+Nhãn dùng fit mô hình nghiên cứu: 1,240,670; mô hình triển khai: 1,600,678; dự báo 891 mã.
+Mục tiêu Accuracy 85% đạt: False.
+
+12m: Accuracy lịch sử 53.08%; Balanced Accuracy 53.88%; ROC AUC 0.5674.
+Nhãn dùng fit mô hình nghiên cứu: 1,131,323; mô hình triển khai: 1,490,346; dự báo 891 mã.
+Mục tiêu Accuracy 85% đạt: False.
+
+SO SÁNH TRÊN CÙNG QUAN SÁT SAU 30/06/2026
+horizon  variant  rows first_feature last_feature last_target  accuracy  balanced_accuracy  roc_auc  accuracy_85_met
+     1w expanded 62874    2026-07-01   2026-11-13  2026-11-20  0.512119           0.542937 0.575763            False
+     1w previous 62874    2026-07-01   2026-11-13  2026-11-20  0.553536           0.544165 0.566232            False
+     1m expanded 53879    2026-07-01   2026-10-22  2026-11-20  0.538763           0.534138 0.548124            False
+     1m previous 53879    2026-07-01   2026-10-22  2026-11-20  0.519442           0.518821 0.527481            False
+
+GIỚI HẠN
+Kết quả trên giai đoạn lịch sử đã xem trước là phân tích thăm dò, cần kiểm định tương lai.
+Mô hình triển khai chưa có Accuracy độc lập sau khi fit toàn bộ dữ liệu mới; không dùng Accuracy trên tập fit làm kết quả dự báo.
+Nhãn dài hạn chồng lấn, các dòng không độc lập. Giá không đổi bị loại khỏi bài toán phân loại hai lớp.
+Giá điều chỉnh và danh mục mã hủy niêm yết cần xác minh. Đây là dự báo hướng giá, không phải tổng lợi nhuận gồm cổ tức.
+
+CHẠY LẠI
+python download_all_history.py --refresh
+python expanded_pipeline.py
+python verify_expanded.py
+python report_expanded.py
+run_dashboard.cmd
+Cập nhật giá và phát hành dự báo bằng mô hình đã fit: python refresh_expanded.py

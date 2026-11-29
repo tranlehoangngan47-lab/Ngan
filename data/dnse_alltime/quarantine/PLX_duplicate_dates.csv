@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,26.24,26.9,26.24,26.77,61400,2022-12-27,PLX,,DNSE,True
+1672106400,26.77,27.22,26.72,27.03,422800,2022-12-27,PLX,,DNSE,True

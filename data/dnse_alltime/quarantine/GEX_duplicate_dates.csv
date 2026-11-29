@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,7.94,8.12,7.74,7.9,7834800,2022-12-27,GEX,,DNSE,True
+1672106400,7.9,8.34,7.62,8.32,29264000,2022-12-27,GEX,,DNSE,True

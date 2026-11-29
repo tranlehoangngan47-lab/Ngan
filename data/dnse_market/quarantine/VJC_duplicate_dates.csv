@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,85.38,85.38,84.38,84.85,114100,2022-12-27,VJC,HOSE,DNSE,True
+1672106400,85.31,86.85,82.62,83.08,249200,2022-12-27,VJC,HOSE,DNSE,True

@@ -1,0 +1,7 @@
+{
+  "matched_rows": 46808,
+  "symbols": 30,
+  "median_absolute_relative_difference": 0.0005893330714075162,
+  "fraction_price_difference_over_1pct": 0.07849085626388652,
+  "interpretation": "Differences alone do not prove corporate-action adjustment; snapshots have different retrieval dates. No prices modified."
+}

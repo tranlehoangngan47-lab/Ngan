@@ -1,0 +1,21 @@
+{
+  "total_api": 2136,
+  "retrieved": 2136,
+  "unique_symbols": 2136,
+  "stock_count": 1519,
+  "exchanges": {
+    "UPCoM": 808,
+    "HOSE": 412,
+    "HNX": 299
+  },
+  "security_groups": {
+    "FU": 8,
+    "ST": 1519,
+    "BS": 102,
+    "EW": 477,
+    "EF": 21,
+    "MF": 3,
+    "": 6
+  },
+  "limitation": "Current instrument inventory; does not establish historical completeness or delisting status."
+}

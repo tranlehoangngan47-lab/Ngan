@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,7.49,7.58,7.3,7.49,92000,2022-12-27,BCC,,DNSE,True
+1672106400,7.49,8.06,7.49,7.97,176600,2022-12-27,BCC,,DNSE,True

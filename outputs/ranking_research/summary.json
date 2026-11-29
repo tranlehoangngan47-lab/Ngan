@@ -1,0 +1,14 @@
+{
+  "horizon": "1 week",
+  "train_rows": 200000,
+  "test_rows": 260867,
+  "test_days": 363,
+  "top5_mean_return": 0.0657730443997026,
+  "benchmark_mean_return": 0.003132230903838757,
+  "top5_hit_rate": 0.8319559228650137,
+  "benchmark_hit_rate": 0.581267217630854,
+  "top5_cumulative_simple": 23.87561511709204,
+  "benchmark_cumulative_simple": 1.1369998180934688,
+  "deployment_changed": false,
+  "costs_included": false
+}

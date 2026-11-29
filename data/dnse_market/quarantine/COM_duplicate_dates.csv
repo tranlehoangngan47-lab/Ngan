@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1680825600,24.26,26.62,24.26,25.23,400,2023-04-07,COM,HOSE,DNSE,True
+1680832800,24.26,24.26,24.26,24.26,100,2023-04-07,COM,HOSE,DNSE,True

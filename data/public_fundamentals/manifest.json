@@ -1,0 +1,67 @@
+{
+  "retrieved_utc": "2026-11-21T07:21:42.755762+00:00",
+  "document_links_discovered": 32,
+  "pdfs_downloaded": 8,
+  "macro_release_pages": 0,
+  "requests": [
+    {
+      "url": "https://fpt.com/vi/nha-dau-tu",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://fpt.com/vi/nha-dau-tu/bao-cao-thuong-nien",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://fpt.com/api/media/20261028_FPT_BCTC_hop_nhat_Quy_3_nam_2026_5cc2369cdd.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf"
+    },
+    {
+      "url": "https://fpt.com/api/media/FPT_BC_KQKD_9_M2026_1_357286c0de.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf"
+    },
+    {
+      "url": "https://fpt.com/api/download?url=%2Fapi%2Fmedia%2FFPT_BC_KQKD_9_M2026_1_357286c0de.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf"
+    },
+    {
+      "url": "https://fpt.com/api/media/BCTN_2025_ad403f779b.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf"
+    },
+    {
+      "url": "https://fpt.com/api/download?url=%2Fapi%2Fmedia%2FBCTN_2025_ad403f779b.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf"
+    },
+    {
+      "url": "https://fpt.com/api/download?url=%2Fapi%2Fmedia%2F20261028_FPT_BCTC_hop_nhat_Quy_3_nam_2026_5cc2369cdd.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf"
+    },
+    {
+      "url": "https://fpt.com/files/STTH%20FPT_20230929.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf"
+    },
+    {
+      "url": "https://fpt.com/api/media/20260417_FPT_Nghi_quyet_va_bien_ban_hop_DHDCD_thuong_nien_nam_2026_3570b88f6d.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf"
+    },
+    {
+      "url": "https://www.nso.gov.vn/wp-json/wp/v2/posts",
+      "error_type": "ConnectionError"
+    },
+    {
+      "url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/01/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iv-va-nam-2025/",
+      "error_type": "ConnectionError"
+    }
+  ],
+  "training_policy": "Raw staging only. PDF filename dates are not verified publication dates; macro revisions not certified. No current values backfilled into history."
+}

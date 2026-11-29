@@ -1,0 +1,5 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,9.1,9.1,9.1,9.1,200,2022-12-27,SHN,,DNSE,True
+1672106400,9.1,9.1,7.9,7.9,200,2022-12-27,SHN,,DNSE,True
+1680825600,8.3,8.3,7.6,7.7,700,2023-04-07,SHN,,DNSE,True
+1680832800,8.3,8.3,8.3,8.3,100,2023-04-07,SHN,,DNSE,True

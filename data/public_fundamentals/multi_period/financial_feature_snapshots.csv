@@ -1,0 +1,4 @@
+﻿symbol,period_end,source_listed_update_date,available_from,total_assets,liabilities,equity,current_assets,current_liabilities,leverage,current_ratio,source_url,accounting_checks_passed,original_vintage_verified,training_eligible
+FPT,2026-03-31,2026-04-24,2026-04-25,68586094785217,28464058214856,40122036570361,41527873060120,25696151990523,0.4150120852338005,1.616112524374696,https://fpt.com/api/media/20260424_fpt_bctc_hop_nhat_quy_1_nam_2026_d03fbbebf9.pdf,True,False,False
+FPT,2026-06-30,2026-07-27,2026-07-28,73734163085489,32738415255239,40995747830250,45701998651416,29365321264039,0.44400606022043493,1.5563255120039508,https://fpt.com/api/media/20260727_FPT_BCTC_hop_nhat_Quy_2_2026_8d6b7fdefb.pdf,True,False,False
+FPT,2026-09-30,2026-10-28,2026-10-29,75329492718303,31290111378462,44039381339841,45976740865120,27787111795138,0.41537663734803515,1.654606682554345,https://fpt.com/api/media/20261028_FPT_BCTC_hop_nhat_Quy_3_nam_2026_5cc2369cdd.pdf,True,False,False

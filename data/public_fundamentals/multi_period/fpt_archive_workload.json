@@ -1,0 +1,8 @@
+{
+  "documents": 70,
+  "total_pdf_pages": 3258,
+  "core_pages_inspected": 554,
+  "core_pages_requiring_ocr": 494,
+  "documents_with_all_inspected_core_text": 3,
+  "policy": "Text-layer availability is not validation of numeric values; core inspection limited to first 8 pages."
+}

@@ -1,0 +1,5 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,1.9,1.9,1.9,1.9,200,2022-12-27,SRB,,DNSE,True
+1672106400,1.9,1.9,1.7,1.9,1100,2022-12-27,SRB,,DNSE,True
+1680825600,1.9,1.9,1.8,1.8,1200,2023-04-07,SRB,,DNSE,True
+1680832800,1.9,1.9,1.9,1.9,100,2023-04-07,SRB,,DNSE,True

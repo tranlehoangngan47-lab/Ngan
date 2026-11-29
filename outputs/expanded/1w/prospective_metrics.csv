@@ -1,0 +1,2 @@
+horizon,variant,rows,first_feature,last_feature,last_target,accuracy,balanced_accuracy,roc_auc,accuracy_85_met
+1w,expanded,62874,2026-07-01,2026-11-13,2026-11-20,0.5121194770493368,0.5429368308177341,0.5757633327177796,False

@@ -1,0 +1,7 @@
+{
+  "financial_document_urls": 12,
+  "unique_pdf_files": 12,
+  "text_readable_documents": 8,
+  "needs_ocr": 4,
+  "training_status": "staged only; original publication times and numeric tables require verification"
+}

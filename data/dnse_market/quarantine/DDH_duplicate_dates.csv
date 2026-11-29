@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1680825600,27.14,27.14,11.65,11.65,200,2023-04-07,DDH,UPCoM,DNSE,True
+1680832800,27.14,27.14,27.14,27.14,100,2023-04-07,DDH,UPCoM,DNSE,True

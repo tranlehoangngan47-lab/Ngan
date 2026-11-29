@@ -1,0 +1,19 @@
+.env
+.env.*
+!.env.dnse.example
+__pycache__/
+.dnse_deps/
+.model_deps/
+.pdf_deps/
+.ocr_deps/
+.deps/
+.venv/
+*.log
+*.err
+outputs/runtime/
+outputs/source_cleanup_backup/
+# Large market data exports (keep locally, do not publish)
+data/dnse_alltime/normalized/prices_daily_clean.csv
+data/dnse_alltime/prices_daily_all.csv
+data/dnse_live/prices.csv
+data/dnse_market/prices_daily_all.csv

@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1680825600,9.6,9.6,9.6,9.6,100,2023-04-07,CCT,UPCoM,DNSE,True
+1680832800,9.6,9.6,9.6,9.6,100,2023-04-07,CCT,UPCoM,DNSE,True

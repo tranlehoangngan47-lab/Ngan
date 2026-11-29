@@ -1,0 +1,26 @@
+KẾT QUẢ TỐI ƯU VÀ BỔ SUNG KỲ HẠN
+
+Quy ước: 1 tuần=5 phiên; 1 tháng=21 phiên; 6 tháng=126 phiên; 1 năm=252 phiên.
+Mục tiêu 85% được kiểm tra trên kết quả thực tế; không gán hoặc làm tròn thành kết quả mong muốn.
+So sánh 6 cấu hình mỗi kỳ hạn, chọn mô hình và ngưỡng 0,30–0,70 bằng Balanced Accuracy kiểm định.
+Các phép so sánh trên giai đoạn đã xem trước là thăm dò; không tuyên bố đó là kiểm tra độc lập mới.
+
+1w (5 phiên): xgb_regularized, ngưỡng 0.52
+Lịch sử: Accuracy 55.11%, Balanced Accuracy 55.05%, ROC AUC 0.5759; đạt 85%: False.
+Phần dữ liệu sau 30/06/2026: Accuracy 55.27%, Balanced Accuracy 54.34%; số dòng 63920; đạt 85%: False.
+
+1m (21 phiên): random_forest, ngưỡng 0.54
+Lịch sử: Accuracy 53.80%, Balanced Accuracy 53.88%, ROC AUC 0.5545; đạt 85%: False.
+Phần dữ liệu sau 30/06/2026: Accuracy 51.88%, Balanced Accuracy 51.81%; số dòng 54738; đạt 85%: False.
+
+6m (126 phiên): random_forest, ngưỡng 0.64
+Lịch sử: Accuracy 53.78%, Balanced Accuracy 53.81%, ROC AUC 0.5432; đạt 85%: False.
+Chưa đủ kết quả tương lai cho kỳ hạn này trên phần dữ liệu sau 30/06/2026.
+
+12m (252 phiên): xgb_regularized, ngưỡng 0.70
+Lịch sử: Accuracy 53.85%, Balanced Accuracy 52.75%, ROC AUC 0.5424; đạt 85%: False.
+Chưa đủ kết quả tương lai cho kỳ hạn này trên phần dữ liệu sau 30/06/2026.
+
+Không lọc theo kết quả kiểm tra để nâng tỷ lệ chính xác. Không đánh đồng xác suất mô hình 85% với Accuracy 85%.
+Nhãn kỳ hạn dài chồng lấn; số dòng không độc lập. Phiên đứng giá được loại khỏi bài toán hai lớp.
+Quy tắc điều chỉnh giá và danh mục cổ phiếu quá khứ vẫn cần xác minh.

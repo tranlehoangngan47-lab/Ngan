@@ -1,0 +1,7 @@
+{
+  "recorded_at_utc": "2026-11-21T01:54:16.704836+00:00",
+  "horizon": "1w",
+  "model_sha256": "e04833f21d92eb6d0b990f3a2f9ead0e3fdef0cb0d37ab0743a1e9331bb03663",
+  "predictions_sha256": "d506f1903474474700218b39f5aa00f96bed5e6ec5d96a783a05d3e0c1270785",
+  "availability_rule": "Available no earlier than recorded_at_utc. Historical snapshots are not prospective evidence."
+}

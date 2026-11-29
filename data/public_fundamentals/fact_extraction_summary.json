@@ -1,0 +1,10 @@
+{
+  "facts": 8,
+  "issuer": "FPT",
+  "periods": [
+    "2025-9M restated comparative",
+    "2026-9M"
+  ],
+  "training_eligible_facts": 0,
+  "reason": "Report publication time and vintage verification pending; 2025 comparative is a 2026 restatement"
+}

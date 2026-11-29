@@ -1,0 +1,485 @@
+[
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu",
+    "document_url": "https://fpt.com/api/media/FPT_BC_KQKD_9_M2026_1_357286c0de.pdf",
+    "publication_time_verified": false,
+    "local_file": "FPT_9bb986877d12b6c8.pdf",
+    "bytes": 1665748,
+    "sha256": "9bb986877d12b6c83fd1e22451f8ff5fad833d65a2a18a94e0037a97b837b818"
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu",
+    "document_url": "https://fpt.com/api/download?url=%2Fapi%2Fmedia%2FFPT_BC_KQKD_9_M2026_1_357286c0de.pdf",
+    "publication_time_verified": false,
+    "local_file": "FPT_9bb986877d12b6c8.pdf",
+    "bytes": 1665748,
+    "sha256": "9bb986877d12b6c83fd1e22451f8ff5fad833d65a2a18a94e0037a97b837b818"
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu/bao-cao-thuong-nien",
+    "document_url": "https://fpt.com/api/media/BCTN_2025_ad403f779b.pdf",
+    "publication_time_verified": false,
+    "local_file": "FPT_9449a7251d126b63.pdf",
+    "bytes": 12345876,
+    "sha256": "9449a7251d126b635988974dbc72c2773c7fff39f4e5e858b5f7d3928b4e0e6c"
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu/bao-cao-thuong-nien",
+    "document_url": "https://fpt.com/api/download?url=%2Fapi%2Fmedia%2FBCTN_2025_ad403f779b.pdf",
+    "publication_time_verified": false,
+    "local_file": "FPT_9449a7251d126b63.pdf",
+    "bytes": 12345876,
+    "sha256": "9449a7251d126b635988974dbc72c2773c7fff39f4e5e858b5f7d3928b4e0e6c"
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu",
+    "document_url": "https://fpt.com/api/media/20261028_FPT_BCTC_hop_nhat_Quy_3_nam_2026_5cc2369cdd.pdf",
+    "publication_time_verified": false,
+    "local_file": "FPT_e32a7edba4e40fd0.pdf",
+    "bytes": 3210883,
+    "sha256": "e32a7edba4e40fd08af58587abaf8b95c9c7b70cd120c14e5f33b6153b1c9e14",
+    "title": "Công bố thông tin Báo cáo Tài chính hợp nhất quý 3 năm 2026",
+    "source_listed_update_date": "2026-10-28",
+    "available_from_conservative": "2026-10-29",
+    "source_url": "https://fpt.com/vi/nha-dau-tu/thong-tin-cong-bo",
+    "original_publication_time_verified": false,
+    "date_evidence": "Public issuer listing update date; intraday time unknown",
+    "version_status": "Original publication and revision history not independently certified"
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu",
+    "document_url": "https://fpt.com/api/download?url=%2Fapi%2Fmedia%2F20261028_FPT_BCTC_hop_nhat_Quy_3_nam_2026_5cc2369cdd.pdf",
+    "publication_time_verified": false,
+    "local_file": "FPT_e32a7edba4e40fd0.pdf",
+    "bytes": 3210883,
+    "sha256": "e32a7edba4e40fd08af58587abaf8b95c9c7b70cd120c14e5f33b6153b1c9e14"
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu/bao-cao-thuong-nien",
+    "document_url": "https://fpt.com/files/STTH%20FPT_20230929.pdf",
+    "publication_time_verified": false,
+    "local_file": "FPT_f28e9326b3c944f0.pdf",
+    "bytes": 6001020,
+    "sha256": "f28e9326b3c944f01b8798a07ddfc3d3b7de63c093304e62ba113e346ca03f88"
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu",
+    "document_url": "https://fpt.com/api/media/20260417_FPT_Nghi_quyet_va_bien_ban_hop_DHDCD_thuong_nien_nam_2026_3570b88f6d.pdf",
+    "publication_time_verified": false,
+    "local_file": "FPT_3262ac1795af8ac4.pdf",
+    "bytes": 29312653,
+    "sha256": "3262ac1795af8ac40765f38096dfa18a0d7bf44ce58bad828f8820bd334fb0be"
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu",
+    "document_url": "https://fpt.com/api/media/20260319_FPT_CBTT_tai_lieu_DHDCD_thuong_nien_nam_2026_fe6333bc86.pdf",
+    "publication_time_verified": false
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu",
+    "document_url": "https://fpt.com/api/media/20261021_FPT_Ket_qua_kinh_doanh_9_thang_2026_d2a3d1293e.pdf",
+    "publication_time_verified": false,
+    "title": "Công bố thông tin kết quả kinh doanh 9 tháng năm 2026",
+    "source_listed_update_date": "2026-10-21",
+    "available_from_conservative": "2026-10-22",
+    "source_url": "https://fpt.com/vi/nha-dau-tu/thong-tin-cong-bo",
+    "original_publication_time_verified": false,
+    "date_evidence": "Public issuer listing update date; intraday time unknown",
+    "version_status": "Original publication and revision history not independently certified"
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu",
+    "document_url": "https://fpt.com/api/media/BCTN_FPT_2025_fcf66a214c.pdf",
+    "publication_time_verified": false
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu",
+    "document_url": "https://fpt.com/api/media/Quy_che_cong_bo_thong_tin_VN_fbf2430ade.pdf",
+    "publication_time_verified": false
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu",
+    "document_url": "https://fpt.com/api/media/202610_FPT_Dieu_le_Cong_ty_cap_nhat_sau_phat_hanh_CP_9f7669c98d.pdf",
+    "publication_time_verified": false
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu",
+    "document_url": "https://fpt.com/api/media/20260417_FPT_Quy_che_noi_bo_ve_quan_tri_cong_ty_sau_sua_doi_2ed0433b90.pdf",
+    "publication_time_verified": false
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu/bao-cao-thuong-nien",
+    "document_url": "https://fpt.com/api/download?url=%2Fapi%2Fmedia%2Fbao_cao_thuong_nien_fpt_2024_883024f1dd.pdf",
+    "publication_time_verified": false
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu/bao-cao-thuong-nien",
+    "document_url": "https://fpt.com/api/media/bao_cao_thuong_nien_fpt_2024_883024f1dd.pdf",
+    "publication_time_verified": false
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu/bao-cao-thuong-nien",
+    "document_url": "https://fpt.com/api/download?url=%2Fapi%2Fmedia%2Fbctn_fpt_2023_vn_aea384ead8.pdf",
+    "publication_time_verified": false
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu/bao-cao-thuong-nien",
+    "document_url": "https://fpt.com/api/media/bctn_fpt_2023_vn_aea384ead8.pdf",
+    "publication_time_verified": false
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu/bao-cao-thuong-nien",
+    "document_url": "https://fpt.com/api/download?url=%2Fapi%2Fmedia%2Fbctnfpt_2022_bd76320560.pdf",
+    "publication_time_verified": false
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu/bao-cao-thuong-nien",
+    "document_url": "https://fpt.com/api/media/bctnfpt_2022_bd76320560.pdf",
+    "publication_time_verified": false
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu/bao-cao-thuong-nien",
+    "document_url": "https://fpt.com/api/download?url=%2Fapi%2Fmedia%2Far_fpt_2021_vn_13c179f5b4.pdf",
+    "publication_time_verified": false
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu/bao-cao-thuong-nien",
+    "document_url": "https://fpt.com/api/media/ar_fpt_2021_vn_13c179f5b4.pdf",
+    "publication_time_verified": false
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu/bao-cao-thuong-nien",
+    "document_url": "https://fpt.com/api/download?url=%2Fapi%2Fmedia%2Fbao_cao_thuong_nien_2020_512664a8e2.pdf",
+    "publication_time_verified": false
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu/bao-cao-thuong-nien",
+    "document_url": "https://fpt.com/api/media/bao_cao_thuong_nien_2020_512664a8e2.pdf",
+    "publication_time_verified": false
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu/bao-cao-thuong-nien",
+    "document_url": "https://fpt.com/api/download?url=%2Fapi%2Fmedia%2Fbao_cao_thuong_nien_2019_e01358115e.pdf",
+    "publication_time_verified": false
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu/bao-cao-thuong-nien",
+    "document_url": "https://fpt.com/api/media/bao_cao_thuong_nien_2019_e01358115e.pdf",
+    "publication_time_verified": false
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu/bao-cao-thuong-nien",
+    "document_url": "https://fpt.com/api/download?url=%2Fapi%2Fmedia%2Fbao_cao_thuong_nien_2018_7000bb1ec9.pdf",
+    "publication_time_verified": false
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu/bao-cao-thuong-nien",
+    "document_url": "https://fpt.com/api/media/bao_cao_thuong_nien_2018_7000bb1ec9.pdf",
+    "publication_time_verified": false
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu/bao-cao-thuong-nien",
+    "document_url": "https://fpt.com/api/download?url=%2Fapi%2Fmedia%2Fbao_cao_thuong_nien_2017_34c6021841.pdf",
+    "publication_time_verified": false
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu/bao-cao-thuong-nien",
+    "document_url": "https://fpt.com/api/media/bao_cao_thuong_nien_2017_34c6021841.pdf",
+    "publication_time_verified": false
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu/bao-cao-thuong-nien",
+    "document_url": "https://fpt.com/api/download?url=%2Fapi%2Fmedia%2Fbao_cao_thuong_nien_2016_df36a8ca2a.pdf",
+    "publication_time_verified": false
+  },
+  {
+    "symbol": "FPT",
+    "source_page": "https://fpt.com/vi/nha-dau-tu/bao-cao-thuong-nien",
+    "document_url": "https://fpt.com/api/media/bao_cao_thuong_nien_2016_df36a8ca2a.pdf",
+    "publication_time_verified": false
+  },
+  {
+    "symbol": "FPT",
+    "title": "Công bố thông tin Báo cáo Tài chính công ty mẹ quý 3 năm 2026",
+    "source_listed_update_date": "2026-10-28",
+    "available_from_conservative": "2026-10-29",
+    "document_url": "https://fpt.com/api/media/20261028_FPT_BCTC_rieng_Quy_3_nam_2026_d86a78f031.pdf",
+    "source_url": "https://fpt.com/vi/nha-dau-tu/thong-tin-cong-bo",
+    "original_publication_time_verified": false,
+    "date_evidence": "Public issuer listing update date; intraday time unknown",
+    "version_status": "Original publication and revision history not independently certified"
+  },
+  {
+    "symbol": "FPT",
+    "title": "Báo cáo tài chính hợp nhất bán niên đã soát xét 2026",
+    "source_listed_update_date": "2026-08-21",
+    "available_from_conservative": "2026-08-22",
+    "document_url": "https://fpt.com/api/media/20260821_FPT_BCTC_hop_nhat_ban_nien_da_soat_xet_nam_2026_3b1ebb3536.pdf",
+    "source_url": "https://fpt.com/vi/nha-dau-tu/thong-tin-cong-bo",
+    "original_publication_time_verified": false,
+    "date_evidence": "Public issuer listing update date; intraday time unknown",
+    "version_status": "Original publication and revision history not independently certified"
+  },
+  {
+    "symbol": "FPT",
+    "title": "Báo cáo tài chính công ty mẹ bán niên đã soát xét năm 2026",
+    "source_listed_update_date": "2026-08-21",
+    "available_from_conservative": "2026-08-22",
+    "document_url": "https://fpt.com/api/media/20260821_FPT_BCTC_rieng_ban_nien_da_soat_xet_nam_2026_681760f7ff.pdf",
+    "source_url": "https://fpt.com/vi/nha-dau-tu/thong-tin-cong-bo",
+    "original_publication_time_verified": false,
+    "date_evidence": "Public issuer listing update date; intraday time unknown",
+    "version_status": "Original publication and revision history not independently certified"
+  },
+  {
+    "symbol": "FPT",
+    "title": "Công bố thông tin Báo cáo Tài chính hợp nhất quý 2 năm 2026",
+    "source_listed_update_date": "2026-07-27",
+    "available_from_conservative": "2026-07-28",
+    "document_url": "https://fpt.com/api/media/20260727_FPT_BCTC_hop_nhat_Quy_2_2026_8d6b7fdefb.pdf",
+    "source_url": "https://fpt.com/vi/nha-dau-tu/thong-tin-cong-bo",
+    "original_publication_time_verified": false,
+    "date_evidence": "Public issuer listing update date; intraday time unknown",
+    "version_status": "Original publication and revision history not independently certified"
+  },
+  {
+    "symbol": "FPT",
+    "title": "Công bố thông tin Báo cáo Tài chính công ty mẹ quý 2 năm 2026",
+    "source_listed_update_date": "2026-07-27",
+    "available_from_conservative": "2026-07-28",
+    "document_url": "https://fpt.com/api/media/20260727_FPT_BCTC_rieng_Quy_2_2026_873472dffe.pdf",
+    "source_url": "https://fpt.com/vi/nha-dau-tu/thong-tin-cong-bo",
+    "original_publication_time_verified": false,
+    "date_evidence": "Public issuer listing update date; intraday time unknown",
+    "version_status": "Original publication and revision history not independently certified"
+  },
+  {
+    "symbol": "FPT",
+    "title": "Công bố thông tin kết quả kinh doanh 6 tháng đầu năm 2026",
+    "source_listed_update_date": "2026-07-16",
+    "available_from_conservative": "2026-07-17",
+    "document_url": "https://fpt.com/api/media/20260716_FPT_Thong_cao_bao_chi_ket_qua_kinh_doanh_6_M2026_26a6e8c2fe.pdf",
+    "source_url": "https://fpt.com/vi/nha-dau-tu/thong-tin-cong-bo",
+    "original_publication_time_verified": false,
+    "date_evidence": "Public issuer listing update date; intraday time unknown",
+    "version_status": "Original publication and revision history not independently certified"
+  },
+  {
+    "symbol": "FPT",
+    "title": "CBTT ký hợp đồng kiểm toán với Công ty TNHH PwC Việt Nam cho năm tài chính 2026",
+    "source_listed_update_date": "2026-07-10",
+    "available_from_conservative": "2026-07-11",
+    "document_url": "https://fpt.com/api/media/20260710_FPT_CBTT_ky_hop_dong_kiem_toan_nam_2026_1_922064016f.pdf",
+    "source_url": "https://fpt.com/vi/nha-dau-tu/thong-tin-cong-bo",
+    "original_publication_time_verified": false,
+    "date_evidence": "Public issuer listing update date; intraday time unknown",
+    "version_status": "Original publication and revision history not independently certified"
+  },
+  {
+    "symbol": "FPT",
+    "title": "Công bố thông tin Nghị quyết số 01.06-2026/NQ-HĐQTFPT về việc lựa chọn công ty kiểm toán Báo cáo tài chính năm 2026",
+    "source_listed_update_date": "2026-06-05",
+    "available_from_conservative": "2026-06-06",
+    "document_url": "https://fpt.com/api/media/20260605_fpt_nq_hdqt_so_01062026_lua_chon_cong_ty_kiem_toan_86045ae18f.pdf",
+    "source_url": "https://fpt.com/vi/nha-dau-tu/thong-tin-cong-bo",
+    "original_publication_time_verified": false,
+    "date_evidence": "Public issuer listing update date; intraday time unknown",
+    "version_status": "Original publication and revision history not independently certified"
+  },
+  {
+    "symbol": "FPT",
+    "title": "Công bố thông tin báo cáo tài chính hợp nhất quý 1 năm 2026",
+    "source_listed_update_date": "2026-04-24",
+    "available_from_conservative": "2026-04-25",
+    "document_url": "https://fpt.com/api/media/20260424_fpt_bctc_hop_nhat_quy_1_nam_2026_d03fbbebf9.pdf",
+    "source_url": "https://fpt.com/vi/nha-dau-tu/thong-tin-cong-bo",
+    "original_publication_time_verified": false,
+    "date_evidence": "Public issuer listing update date; intraday time unknown",
+    "version_status": "Original publication and revision history not independently certified"
+  },
+  {
+    "symbol": "FPT",
+    "title": "Công bố thông tin Báo cáo Tài chính Công ty mẹ quý 1 năm 2026",
+    "source_listed_update_date": "2026-04-24",
+    "available_from_conservative": "2026-04-25",
+    "document_url": "https://fpt.com/api/media/20260424_fpt_bctc_rieng_quy_1_nam_2026_4bcdf6ea7d.pdf",
+    "source_url": "https://fpt.com/vi/nha-dau-tu/thong-tin-cong-bo",
+    "original_publication_time_verified": false,
+    "date_evidence": "Public issuer listing update date; intraday time unknown",
+    "version_status": "Original publication and revision history not independently certified"
+  },
+  {
+    "symbol": "FPT",
+    "title": "Công bố thông tin kết quả kinh doanh quý 1 năm 2026",
+    "source_listed_update_date": "2026-04-22",
+    "available_from_conservative": "2026-04-23",
+    "document_url": "https://fpt.com/api/media/20260422_fpt_tcbc_kqkd_quy_1_nam_2026_7516c99981.pdf",
+    "source_url": "https://fpt.com/vi/nha-dau-tu/thong-tin-cong-bo",
+    "original_publication_time_verified": false,
+    "date_evidence": "Public issuer listing update date; intraday time unknown",
+    "version_status": "Original publication and revision history not independently certified"
+  },
+  {
+    "symbol": "FPT",
+    "title": "Công bố thông tin Nghị quyết và Biên bản họp Đại hội đồng cổ đông thường niên 2026",
+    "source_listed_update_date": "2026-04-17",
+    "available_from_conservative": "2026-04-18",
+    "document_url": "https://fpt.com/api/media/20260417_fpt_nghi_quyet_va_bien_ban_hop_dhdcd_thuong_nien_nam_2026_67ff1f8419.pdf",
+    "source_url": "https://fpt.com/vi/nha-dau-tu/thong-tin-cong-bo",
+    "original_publication_time_verified": false,
+    "date_evidence": "Public issuer listing update date; intraday time unknown",
+    "version_status": "Original publication and revision history not independently certified"
+  },
+  {
+    "symbol": "FPT",
+    "title": "Điều lệ Công ty sau sửa đổi đã được ĐHĐCĐ thường niên thông qua",
+    "source_listed_update_date": "2026-04-17",
+    "available_from_conservative": "2026-04-18",
+    "document_url": "https://fpt.com/api/media/20260417_fpt_dieu_le_cong_ty_sau_sua_doi_71046dc96a.pdf",
+    "source_url": "https://fpt.com/vi/nha-dau-tu/thong-tin-cong-bo",
+    "original_publication_time_verified": false,
+    "date_evidence": "Public issuer listing update date; intraday time unknown",
+    "version_status": "Original publication and revision history not independently certified"
+  },
+  {
+    "symbol": "FPT",
+    "title": "Quy chế nội bộ về quản trị công ty sau sửa đổi đã được ĐHĐCĐ thường niên thông qua",
+    "source_listed_update_date": "2026-04-17",
+    "available_from_conservative": "2026-04-18",
+    "document_url": "https://fpt.com/api/media/20260417_fpt_quy_che_noi_bo_ve_quan_tri_cong_ty_sau_sua_doi_1cb2441707.pdf",
+    "source_url": "https://fpt.com/vi/nha-dau-tu/thong-tin-cong-bo",
+    "original_publication_time_verified": false,
+    "date_evidence": "Public issuer listing update date; intraday time unknown",
+    "version_status": "Original publication and revision history not independently certified"
+  },
+  {
+    "symbol": "FPT",
+    "title": "Quy chế hoạt động của HĐQT Công ty sau sửa đổi đã được ĐHĐCĐ thường niên 2026 thông qua",
+    "source_listed_update_date": "2026-04-17",
+    "available_from_conservative": "2026-04-18",
+    "document_url": "https://fpt.com/api/media/20260417_fpt_quy_che_hoat_dong_cua_hdqt_sau_sua_doi_9f6536e1d4.pdf",
+    "source_url": "https://fpt.com/vi/nha-dau-tu/thong-tin-cong-bo",
+    "original_publication_time_verified": false,
+    "date_evidence": "Public issuer listing update date; intraday time unknown",
+    "version_status": "Original publication and revision history not independently certified"
+  },
+  {
+    "symbol": "FPT",
+    "title": "Báo cáo thường niên 2025",
+    "source_listed_update_date": "2026-04-08",
+    "available_from_conservative": "2026-04-09",
+    "document_url": "https://fpt.com/api/media/20260408_fpt_bao_cao_thuong_nien_web_47ba292667.pdf",
+    "source_url": "https://fpt.com/vi/nha-dau-tu/thong-tin-cong-bo",
+    "original_publication_time_verified": false,
+    "date_evidence": "Public issuer listing update date; intraday time unknown",
+    "version_status": "Original publication and revision history not independently certified"
+  },
+  {
+    "symbol": "FPT",
+    "title": "CBTT Tài liệu Đại hội đồng cổ đông thường niên năm 2026",
+    "source_listed_update_date": "2026-03-19",
+    "available_from_conservative": "2026-03-20",
+    "document_url": "https://fpt.com/api/media/20260319_fpt_cbtt_tai_lieu_dhdcd_thuong_nien_nam_2026_58158774d2.pdf",
+    "source_url": "https://fpt.com/vi/nha-dau-tu/thong-tin-cong-bo",
+    "original_publication_time_verified": false,
+    "date_evidence": "Public issuer listing update date; intraday time unknown",
+    "version_status": "Original publication and revision history not independently certified"
+  },
+  {
+    "symbol": "FPT",
+    "title": "Báo cáo tài chính hợp nhất năm 2025 đã kiểm toán",
+    "source_listed_update_date": "2026-03-19",
+    "available_from_conservative": "2026-03-20",
+    "document_url": "https://fpt.com/api/media/20260319_fpt_bctc_hop_nhat_nam_2025_da_kiem_toan_0159f59257.pdf",
+    "source_url": "https://fpt.com/vi/nha-dau-tu/thong-tin-cong-bo",
+    "original_publication_time_verified": false,
+    "date_evidence": "Public issuer listing update date; intraday time unknown",
+    "version_status": "Original publication and revision history not independently certified"
+  },
+  {
+    "symbol": "FPT",
+    "title": "Báo cáo tài chính riêng năm 2025 đã kiểm toán",
+    "source_listed_update_date": "2026-03-19",
+    "available_from_conservative": "2026-03-20",
+    "document_url": "https://fpt.com/api/media/20260319_fpt_bctc_rieng_nam_2025_da_kiem_toan_f67c6c805b.pdf",
+    "source_url": "https://fpt.com/vi/nha-dau-tu/thong-tin-cong-bo",
+    "original_publication_time_verified": false,
+    "date_evidence": "Public issuer listing update date; intraday time unknown",
+    "version_status": "Original publication and revision history not independently certified"
+  },
+  {
+    "symbol": "FPT",
+    "title": "Công bố thông tin Nghị quyết HĐQT số 01.01-2026/NQ-HĐQTFPT về KQKD 2025 và ngày họp Đại hội đồng cổ đông thường niên 2026",
+    "source_listed_update_date": "2026-01-28",
+    "available_from_conservative": "2026-01-29",
+    "document_url": "https://fpt.com/api/media/20260128_fpt_nghi_quyet_hdqt_so_01012026_cf46a350fc.pdf",
+    "source_url": "https://fpt.com/vi/nha-dau-tu/thong-tin-cong-bo",
+    "original_publication_time_verified": false,
+    "date_evidence": "Public issuer listing update date; intraday time unknown",
+    "version_status": "Original publication and revision history not independently certified"
+  },
+  {
+    "symbol": "FPT",
+    "title": "Công bố thông tin báo cáo tài chính công ty mẹ quý 4 năm 2025",
+    "source_listed_update_date": "2026-01-26",
+    "available_from_conservative": "2026-01-27",
+    "document_url": "https://fpt.com/api/media/20260126_fpt_bctc_cong_ty_me_quy_4_2025_963dd5054b.pdf",
+    "source_url": "https://fpt.com/vi/nha-dau-tu/thong-tin-cong-bo",
+    "original_publication_time_verified": false,
+    "date_evidence": "Public issuer listing update date; intraday time unknown",
+    "version_status": "Original publication and revision history not independently certified"
+  },
+  {
+    "symbol": "FPT",
+    "title": "Công bố thông tin Báo cáo tài chính hợp nhất năm 2025",
+    "source_listed_update_date": "2026-01-26",
+    "available_from_conservative": "2026-01-27",
+    "document_url": "https://fpt.com/api/media/20260126_fpt_bctc_hop_nhat_quy_4_2025_70861d1c86.pdf",
+    "source_url": "https://fpt.com/vi/nha-dau-tu/thong-tin-cong-bo",
+    "original_publication_time_verified": false,
+    "date_evidence": "Public issuer listing update date; intraday time unknown",
+    "version_status": "Original publication and revision history not independently certified"
+  },
+  {
+    "symbol": "FPT",
+    "title": "Công bố thông tin kết quả kinh doanh năm 2025",
+    "source_listed_update_date": "2026-01-26",
+    "available_from_conservative": "2026-01-27",
+    "document_url": "https://fpt.com/api/media/20260126_fpt_tcbc_ket_qua_kinh_doanh_nam_2025_3f8d1334a1.pdf",
+    "source_url": "https://fpt.com/vi/nha-dau-tu/thong-tin-cong-bo",
+    "original_publication_time_verified": false,
+    "date_evidence": "Public issuer listing update date; intraday time unknown",
+    "version_status": "Original publication and revision history not independently certified"
+  }
+]

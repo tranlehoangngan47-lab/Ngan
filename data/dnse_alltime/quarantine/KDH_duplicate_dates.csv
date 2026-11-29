@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,17.15,17.55,17.11,17.52,356200,2022-12-27,KDH,,DNSE,True
+1672106400,17.52,17.99,17.52,17.99,1083300,2022-12-27,KDH,,DNSE,True

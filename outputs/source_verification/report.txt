@@ -1,0 +1,43 @@
+XÁC MINH NGUỒN TRƯỚC KHI BỔ SUNG HUẤN LUYỆN
+
+ĐỐI CHIẾU GIÁ
+{
+  "matched_rows": 46808,
+  "symbols": 30,
+  "median_absolute_relative_difference": 0.0005893330714075162,
+  "fraction_price_difference_over_1pct": 0.07849085626388652,
+  "interpretation": "Differences alone do not prove corporate-action adjustment; snapshots have different retrieval dates. No prices modified."
+}
+
+Đối chiếu dữ liệu EasyStock tải 02/11/2026 và DNSE tải sau đó. Chênh lệch có thể do điều chỉnh hồi tố, nguồn hoặc lỗi; chưa kết luận nguyên nhân.
+Không ghép giá hai nguồn và không tự suy hệ số điều chỉnh từ tỷ lệ giá.
+
+THỬ LỊCH SỬ KHỐI NGOẠI
+symbol requested_date  http_status  rows           returned_time  matches_requested_day
+   FPT     2020-06-30          200     0                    None                  False
+   FPT     2023-06-30          200     0                    None                  False
+   FPT     2025-06-30          200     0                    None                  False
+   FPT     2026-07-01          200     1 2026-07-01 15:33:08.333                   True
+   FPT     2026-11-19          200     1 2026-11-19 15:33:10.191                   True
+   FPT     2026-11-20          200     1 2026-11-20 15:33:08.253                   True
+   MBB     2020-06-30          200     0                    None                  False
+   MBB     2023-06-30          200     0                    None                  False
+   MBB     2025-06-30          200     0                    None                  False
+   MBB     2026-07-01          200     1 2026-07-01 15:33:14.933                   True
+   MBB     2026-11-19          200     1 2026-11-19 15:33:17.991                   True
+   MBB     2026-11-20          200     1 2026-11-20 15:33:14.553                   True
+   HPG     2020-06-30          200     0                    None                  False
+   HPG     2023-06-30          200     0                    None                  False
+   HPG     2025-06-30          200     0                    None                  False
+   HPG     2026-07-01          200     1 2026-07-01 15:33:11.533                   True
+   HPG     2026-11-19          200     1 2026-11-19 15:33:14.091                   True
+   HPG     2026-11-20          200     1 2026-11-20 15:33:11.753                   True
+
+Mỗi lần hỏi một ngày, chỉ lấy snapshot cuối cùng trong ngày; kiểm tra timestamp trả về đúng ngày hỏi.
+Phản hồi rỗng không chứng minh không có giao dịch khối ngoại. Không điền rỗng bằng 0.
+Nếu có dữ liệu lịch sử đúng ngày, mới lập kế hoạch backfill theo ngày và giới hạn gọi API.
+Tài liệu OHLC DNSE chưa xác nhận hệ số điều chỉnh quyền. Cần nguồn giá điều chỉnh hoặc lịch sử sự kiện quyền được xác minh.
+Dữ liệu bổ sung phải có ngày công bố/khả dụng. Chưa huấn luyện lại khi chưa xác minh nguồn.
+Nguồn: https://developers.dnse.com.vn/docs/dnse/get-ohlc-history/
+Nguồn: https://developers.dnse.com.vn/docs/dnse/get-foreign-trading/
+Nguồn: https://easystock.vn/easystock-download.html

@@ -1,0 +1,14 @@
+{
+  "horizon": "12m",
+  "selected_config": "hgb_window20_depth3",
+  "selection": "mean accuracy over (2022, 2023) temporal folds; .5 decision threshold",
+  "test_status": "previously examined historical data, exploratory only",
+  "test_rows": 89312,
+  "accuracy": 0.5485153170906485,
+  "balanced_accuracy": 0.538615097144071,
+  "auc": 0.5504355839489303,
+  "majority_baseline": 0.5249126657112146,
+  "validation_supported_85_gate": null,
+  "full_coverage_85_met": false,
+  "deployment_changed": false
+}

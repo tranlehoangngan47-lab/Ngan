@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,3.83,4.06,3.83,3.96,596200,2022-12-27,TTF,,DNSE,True
+1672106400,3.96,4.26,3.95,4.26,1662400,2022-12-27,TTF,,DNSE,True

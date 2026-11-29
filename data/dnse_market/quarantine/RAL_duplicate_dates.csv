@@ -1,0 +1,3 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,62.77,63.12,62.05,63.12,5300,2022-12-27,RAL,HOSE,DNSE,True
+1672106400,62.28,64.19,62.28,64.1,6100,2022-12-27,RAL,HOSE,DNSE,True

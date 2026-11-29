@@ -1,0 +1,15 @@
+{
+  "downloaded_FPT_financial_records": 70,
+  "FPT_first_release": "2015-02-14",
+  "FPT_last_release": "2026-10-28",
+  "archived_pdf_pages": 3258,
+  "core_pages_requiring_ocr": 494,
+  "prepared_issuers": [
+    "FPT",
+    "HPG"
+  ],
+  "prepared_snapshots": 6,
+  "price_rows_with_prepared_snapshot": 286,
+  "HPG_accounting_checks_passed": 12,
+  "deployment_changed": false
+}

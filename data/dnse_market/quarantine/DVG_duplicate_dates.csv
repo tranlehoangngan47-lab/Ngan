@@ -1,0 +1,5 @@
+timestamp,open,high,low,close,volume,date,symbol,exchange_current,source,quality_ok
+1672099200,2.6,2.8,2.5,2.8,544600,2022-12-27,DVG,UPCoM,DNSE,True
+1672106400,2.8,2.8,2.6,2.7,269400,2022-12-27,DVG,UPCoM,DNSE,True
+1680825600,3.0,3.0,2.9,2.9,18700,2023-04-07,DVG,UPCoM,DNSE,True
+1680832800,3.0,3.0,3.0,3.0,500,2023-04-07,DVG,UPCoM,DNSE,True

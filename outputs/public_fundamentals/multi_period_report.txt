@@ -1,0 +1,36 @@
+MỞ RỘNG BÁO CÁO NHIỀU KỲ VÀ GHÉP THEO THỜI ĐIỂM
+
+{
+  "downloaded_documents": 10,
+  "issuers": [
+    "FPT",
+    "HPG"
+  ],
+  "issuer_period_groups": 7,
+  "groups_with_multiple_listed_versions": 3,
+  "additional_FPT_core_pages_ocr": 20,
+  "FPT_financial_periods_prepared": 3,
+  "FPT_price_rows_with_research_features": 144,
+  "accounting_identities_passed": 12,
+  "asof_check": "passed",
+  "training_eligible_snapshots": 0,
+  "deployment_changed": false
+}
+
+Đã tải 6 báo cáo FPT và 4 báo cáo HPG. Các bản quý, kiểm toán/soát xét cùng kỳ được lưu riêng, không ghi đè.
+Đã OCR thêm 10 trang đầu mỗi báo cáo FPT quý I và II/2026. Chỉ xử lý phần bảng chính trong lượt này, chưa OCR toàn bộ thuyết minh.
+Đã đối chiếu ảnh trang 4/6 của báo cáo quý II và trang 4 quý I; các trường khác qua kiểm tra đẳng thức kế toán, chưa coi toàn bộ là đã kiểm tra trực quan.
+Bộ thử FPT gồm tổng tài sản, nợ, vốn chủ sở hữu, tài sản/nợ ngắn hạn; thêm tỷ lệ nợ/tài sản và thanh toán hiện hành.
+Ghép backward as-of theo ngày khả dụng sau ngày cập nhật trên trang doanh nghiệp. Không gán ngược dữ liệu vào ngày cuối quý.
+Bản soát xét/kiểm toán cùng kỳ được lập chỉ mục riêng. Bảng thử hiện chỉ dùng ba bản quý FPT, chưa tự thay bằng bản soát xét.
+HPG có lớp văn bản nhưng có chữ/số lỗi từ bản nguồn; không coi có text là dữ liệu chuẩn. Chưa ghép số HPG vào bảng tài chính.
+Chưa xác minh đầy đủ phiên bản gốc và lịch sử chỉnh sửa; cờ training_eligible vẫn False. Bảng as-of chỉ phục vụ chuẩn bị/thử nghiệm theo giả định ngày nguồn.
+Chưa huấn luyện lại và chưa thay Accuracy hoặc mô hình dashboard.
+
+TỆP CHÍNH
+data/public_fundamentals/multi_period/version_index.csv
+data/public_fundamentals/multi_period/financial_feature_snapshots.csv
+data/public_fundamentals/multi_period/financial_asof_research.csv
+
+Nguồn: https://fpt.com/vi/nha-dau-tu/thong-tin-cong-bo
+Nguồn: https://www.hoaphat.com.vn/quan-he-co-dong/bao-cao-tai-chinh
